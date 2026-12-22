@@ -13,7 +13,6 @@ Where available, entries include `PyPI downloads/month: N` (last 30 days, mirror
 - Homepage: https://awesome-python.com/
 - GitHub repository: https://github.com/vinta/awesome-python
 - Contributing guide: https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md
-- Sponsorship: https://awesome-python.com/sponsorship/
 - Sitemap: https://awesome-python.com/sitemap.xml
 
 ## Categories
