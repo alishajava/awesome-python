@@ -210,7 +210,8 @@ function applyFilters() {
 }
 
 const isIndexDocument =
-  location.pathname === "/" || location.pathname === "/index.html";
+  location.pathname === "/awesome-python/" ||
+  location.pathname === "/awesome-python/index.html";
 
 function buildQueryString() {
   const params = new URLSearchParams();
@@ -226,7 +227,7 @@ function buildQueryString() {
 
 function updateURL() {
   if (!isIndexDocument) return;
-  history.replaceState(null, "", "/" + buildQueryString());
+  history.replaceState(null, "", "/awesome-python/" + buildQueryString());
 }
 
 function getSortValue(row, col) {
@@ -336,7 +337,7 @@ const noResultsClear = document.querySelector(".no-results-clear");
 if (noResultsClear) {
   noResultsClear.addEventListener("click", function () {
     if (!isIndexDocument) {
-      window.location.href = "/";
+      window.location.href = "/awesome-python/";
       return;
     }
     if (searchInput) searchInput.value = "";

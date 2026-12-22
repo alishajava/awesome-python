@@ -16,22 +16,22 @@
     <meta name="twitter:description" content="Build your Python CMS on Wagtail, where editors fill in pages you define in code. Pick django CMS if editors must click and edit content on the live page." />
     <meta name="twitter:image" content="https://awesome-python.com/static/og-image.png" />
     <meta name="theme-color" content="#1c1410" />
-    <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/awesome-python/static/favicon.svg" type="image/svg+xml" />
     <link
       rel="preload"
-      href="/static/fonts/cormorant-garamond-600-latin.woff2"
+      href="/awesome-python/static/fonts/cormorant-garamond-600-latin.woff2"
       as="font"
       type="font/woff2"
       crossorigin
     />
     <link
       rel="preload"
-      href="/static/fonts/manrope-latin.woff2"
+      href="/awesome-python/static/fonts/manrope-latin.woff2"
       as="font"
       type="font/woff2"
       crossorigin
     />
-    <link rel="stylesheet" href="/static/style.css?v=5715775221a9" />
+    <link rel="stylesheet" href="/awesome-python/static/style.css?v=5715775221a9" />
     <script>
       // Local previews must not report to the production property.
       if (["localhost", "127.0.0.1"].includes(location.hostname)) {
@@ -60,9 +60,9 @@
 
   <div class="category-hero-shell">
     <nav class="hero-topbar category-topbar" aria-label="Site">
-      <a href="/" class="hero-brand-mini">Awesome Python</a>
+      <a href="/awesome-python/" class="hero-brand-mini">Awesome Python</a>
       <div class="hero-topbar-actions">
-        <a href="/#library-index" class="hero-topbar-link">All projects</a>
+        <a href="/awesome-python/#library-index" class="hero-topbar-link">All projects</a>
         <a
           href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
           class="hero-topbar-link"
@@ -70,7 +70,7 @@
           rel="noopener"
           >Submit a project</a
         >
-        <a href="/sponsorship/" class="hero-topbar-link hero-topbar-link-strong">Sponsorship</a>
+        <a href="/awesome-python/sponsorship/" class="hero-topbar-link hero-topbar-link-strong">Sponsorship</a>
       </div>
     </nav>
 
@@ -101,7 +101,7 @@
   <div class="section-shell sponsor-shell">
     <header class="sponsor-meta">
       <p class="section-label" id="sponsor-heading">Sponsors</p>
-      <a class="sponsor-become" href="/sponsorship/"> Become a sponsor </a>
+      <a class="sponsor-become" href="/awesome-python/sponsorship/"> Become a sponsor </a>
     </header>
     <ul class="sponsor-list">
       <li class="sponsor">
@@ -214,12 +214,12 @@ id="entry-wagtail"          tabindex="0"
           <td class="col-cat">
             <a
               class="tag active repeats-heading"
-              href="/categories/cms/"
+              href="/awesome-python/categories/cms/"
               >CMS</a
             >
             <a
               class="tag tag-group"
-              href="/categories/web-development/"
+              href="/awesome-python/categories/web-development/"
             >
               Web Development
             </a>
@@ -274,12 +274,12 @@ id="entry-django-cms"          tabindex="0"
           <td class="col-cat">
             <a
               class="tag active repeats-heading"
-              href="/categories/cms/"
+              href="/awesome-python/categories/cms/"
               >CMS</a
             >
             <a
               class="tag tag-group"
-              href="/categories/web-development/"
+              href="/awesome-python/categories/web-development/"
             >
               Web Development
             </a>
@@ -330,7 +330,7 @@ id="entry-django-cms"          tabindex="0"
     <div class="guide-body"><h3>Wagtail</h3>
 <p>Pick Wagtail over django CMS for most sites: it's easier for editors to learn, and better at structured content. Its docs ask you to <a href="https://docs.wagtail.org/en/stable/getting_started/the_zen_of_wagtail.html#a-cms-should-get-information-out-of-an-editor-s-head-and-into-a-database-as-efficiently-and-directly-as-possible" target="_blank" rel="noopener">give each kind of content its own page type</a>, like an Event page with date and location fields. Editors fill those in, while design and layout stay in your code. For pages without a fixed structure, like blog posts, <a href="https://docs.wagtail.org/en/stable/topics/streamfield.html" target="_blank" rel="noopener">StreamField</a> lets editors stack headings, images, and quotes as blocks in any order. Start with <a href="https://docs.wagtail.org/en/stable/getting_started/tutorial.html" target="_blank" rel="noopener"><code>wagtail start mysite</code></a>.</p>
 <h3>django CMS</h3>
-<p>Pick django CMS when your editors want to click and edit content where it appears on the site. It <a href="https://docs.django-cms.org/en/stable/explanation/philosophy.html" target="_blank" rel="noopener">gives editors a toolbar on the live site</a>, where they build pages by dropping reusable plugins into placeholders. Start with <a href="https://docs.django-cms.org/en/stable/" target="_blank" rel="noopener"><code>djangocms mysite</code></a>. For a very small or static site, its docs call it <a href="https://docs.django-cms.org/en/stable/explanation/philosophy.html#when-django-cms-may-not-be-the-right-fit" target="_blank" rel="noopener">overkill</a>: a <a href="/categories/static-site-generators/" target="_blank" rel="noopener">static site generator</a> is lighter.</p>
+<p>Pick django CMS when your editors want to click and edit content where it appears on the site. It <a href="https://docs.django-cms.org/en/stable/explanation/philosophy.html" target="_blank" rel="noopener">gives editors a toolbar on the live site</a>, where they build pages by dropping reusable plugins into placeholders. Start with <a href="https://docs.django-cms.org/en/stable/" target="_blank" rel="noopener"><code>djangocms mysite</code></a>. For a very small or static site, its docs call it <a href="https://docs.django-cms.org/en/stable/explanation/philosophy.html#when-django-cms-may-not-be-the-right-fit" target="_blank" rel="noopener">overkill</a>: a <a href="/awesome-python/categories/static-site-generators/" target="_blank" rel="noopener">static site generator</a> is lighter.</p>
 <h3>Who builds the site</h3>
 <p>Neither one is a no-code site builder. Wagtail's docs say <a href="https://docs.wagtail.org/en/stable/getting_started/the_zen_of_wagtail.html#wagtail-is-not-an-instant-website-in-a-box" target="_blank" rel="noopener">you should expect to write code</a>, and django CMS calls itself <a href="https://docs.django-cms.org/en/stable/explanation/philosophy.html#when-django-cms-may-not-be-the-right-fit" target="_blank" rel="noopener">a developer's CMS</a>. So plan on someone who writes Django to set up the page types or plugins your editors use.</p>
 </div>
@@ -364,9 +364,9 @@ id="entry-django-cms"          tabindex="0"
 
     <footer class="footer">
       <div class="footer-left">
-        <a href="/" class="footer-brand">Awesome Python</a>
+        <a href="/awesome-python/" class="footer-brand">Awesome Python</a>
         <span class="footer-sep">/</span>
-        <a href="/sponsorship/">Sponsorship</a>
+        <a href="/awesome-python/sponsorship/">Sponsorship</a>
       </div>
       <div class="footer-links">
         <span
@@ -386,6 +386,6 @@ id="entry-django-cms"          tabindex="0"
       </div>
     </footer>
 
-    <script src="/static/main.js?v=6b343226c7aa"></script>
+    <script src="/awesome-python/static/main.js?v=6b343226c7aa"></script>
   </body>
 </html>
