@@ -1,0 +1,626 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Python Documentation Libraries - Awesome Python</title>
+    <meta name="description" content="For docs built around an API reference, pick Sphinx as your Python documentation generator. Guide-first docs start on Zensical, or stay on Material for MkDocs." />
+    <link rel="canonical" href="https://awesome-python.com/categories/documentation/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Python Documentation Libraries - Awesome Python" />
+    <meta property="og:description" content="For docs built around an API reference, pick Sphinx as your Python documentation generator. Guide-first docs start on Zensical, or stay on Material for MkDocs." />
+    <meta property="og:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta property="og:url" content="https://awesome-python.com/categories/documentation/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Python Documentation Libraries - Awesome Python" />
+    <meta name="twitter:description" content="For docs built around an API reference, pick Sphinx as your Python documentation generator. Guide-first docs start on Zensical, or stay on Material for MkDocs." />
+    <meta name="twitter:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta name="theme-color" content="#1c1410" />
+    <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="/static/fonts/cormorant-garamond-600-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/static/fonts/manrope-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/static/style.css?v=5715775221a9" />
+    <script>
+      // Local previews must not report to the production property.
+      if (["localhost", "127.0.0.1"].includes(location.hostname)) {
+        window["ga-disable-G-0LMLYE0HER"] = true;
+      }
+    </script>
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-0LMLYE0HER"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-0LMLYE0HER");
+    </script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://awesome-python.com/#website", "@type": "WebSite", "inLanguage": "en", "name": "Awesome Python", "sameAs": "https://github.com/vinta/awesome-python", "url": "https://awesome-python.com/"}, {"@id": "https://awesome-python.com/categories/documentation/", "@type": "CollectionPage", "description": "For docs built around an API reference, pick Sphinx as your Python documentation generator. Guide-first docs start on Zensical, or stay on Material for MkDocs.", "inLanguage": "en", "isPartOf": {"@id": "https://awesome-python.com/#website", "@type": "WebSite"}, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "name": "sphinx", "position": 1, "url": "https://github.com/sphinx-doc/sphinx"}, {"@type": "ListItem", "name": "mkdocs-material", "position": 2, "url": "https://github.com/squidfunk/mkdocs-material"}, {"@type": "ListItem", "name": "zensical", "position": 3, "url": "https://github.com/zensical/zensical"}, {"@type": "ListItem", "name": "pdoc", "position": 4, "url": "https://github.com/mitmproxy/pdoc"}, {"@type": "ListItem", "name": "diagrams", "position": 5, "url": "https://github.com/mingrammer/diagrams"}], "numberOfItems": 5}, "name": "Python Documentation Libraries", "url": "https://awesome-python.com/categories/documentation/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://awesome-python.com/", "name": "Awesome Python", "position": 1}, {"@type": "ListItem", "item": "https://awesome-python.com/categories/documentation/", "name": "Documentation", "position": 2}]}]}</script>
+  </head>
+  <body>
+    <a href="#content" class="skip-link">Skip to content</a>
+
+<header class="category-hero">
+  <div class="hero-noise" aria-hidden="true"></div>
+
+  <div class="category-hero-shell">
+    <nav class="hero-topbar category-topbar" aria-label="Site">
+      <a href="/" class="hero-brand-mini">Awesome Python</a>
+      <div class="hero-topbar-actions">
+        <a href="/#library-index" class="hero-topbar-link">All projects</a>
+        <a
+          href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+          class="hero-topbar-link"
+          target="_blank"
+          rel="noopener"
+          >Submit a project</a
+        >
+        <a href="/sponsorship/" class="hero-topbar-link hero-topbar-link-strong">Sponsorship</a>
+      </div>
+    </nav>
+
+    <div class="category-hero-copy">
+      <h1>Documentation</h1>
+      <div class="category-intro"><p>For docs built around an API reference, pick Sphinx as your Python documentation generator. Guide-first docs start on Zensical, or stay on Material for MkDocs.</p>
+<p>How to choose:</p>
+<ul>
+<li>Docs built around an API reference: <a href="#entry-sphinx">Sphinx</a></li>
+<li>A new docs site, mostly guides: <a href="#entry-zensical">Zensical</a></li>
+<li>An existing MkDocs site: <a href="#entry-mkdocs-material">Material for MkDocs</a></li>
+<li>An API reference alone, with no config: <a href="#entry-pdoc">pdoc</a></li>
+<li>Architecture diagrams kept as code: <a href="#entry-diagrams">Diagrams</a></li>
+</ul>
+</div>
+      <nav class="jump-links" aria-label="On this page">
+        <a class="jump-link" href="#site-generators">Site Generators</a>
+        <a class="jump-link" href="#api-reference">API Reference</a>
+        <a class="jump-link" href="#diagrams">Diagrams</a>
+        <a class="jump-link" href="#guide">Documentation guide</a>
+      </nav>
+    </div>
+
+  </div>
+</header>
+    <main id="content">
+      <noscript
+        ><div class="noscript-msg" data-nosnippet>
+          Search, sorting, and row details need JavaScript. The full list is also on
+          <a href="https://github.com/vinta/awesome-python">GitHub</a>.
+        </div></noscript
+      >
+<section class="sponsor-band" aria-labelledby="sponsor-heading" data-nosnippet>
+  <div class="section-shell sponsor-shell">
+    <header class="sponsor-meta">
+      <p class="section-label" id="sponsor-heading">Sponsors</p>
+      <a class="sponsor-become" href="/sponsorship/"> Become a sponsor </a>
+    </header>
+    <ul class="sponsor-list">
+      <li class="sponsor">
+        <a
+          class="sponsor-link"
+          href="https://ipulseai.com?utm_source=awesome-python&amp;utm_medium=sponsorship&amp;utm_campaign=sponsor&amp;utm_content=website"
+          target="_blank"
+          rel="sponsored noopener"
+        >
+          <span class="sponsor-name">iPulse AI</span>
+        </a>
+        <p class="sponsor-desc">Open Agentic Investment Research Platform. Inspect deep multi-agent market forecasts and stock picks.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="results-section" id="library-index">
+  <div class="results-intro section-shell" data-nosnippet>
+    <p class="order-note">
+Listed in editorial order, grouped by use case.      <strong>Click a column header</strong> to re-sort the whole list.
+    </p>
+    <p class="results-note">
+Press <kbd>/</kbd> to search. Tags open their category. Click a row for
+      details.
+    </p>
+  </div>
+
+  <div class="controls section-shell" data-nosnippet>
+    <h2 class="sr-only">Search and filter</h2>
+    <div class="search-wrap">
+      <svg
+        class="search-icon"
+        aria-hidden="true"
+        width="16"
+        height="16"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <circle cx="11" cy="11" r="8" />
+        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+      </svg>
+      <input
+        type="search"
+        class="search"
+        placeholder="Search 5 projects in Documentation…"
+        data-short-placeholder="Search 5 projects…"
+        aria-label="Search projects"
+      />
+    </div>
+  </div>
+
+  <h2 class="sr-only">Results</h2>
+  <div
+    class="table-wrap"
+    tabindex="0"
+    role="region"
+    aria-label="Projects table"
+  >
+    <table class="table" data-default-sort="editorial">
+      <thead>
+        <tr>
+          <th class="col-num"><span class="sr-only">Row number</span></th>
+          <th class="col-name" data-sort="name">
+            <button type="button" class="sort-btn">Project Name</button>
+          </th>
+          <th class="col-downloads" data-sort="downloads">
+            <button type="button" class="sort-btn" title="PyPI downloads, last 30 days">PyPI Downloads</button>
+          </th>
+          <th class="col-stars" data-sort="stars">
+            <button type="button" class="sort-btn">GitHub Stars</button>
+          </th>
+          <th class="col-commit" data-sort="commit-time">
+            <button type="button" class="sort-btn">Last Commit</button>
+          </th>
+          <th class="col-cat">Tags</th>
+          <th class="col-arrow">
+            <button class="back-to-top" aria-label="Back to top">
+              <span class="back-to-top-label">Top</span> &uarr;
+            </button>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="site-generators">
+<a href="/categories/documentation/site-generators/">Site Generators</a>              <span class="group-count">3 projects</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-sphinx"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-1"
+        >
+          <td class="col-num">1</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/sphinx-doc/sphinx" target="_blank" rel="noopener"
+              >sphinx</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Documentation</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/documentation/#site-generators">
+              Site Generators
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/documentation/"
+              >Documentation</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/developer-tools/"
+            >
+              Developer Tools
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A Python documentation generator.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-1">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-also-see">
+                Also see: <a
+                  href="https://github.com/ygzgxyz/awesome-sphinxdoc"
+                  target="_blank"
+                  rel="noopener"
+                  >awesome-sphinxdoc</a
+                >              </div>
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/sphinx-doc/sphinx"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/sphinx-doc/sphinx</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-mkdocs-material"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-2"
+        >
+          <td class="col-num">2</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/squidfunk/mkdocs-material" target="_blank" rel="noopener"
+              >mkdocs-material</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Documentation</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/documentation/#site-generators">
+              Site Generators
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/documentation/"
+              >Documentation</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/developer-tools/"
+            >
+              Developer Tools
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A documentation framework and Material Design theme built on MkDocs.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-2">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/squidfunk/mkdocs-material"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/squidfunk/mkdocs-material</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-zensical"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-3"
+        >
+          <td class="col-num">3</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/zensical/zensical" target="_blank" rel="noopener"
+              >zensical</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Documentation</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/documentation/#site-generators">
+              Site Generators
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/documentation/"
+              >Documentation</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/developer-tools/"
+            >
+              Developer Tools
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A static site generator for documentation, from the Material for MkDocs team.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-3">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/zensical/zensical"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/zensical/zensical</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="api-reference">
+<a href="/categories/documentation/api-reference/">API Reference</a>              <span class="group-count">1 project</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-pdoc"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-4"
+        >
+          <td class="col-num">4</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/mitmproxy/pdoc" target="_blank" rel="noopener"
+              >pdoc</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Documentation</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/documentation/#api-reference">
+              API Reference
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/documentation/"
+              >Documentation</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/developer-tools/"
+            >
+              Developer Tools
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Auto-generates API documentation for Python projects.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-4">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/mitmproxy/pdoc"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/mitmproxy/pdoc</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="diagrams">
+<a href="/categories/documentation/diagrams/">Diagrams</a>              <span class="group-count">1 project</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-diagrams"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-5"
+        >
+          <td class="col-num">5</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/mingrammer/diagrams" target="_blank" rel="noopener"
+              >diagrams</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Documentation</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/documentation/#diagrams">
+              Diagrams
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/documentation/"
+              >Documentation</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/developer-tools/"
+            >
+              Developer Tools
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Diagrams as code for prototyping cloud system architectures.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-5">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/mingrammer/diagrams"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/mingrammer/diagrams</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+
+      </tbody>
+    </table>
+  </div>
+
+  <div class="no-results" hidden data-nosnippet>
+    <p>No projects match your search.</p>
+    <p class="no-results-hint">
+      Try a broader term, or
+      <button class="no-results-clear">browse all projects</button>.
+    </p>
+  </div>
+</section>
+
+<section class="guide-band" id="guide">
+  <div class="guide-section section-shell">
+    <h2>Documentation guide</h2>
+    <div class="guide-body"><h3>Sphinx</h3>
+<p>Pick Sphinx when the API reference is the heart of your docs. It generates <a href="https://www.sphinx-doc.org/en/stable/" target="_blank" rel="noopener">API documentation from docstrings</a>, cross-references other projects' docs, and builds HTML, LaTeX for PDF, and ePub. Pages are reStructuredText by default, and <a href="https://www.sphinx-doc.org/en/stable/usage/markdown.html" target="_blank" rel="noopener">MyST-Parser</a> lets you write them in Markdown. Start with <a href="https://www.sphinx-doc.org/en/stable/usage/quickstart.html#setting-up-the-documentation-sources" target="_blank" rel="noopener"><code>sphinx-quickstart</code></a>, which sets up the source directory from a few questions. Then turn on <a href="https://www.sphinx-doc.org/en/stable/usage/extensions/autodoc.html" target="_blank" rel="noopener">autodoc</a> to pull docstrings into your handwritten pages.</p>
+<h3>Zensical</h3>
+<p>Pick Zensical to start a new docs site that's mostly guides, written in Markdown. It's a static site generator <a href="https://zensical.org/docs/get-started/" target="_blank" rel="noopener">built by the creators of Material for MkDocs</a>, with the same batteries-included approach. Run <a href="https://zensical.org/docs/create-your-site/" target="_blank" rel="noopener"><code>zensical new .</code></a> to create the project, then <code>zensical serve</code> to preview the site as you write. An existing MkDocs site can move over too, since Zensical <a href="https://zensical.org/docs/compatibility/mkdocs/" target="_blank" rel="noopener">can build MkDocs projects without changes</a>.</p>
+<h3>Material for MkDocs</h3>
+<p>Use Material for MkDocs on an existing MkDocs site. It's <a href="https://squidfunk.github.io/mkdocs-material/getting-started/" target="_blank" rel="noopener">a documentation framework built on MkDocs</a>: you write Markdown, and it needs no HTML, CSS, or JavaScript from you. A plain MkDocs site switches over once you <a href="https://squidfunk.github.io/mkdocs-material/creating-your-site/#minimal-configuration" target="_blank" rel="noopener">set <code>theme: name: material</code></a> in <code>mkdocs.yml</code>. Its own docs name <a href="https://squidfunk.github.io/mkdocs-material/alternatives/#zensical" target="_blank" rel="noopener">Zensical as its successor from the same team</a>, and send both new projects and existing Material sites there. Before you move, Zensical's migration guide says to <a href="https://zensical.org/docs/compatibility/mkdocs/migration/#adopt-zensical-gradually" target="_blank" rel="noopener">check that every MkDocs plugin you depend on is supported</a>.</p>
+<h3>pdoc</h3>
+<p>Pick pdoc when your docs are the API reference alone. For substantially more complex needs, its own docs <a href="https://pdoc.dev/docs/pdoc.html#limitations" target="_blank" rel="noopener">recommend Sphinx</a>. pdoc <a href="https://pdoc.dev/" target="_blank" rel="noopener">requires no configuration</a>, follows your module hierarchy, links between identifiers, and understands numpydoc or Google-style docstrings. <a href="https://pdoc.dev/docs/pdoc.html#quickstart" target="_blank" rel="noopener">Run <code>pdoc my_module</code></a> to preview the docs in your browser, and they reload as you edit.</p>
+<h3>Diagrams</h3>
+<p>Use Diagrams to draw your cloud architecture in Python code instead of a design tool, so <a href="https://diagrams.mingrammer.com/" target="_blank" rel="noopener">version control tracks the diagram's changes</a> like any other code. Connect nodes with <code>&gt;&gt;</code> inside a <code>with Diagram(&quot;Web Service&quot;):</code> block and <a href="https://diagrams.mingrammer.com/docs/getting-started/installation#quick-start" target="_blank" rel="noopener">run the script</a>: Graphviz renders the diagram to an image file.</p>
+<h3>More Sphinx resources</h3>
+<p>For Sphinx extensions, themes, and tutorials, see <a href="https://github.com/ygzgxyz/awesome-sphinxdoc" target="_blank" rel="noopener">awesome-sphinxdoc</a>.</p>
+</div>
+  </div>
+</section>
+
+<section class="final-cta" data-nosnippet>
+  <div class="section-shell">
+    <p class="section-label">Contribute</p>
+    <h2>Know a project that belongs here?</h2>
+    <p>Tell us what it does and why it stands out.</p>
+    <div class="final-cta-actions">
+      <a
+        href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+        class="hero-action hero-action-primary"
+        target="_blank"
+        rel="noopener"
+        >Submit a project</a
+      >
+      <a
+        href="https://github.com/vinta/awesome-python"
+        class="hero-action hero-action-secondary"
+        target="_blank"
+        rel="noopener"
+        >Star the repository</a
+      >
+    </div>
+  </div>
+</section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-left">
+        <a href="/" class="footer-brand">Awesome Python</a>
+        <span class="footer-sep">/</span>
+        <a href="/sponsorship/">Sponsorship</a>
+      </div>
+      <div class="footer-links">
+        <span
+          >Made by
+          <a href="https://vinta.ws/" target="_blank" rel="noopener"
+            >Vinta</a
+          ></span
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://github.com/vinta" target="_blank" rel="noopener"
+          >GitHub</a
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://x.com/vinta" target="_blank" rel="noopener"
+          >X (Twitter)</a
+        >
+      </div>
+    </footer>
+
+    <script src="/static/main.js?v=6b343226c7aa"></script>
+  </body>
+</html>

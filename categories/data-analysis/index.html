@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Python Data Analysis Libraries - Awesome Python</title>
+    <meta name="description" content="Start with pandas, the Python data analysis library for exploring tables in memory. Move pipelines over large files to Polars, and let Ibis query your SQL database." />
+    <link rel="canonical" href="https://awesome-python.com/categories/data-analysis/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Python Data Analysis Libraries - Awesome Python" />
+    <meta property="og:description" content="Start with pandas, the Python data analysis library for exploring tables in memory. Move pipelines over large files to Polars, and let Ibis query your SQL database." />
+    <meta property="og:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta property="og:url" content="https://awesome-python.com/categories/data-analysis/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Python Data Analysis Libraries - Awesome Python" />
+    <meta name="twitter:description" content="Start with pandas, the Python data analysis library for exploring tables in memory. Move pipelines over large files to Polars, and let Ibis query your SQL database." />
+    <meta name="twitter:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta name="theme-color" content="#1c1410" />
+    <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="/static/fonts/cormorant-garamond-600-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/static/fonts/manrope-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/static/style.css?v=5715775221a9" />
+    <script>
+      // Local previews must not report to the production property.
+      if (["localhost", "127.0.0.1"].includes(location.hostname)) {
+        window["ga-disable-G-0LMLYE0HER"] = true;
+      }
+    </script>
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-0LMLYE0HER"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-0LMLYE0HER");
+    </script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://awesome-python.com/#website", "@type": "WebSite", "inLanguage": "en", "name": "Awesome Python", "sameAs": "https://github.com/vinta/awesome-python", "url": "https://awesome-python.com/"}, {"@id": "https://awesome-python.com/categories/data-analysis/", "@type": "CollectionPage", "description": "Start with pandas, the Python data analysis library for exploring tables in memory. Move pipelines over large files to Polars, and let Ibis query your SQL database.", "inLanguage": "en", "isPartOf": {"@id": "https://awesome-python.com/#website", "@type": "WebSite"}, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "name": "pandas", "position": 1, "url": "https://github.com/pandas-dev/pandas"}, {"@type": "ListItem", "name": "polars", "position": 2, "url": "https://github.com/pola-rs/polars"}, {"@type": "ListItem", "name": "ibis-framework", "position": 3, "url": "https://github.com/ibis-project/ibis"}], "numberOfItems": 3}, "name": "Python Data Analysis Libraries", "url": "https://awesome-python.com/categories/data-analysis/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://awesome-python.com/", "name": "Awesome Python", "position": 1}, {"@type": "ListItem", "item": "https://awesome-python.com/categories/data-analysis/", "name": "Data Analysis", "position": 2}]}]}</script>
+  </head>
+  <body>
+    <a href="#content" class="skip-link">Skip to content</a>
+
+<header class="category-hero">
+  <div class="hero-noise" aria-hidden="true"></div>
+
+  <div class="category-hero-shell">
+    <nav class="hero-topbar category-topbar" aria-label="Site">
+      <a href="/" class="hero-brand-mini">Awesome Python</a>
+      <div class="hero-topbar-actions">
+        <a href="/#library-index" class="hero-topbar-link">All projects</a>
+        <a
+          href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+          class="hero-topbar-link"
+          target="_blank"
+          rel="noopener"
+          >Submit a project</a
+        >
+        <a href="/sponsorship/" class="hero-topbar-link hero-topbar-link-strong">Sponsorship</a>
+      </div>
+    </nav>
+
+    <div class="category-hero-copy">
+      <h1>Data Analysis</h1>
+      <div class="category-intro"><p>Start with pandas, the Python data analysis library for exploring tables in memory. Move pipelines over large files to Polars, and let Ibis query your SQL database.</p>
+<p>How to choose:</p>
+<ul>
+<li>Exploring and cleaning tables that fit in memory: <a href="#entry-pandas">pandas</a></li>
+<li>Data headed for statistics, plotting, or machine learning libraries: <a href="#entry-pandas">pandas</a></li>
+<li>A repeatable pipeline over large files, even ones larger than memory: <a href="#entry-polars">Polars</a></li>
+<li>Data that stays in a SQL database or warehouse: <a href="#entry-ibis-framework">Ibis</a></li>
+<li>The same code run locally, then on a production engine: <a href="#entry-ibis-framework">Ibis</a></li>
+</ul>
+</div>
+      <nav class="jump-links" aria-label="On this page">
+        <a class="jump-link" href="#guide">Data Analysis guide</a>
+      </nav>
+    </div>
+
+  </div>
+</header>
+    <main id="content">
+      <noscript
+        ><div class="noscript-msg" data-nosnippet>
+          Search, sorting, and row details need JavaScript. The full list is also on
+          <a href="https://github.com/vinta/awesome-python">GitHub</a>.
+        </div></noscript
+      >
+<section class="sponsor-band" aria-labelledby="sponsor-heading" data-nosnippet>
+  <div class="section-shell sponsor-shell">
+    <header class="sponsor-meta">
+      <p class="section-label" id="sponsor-heading">Sponsors</p>
+      <a class="sponsor-become" href="/sponsorship/"> Become a sponsor </a>
+    </header>
+    <ul class="sponsor-list">
+      <li class="sponsor">
+        <a
+          class="sponsor-link"
+          href="https://ipulseai.com?utm_source=awesome-python&amp;utm_medium=sponsorship&amp;utm_campaign=sponsor&amp;utm_content=website"
+          target="_blank"
+          rel="sponsored noopener"
+        >
+          <span class="sponsor-name">iPulse AI</span>
+        </a>
+        <p class="sponsor-desc">Open Agentic Investment Research Platform. Inspect deep multi-agent market forecasts and stock picks.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="results-section" id="library-index">
+  <div class="results-intro section-shell" data-nosnippet>
+    <p class="order-note">
+Listed in editorial order.      <strong>Click a column header</strong> to re-sort the whole list.
+    </p>
+    <p class="results-note">
+Press <kbd>/</kbd> to search. Tags open their category. Click a row for
+      details.
+    </p>
+  </div>
+
+  <div class="controls section-shell" data-nosnippet>
+    <h2 class="sr-only">Search and filter</h2>
+    <div class="search-wrap">
+      <svg
+        class="search-icon"
+        aria-hidden="true"
+        width="16"
+        height="16"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <circle cx="11" cy="11" r="8" />
+        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+      </svg>
+      <input
+        type="search"
+        class="search"
+        placeholder="Search 3 projects in Data Analysis…"
+        data-short-placeholder="Search 3 projects…"
+        aria-label="Search projects"
+      />
+    </div>
+  </div>
+
+  <h2 class="sr-only">Results</h2>
+  <div
+    class="table-wrap"
+    tabindex="0"
+    role="region"
+    aria-label="Projects table"
+  >
+    <table class="table" data-default-sort="editorial">
+      <thead>
+        <tr>
+          <th class="col-num"><span class="sr-only">Row number</span></th>
+          <th class="col-name" data-sort="name">
+            <button type="button" class="sort-btn">Project Name</button>
+          </th>
+          <th class="col-downloads" data-sort="downloads">
+            <button type="button" class="sort-btn" title="PyPI downloads, last 30 days">PyPI Downloads</button>
+          </th>
+          <th class="col-stars" data-sort="stars">
+            <button type="button" class="sort-btn">GitHub Stars</button>
+          </th>
+          <th class="col-commit" data-sort="commit-time">
+            <button type="button" class="sort-btn">Last Commit</button>
+          </th>
+          <th class="col-cat">Tags</th>
+          <th class="col-arrow">
+            <button class="back-to-top" aria-label="Back to top">
+              <span class="back-to-top-label">Top</span> &uarr;
+            </button>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+                <tr
+          class="row"
+id="entry-pandas"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-1"
+        >
+          <td class="col-num">1</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/pandas-dev/pandas" target="_blank" rel="noopener"
+              >pandas</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Data Analysis</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag active repeats-heading"
+              href="/categories/data-analysis/"
+              >Data Analysis</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A library providing high-performance, easy-to-use data structures and data analysis tools.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-1">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/pandas-dev/pandas"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/pandas-dev/pandas</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-polars"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-2"
+        >
+          <td class="col-num">2</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/pola-rs/polars" target="_blank" rel="noopener"
+              >polars</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Data Analysis</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag active repeats-heading"
+              href="/categories/data-analysis/"
+              >Data Analysis</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A fast DataFrame library implemented in Rust with a Python API.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-2">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/pola-rs/polars"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/pola-rs/polars</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-ibis-framework"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-3"
+        >
+          <td class="col-num">3</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/ibis-project/ibis" target="_blank" rel="noopener"
+              >ibis-framework</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Data Analysis</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag active repeats-heading"
+              href="/categories/data-analysis/"
+              >Data Analysis</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A portable Python dataframe library with a single API for 20+ backends.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-3">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/ibis-project/ibis"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/ibis-project/ibis</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+
+      </tbody>
+    </table>
+  </div>
+
+  <div class="no-results" hidden data-nosnippet>
+    <p>No projects match your search.</p>
+    <p class="no-results-hint">
+      Try a broader term, or
+      <button class="no-results-clear">browse all projects</button>.
+    </p>
+  </div>
+</section>
+
+<section class="guide-band" id="guide">
+  <div class="guide-section section-shell">
+    <h2>Data Analysis guide</h2>
+    <div class="guide-body"><h3>pandas</h3>
+<p>Pick pandas to explore and clean tables that fit in memory, and when the next step is a statistics, plotting, or machine learning library. Its docs call it <a href="https://pandas.pydata.org/docs/getting_started/index.html" target="_blank" rel="noopener">the right tool for tabular data</a>, like spreadsheets and database tables. It's also <a href="https://pandas.pydata.org/docs/getting_started/overview.html" target="_blank" rel="noopener">built to integrate well with many third-party libraries</a> in scientific Python. Load data with a <code>read_*</code> function, like <code>read_csv()</code>, and work on whole columns, since <a href="https://pandas.pydata.org/docs/getting_started/intro_tutorials/05_add_columns.html" target="_blank" rel="noopener">operations are element-wise, with no need to loop over rows</a>. pandas keeps everything in memory. Its docs say <a href="https://pandas.pydata.org/docs/user_guide/scale.html" target="_blank" rel="noopener">datasets that are a sizable fraction of memory become unwieldy</a>, so take those to Polars.</p>
+<h3>Polars</h3>
+<p>Pick Polars for repeatable pipelines over large files, and for data that outgrows pandas on one machine. Its Rust engine <a href="https://docs.pola.rs/" target="_blank" rel="noopener">uses all your cores, optimizes each query, and handles datasets much larger than your RAM</a>. <a href="https://docs.pola.rs/user-guide/concepts/lazy-api/" target="_blank" rel="noopener">Prefer the lazy API</a> unless you're exploring and don't yet know what the query will look like. Start from a file with a <code>scan_*</code> function like <code>pl.scan_csv()</code>, so <a href="https://docs.pola.rs/user-guide/lazy/using/" target="_blank" rel="noopener">the optimizer may read less of the file</a>. Then write expressions inside contexts like <code>filter()</code>, <code>with_columns()</code>, and <code>group_by()</code>, and call <code>.collect()</code> at the end.</p>
+<h3>Ibis</h3>
+<p>Pick Ibis when your data lives in a SQL database or warehouse, or when the same analysis should run on your laptop and then on a production engine. Ibis <a href="https://ibis-project.org/why" target="_blank" rel="noopener">compiles one dataframe API into each backend's native language</a>, so the engine itself does the work. Local data runs on DuckDB by default. Its syntax borrows from pandas, but <a href="https://ibis-project.org/tutorials/coming-from/pandas" target="_blank" rel="noopener">its primary domain is SQL</a>: rows have no guaranteed order, and nothing runs until you call a method like <code>to_pandas()</code>. Connect with <code>ibis.connect()</code>: <a href="https://ibis-project.org/" target="_blank" rel="noopener">going from local to remote takes changing that single line</a>.</p>
+</div>
+  </div>
+</section>
+
+<section class="final-cta" data-nosnippet>
+  <div class="section-shell">
+    <p class="section-label">Contribute</p>
+    <h2>Know a project that belongs here?</h2>
+    <p>Tell us what it does and why it stands out.</p>
+    <div class="final-cta-actions">
+      <a
+        href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+        class="hero-action hero-action-primary"
+        target="_blank"
+        rel="noopener"
+        >Submit a project</a
+      >
+      <a
+        href="https://github.com/vinta/awesome-python"
+        class="hero-action hero-action-secondary"
+        target="_blank"
+        rel="noopener"
+        >Star the repository</a
+      >
+    </div>
+  </div>
+</section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-left">
+        <a href="/" class="footer-brand">Awesome Python</a>
+        <span class="footer-sep">/</span>
+        <a href="/sponsorship/">Sponsorship</a>
+      </div>
+      <div class="footer-links">
+        <span
+          >Made by
+          <a href="https://vinta.ws/" target="_blank" rel="noopener"
+            >Vinta</a
+          ></span
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://github.com/vinta" target="_blank" rel="noopener"
+          >GitHub</a
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://x.com/vinta" target="_blank" rel="noopener"
+          >X (Twitter)</a
+        >
+      </div>
+    </footer>
+
+    <script src="/static/main.js?v=6b343226c7aa"></script>
+  </body>
+</html>

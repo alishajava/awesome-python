@@ -1,0 +1,1522 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Python Science Libraries - Awesome Python</title>
+    <meta name="description" content="NumPy arrays are the base of Python scientific computing, and SciPy runs the algorithms on them. When a loop won&#39;t vectorize, compile it with Numba." />
+    <link rel="canonical" href="https://awesome-python.com/categories/science/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Python Science Libraries - Awesome Python" />
+    <meta property="og:description" content="NumPy arrays are the base of Python scientific computing, and SciPy runs the algorithms on them. When a loop won&#39;t vectorize, compile it with Numba." />
+    <meta property="og:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta property="og:url" content="https://awesome-python.com/categories/science/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Python Science Libraries - Awesome Python" />
+    <meta name="twitter:description" content="NumPy arrays are the base of Python scientific computing, and SciPy runs the algorithms on them. When a loop won&#39;t vectorize, compile it with Numba." />
+    <meta name="twitter:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta name="theme-color" content="#1c1410" />
+    <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="/static/fonts/cormorant-garamond-600-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/static/fonts/manrope-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/static/style.css?v=5715775221a9" />
+    <script>
+      // Local previews must not report to the production property.
+      if (["localhost", "127.0.0.1"].includes(location.hostname)) {
+        window["ga-disable-G-0LMLYE0HER"] = true;
+      }
+    </script>
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-0LMLYE0HER"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-0LMLYE0HER");
+    </script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://awesome-python.com/#website", "@type": "WebSite", "inLanguage": "en", "name": "Awesome Python", "sameAs": "https://github.com/vinta/awesome-python", "url": "https://awesome-python.com/"}, {"@id": "https://awesome-python.com/categories/science/", "@type": "CollectionPage", "description": "NumPy arrays are the base of Python scientific computing, and SciPy runs the algorithms on them. When a loop won\u0027t vectorize, compile it with Numba.", "inLanguage": "en", "isPartOf": {"@id": "https://awesome-python.com/#website", "@type": "WebSite"}, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "name": "numpy", "position": 1, "url": "https://github.com/numpy/numpy"}, {"@type": "ListItem", "name": "scipy", "position": 2, "url": "https://github.com/scipy/scipy"}, {"@type": "ListItem", "name": "numba", "position": 3, "url": "https://github.com/numba/numba"}, {"@type": "ListItem", "name": "sympy", "position": 4, "url": "https://github.com/sympy/sympy"}, {"@type": "ListItem", "name": "statsmodels", "position": 5, "url": "https://github.com/statsmodels/statsmodels"}, {"@type": "ListItem", "name": "pgmpy", "position": 6, "url": "https://github.com/pgmpy/pgmpy"}, {"@type": "ListItem", "name": "rdkit", "position": 7, "url": "https://github.com/rdkit/rdkit"}, {"@type": "ListItem", "name": "biopython", "position": 8, "url": "https://github.com/biopython/biopython"}, {"@type": "ListItem", "name": "pint", "position": 9, "url": "https://github.com/hgrecco/pint"}, {"@type": "ListItem", "name": "astropy", "position": 10, "url": "https://github.com/astropy/astropy"}, {"@type": "ListItem", "name": "obspy", "position": 11, "url": "https://github.com/obspy/obspy"}, {"@type": "ListItem", "name": "pymc", "position": 12, "url": "https://github.com/pymc-devs/pymc"}, {"@type": "ListItem", "name": "simpy", "position": 13, "url": "https://gitlab.com/team-simpy/simpy"}, {"@type": "ListItem", "name": "mesa", "position": 14, "url": "https://github.com/mesa/mesa"}, {"@type": "ListItem", "name": "networkx", "position": 15, "url": "https://github.com/networkx/networkx"}, {"@type": "ListItem", "name": "shapely", "position": 16, "url": "https://github.com/shapely/shapely"}, {"@type": "ListItem", "name": "colour-science", "position": 17, "url": "https://github.com/colour-science/colour"}, {"@type": "ListItem", "name": "manim", "position": 18, "url": "https://github.com/ManimCommunity/manim"}], "numberOfItems": 18}, "name": "Python Science Libraries", "url": "https://awesome-python.com/categories/science/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://awesome-python.com/", "name": "Awesome Python", "position": 1}, {"@type": "ListItem", "item": "https://awesome-python.com/categories/science/", "name": "Science", "position": 2}]}]}</script>
+  </head>
+  <body>
+    <a href="#content" class="skip-link">Skip to content</a>
+
+<header class="category-hero">
+  <div class="hero-noise" aria-hidden="true"></div>
+
+  <div class="category-hero-shell">
+    <nav class="hero-topbar category-topbar" aria-label="Site">
+      <a href="/" class="hero-brand-mini">Awesome Python</a>
+      <div class="hero-topbar-actions">
+        <a href="/#library-index" class="hero-topbar-link">All projects</a>
+        <a
+          href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+          class="hero-topbar-link"
+          target="_blank"
+          rel="noopener"
+          >Submit a project</a
+        >
+        <a href="/sponsorship/" class="hero-topbar-link hero-topbar-link-strong">Sponsorship</a>
+      </div>
+    </nav>
+
+    <div class="category-hero-copy">
+      <h1>Science</h1>
+      <div class="category-intro"><p>NumPy arrays are the base of Python scientific computing, and SciPy runs the algorithms on them. When a loop won't vectorize, compile it with Numba.</p>
+<p>How to choose:</p>
+<ul>
+<li>Arrays and math on whole arrays: <a href="#entry-numpy">NumPy</a></li>
+<li>Optimization, integration, interpolation, and other algorithms: <a href="#entry-scipy">SciPy</a></li>
+<li>Numeric loops that won't vectorize: <a href="#entry-numba">Numba</a></li>
+<li>Exact, symbolic math: <a href="#entry-sympy">SymPy</a></li>
+<li>Estimating and testing statistical models: <a href="#entry-statsmodels">statsmodels</a>, or <a href="#entry-pgmpy">pgmpy</a> for causal graphs</li>
+<li>Molecules: <a href="#entry-rdkit">RDKit</a>, or <a href="#entry-biopython">Biopython</a> for biological sequences</li>
+<li>Physical units: <a href="#entry-pint">Pint</a>, or <a href="#entry-astropy">Astropy</a> and <a href="#entry-obspy">ObsPy</a> for astronomy and seismology</li>
+<li>Bayesian models with priors and posteriors: <a href="#entry-pymc">PyMC</a></li>
+<li>Processes queuing for shared resources: <a href="#entry-simpy">SimPy</a>, or <a href="#entry-mesa">Mesa</a> for agent-based models</li>
+<li>Graphs and networks: <a href="#entry-networkx">NetworkX</a></li>
+<li>Points, lines, and polygons in a plane: <a href="#entry-shapely">Shapely</a></li>
+<li>Colour science conversions: <a href="#entry-colour-science">Colour</a></li>
+<li>Animated math videos: <a href="#entry-manim">Manim</a></li>
+</ul>
+</div>
+      <nav class="jump-links" aria-label="On this page">
+        <a class="jump-link" href="#core">Core</a>
+        <a class="jump-link" href="#symbolic-mathematics">Symbolic Mathematics</a>
+        <a class="jump-link" href="#statistics">Statistics</a>
+        <a class="jump-link" href="#biology-and-chemistry">Biology and Chemistry</a>
+        <a class="jump-link" href="#physics-and-engineering">Physics and Engineering</a>
+        <a class="jump-link" href="#simulation-and-modeling">Simulation and Modeling</a>
+        <a class="jump-link" href="#graphs-and-networks">Graphs and Networks</a>
+        <a class="jump-link" href="#computational-geometry">Computational Geometry</a>
+        <a class="jump-link" href="#other">Other</a>
+        <a class="jump-link" href="#guide">Science guide</a>
+      </nav>
+    </div>
+
+  </div>
+</header>
+    <main id="content">
+      <noscript
+        ><div class="noscript-msg" data-nosnippet>
+          Search, sorting, and row details need JavaScript. The full list is also on
+          <a href="https://github.com/vinta/awesome-python">GitHub</a>.
+        </div></noscript
+      >
+<section class="sponsor-band" aria-labelledby="sponsor-heading" data-nosnippet>
+  <div class="section-shell sponsor-shell">
+    <header class="sponsor-meta">
+      <p class="section-label" id="sponsor-heading">Sponsors</p>
+      <a class="sponsor-become" href="/sponsorship/"> Become a sponsor </a>
+    </header>
+    <ul class="sponsor-list">
+      <li class="sponsor">
+        <a
+          class="sponsor-link"
+          href="https://ipulseai.com?utm_source=awesome-python&amp;utm_medium=sponsorship&amp;utm_campaign=sponsor&amp;utm_content=website"
+          target="_blank"
+          rel="sponsored noopener"
+        >
+          <span class="sponsor-name">iPulse AI</span>
+        </a>
+        <p class="sponsor-desc">Open Agentic Investment Research Platform. Inspect deep multi-agent market forecasts and stock picks.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="results-section" id="library-index">
+  <div class="results-intro section-shell" data-nosnippet>
+    <p class="order-note">
+Listed in editorial order, grouped by use case.      <strong>Click a column header</strong> to re-sort the whole list.
+    </p>
+    <p class="results-note">
+Press <kbd>/</kbd> to search. Tags open their category. Click a row for
+      details.
+    </p>
+  </div>
+
+  <div class="controls section-shell" data-nosnippet>
+    <h2 class="sr-only">Search and filter</h2>
+    <div class="search-wrap">
+      <svg
+        class="search-icon"
+        aria-hidden="true"
+        width="16"
+        height="16"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <circle cx="11" cy="11" r="8" />
+        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+      </svg>
+      <input
+        type="search"
+        class="search"
+        placeholder="Search 18 projects in Science…"
+        data-short-placeholder="Search 18 projects…"
+        aria-label="Search projects"
+      />
+    </div>
+  </div>
+
+  <h2 class="sr-only">Results</h2>
+  <div
+    class="table-wrap"
+    tabindex="0"
+    role="region"
+    aria-label="Projects table"
+  >
+    <table class="table" data-default-sort="editorial">
+      <thead>
+        <tr>
+          <th class="col-num"><span class="sr-only">Row number</span></th>
+          <th class="col-name" data-sort="name">
+            <button type="button" class="sort-btn">Project Name</button>
+          </th>
+          <th class="col-downloads" data-sort="downloads">
+            <button type="button" class="sort-btn" title="PyPI downloads, last 30 days">PyPI Downloads</button>
+          </th>
+          <th class="col-stars" data-sort="stars">
+            <button type="button" class="sort-btn">GitHub Stars</button>
+          </th>
+          <th class="col-commit" data-sort="commit-time">
+            <button type="button" class="sort-btn">Last Commit</button>
+          </th>
+          <th class="col-cat">Tags</th>
+          <th class="col-arrow">
+            <button class="back-to-top" aria-label="Back to top">
+              <span class="back-to-top-label">Top</span> &uarr;
+            </button>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="core">
+<a href="/categories/science/core/">Core</a>              <span class="group-count">3 projects</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-numpy"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-1"
+        >
+          <td class="col-num">1</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/numpy/numpy" target="_blank" rel="noopener"
+              >numpy</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/science/#core">
+              Core
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/science/"
+              >Science</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A fundamental package for scientific computing with Python.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-1">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/numpy/numpy"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/numpy/numpy</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-scipy"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-2"
+        >
+          <td class="col-num">2</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/scipy/scipy" target="_blank" rel="noopener"
+              >scipy</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/science/#core">
+              Core
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/science/"
+              >Science</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Fundamental algorithms for scientific computing in Python.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-2">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/scipy/scipy"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/scipy/scipy</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-numba"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-3"
+        >
+          <td class="col-num">3</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/numba/numba" target="_blank" rel="noopener"
+              >numba</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/science/#core">
+              Core
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/science/"
+              >Science</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A NumPy-aware JIT compiler for Python, using LLVM.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-3">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/numba/numba"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/numba/numba</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="symbolic-mathematics">
+<a href="/categories/science/symbolic-mathematics/">Symbolic Mathematics</a>              <span class="group-count">1 project</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-sympy"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-4"
+        >
+          <td class="col-num">4</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/sympy/sympy" target="_blank" rel="noopener"
+              >sympy</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/science/#symbolic-mathematics">
+              Symbolic Mathematics
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/science/"
+              >Science</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A Python library for symbolic mathematics.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-4">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/sympy/sympy"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/sympy/sympy</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="statistics">
+<a href="/categories/science/statistics/">Statistics</a>              <span class="group-count">2 projects</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-statsmodels"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-5"
+        >
+          <td class="col-num">5</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/statsmodels/statsmodels" target="_blank" rel="noopener"
+              >statsmodels</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/science/#statistics">
+              Statistics
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/science/"
+              >Science</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Statistical modeling and econometrics in Python.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-5">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/statsmodels/statsmodels"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/statsmodels/statsmodels</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-pgmpy"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-6"
+        >
+          <td class="col-num">6</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/pgmpy/pgmpy" target="_blank" rel="noopener"
+              >pgmpy</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/science/#statistics">
+              Statistics
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/science/"
+              >Science</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A Python library for causal and probabilistic reasoning with graphical models.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-6">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/pgmpy/pgmpy"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/pgmpy/pgmpy</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="biology-and-chemistry">
+<a href="/categories/science/biology-and-chemistry/">Biology and Chemistry</a>              <span class="group-count">2 projects</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-rdkit"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-7"
+        >
+          <td class="col-num">7</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/rdkit/rdkit" target="_blank" rel="noopener"
+              >rdkit</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/science/#biology-and-chemistry">
+              Biology and Chemistry
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/science/"
+              >Science</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Cheminformatics and machine learning software.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-7">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/rdkit/rdkit"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/rdkit/rdkit</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-biopython"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-8"
+        >
+          <td class="col-num">8</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/biopython/biopython" target="_blank" rel="noopener"
+              >biopython</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/science/#biology-and-chemistry">
+              Biology and Chemistry
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/science/"
+              >Science</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Biopython is a set of freely available tools for biological computation.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-8">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/biopython/biopython"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/biopython/biopython</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="physics-and-engineering">
+<a href="/categories/science/physics-and-engineering/">Physics and Engineering</a>              <span class="group-count">3 projects</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-pint"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-9"
+        >
+          <td class="col-num">9</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/hgrecco/pint" target="_blank" rel="noopener"
+              >pint</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/science/#physics-and-engineering">
+              Physics and Engineering
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/science/"
+              >Science</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Operate and manipulate physical quantities with units and dimensional analysis.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-9">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/hgrecco/pint"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/hgrecco/pint</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-astropy"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-10"
+        >
+          <td class="col-num">10</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/astropy/astropy" target="_blank" rel="noopener"
+              >astropy</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/science/#physics-and-engineering">
+              Physics and Engineering
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/science/"
+              >Science</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A community Python library for astronomy.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-10">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/astropy/astropy"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/astropy/astropy</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-obspy"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-11"
+        >
+          <td class="col-num">11</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/obspy/obspy" target="_blank" rel="noopener"
+              >obspy</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/science/#physics-and-engineering">
+              Physics and Engineering
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/science/"
+              >Science</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A Python toolbox for seismology.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-11">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/obspy/obspy"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/obspy/obspy</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="simulation-and-modeling">
+<a href="/categories/science/simulation-and-modeling/">Simulation and Modeling</a>              <span class="group-count">3 projects</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-pymc"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-12"
+        >
+          <td class="col-num">12</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/pymc-devs/pymc" target="_blank" rel="noopener"
+              >pymc</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/science/#simulation-and-modeling">
+              Simulation and Modeling
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/science/"
+              >Science</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Probabilistic programming and Bayesian modeling in Python.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-12">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/pymc-devs/pymc"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/pymc-devs/pymc</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-simpy"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-13"
+        >
+          <td class="col-num">13</td>
+          <td class="col-name">
+            <a class="project-link" href="https://gitlab.com/team-simpy/simpy" target="_blank" rel="noopener"
+              >simpy</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+<span class="source-badge"
+              >GitLab</span
+            >          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/science/#simulation-and-modeling">
+              Simulation and Modeling
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/science/"
+              >Science</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A process-based discrete-event simulation framework.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-13">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://gitlab.com/team-simpy/simpy"
+                  target="_blank"
+                  rel="noopener"
+                  >gitlab.com/team-simpy/simpy</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-mesa"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-14"
+        >
+          <td class="col-num">14</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/mesa/mesa" target="_blank" rel="noopener"
+              >mesa</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/science/#simulation-and-modeling">
+              Simulation and Modeling
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/science/"
+              >Science</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">An agent-based modeling framework for building, analyzing, and visualizing complex system simulations.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-14">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/mesa/mesa"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/mesa/mesa</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="graphs-and-networks">
+<a href="/categories/science/graphs-and-networks/">Graphs and Networks</a>              <span class="group-count">1 project</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-networkx"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-15"
+        >
+          <td class="col-num">15</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/networkx/networkx" target="_blank" rel="noopener"
+              >networkx</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/science/#graphs-and-networks">
+              Graphs and Networks
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/science/"
+              >Science</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">High-productivity software for complex networks.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-15">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/networkx/networkx"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/networkx/networkx</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="computational-geometry">
+<a href="/categories/science/computational-geometry/">Computational Geometry</a>              <span class="group-count">1 project</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-shapely"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-16"
+        >
+          <td class="col-num">16</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/shapely/shapely" target="_blank" rel="noopener"
+              >shapely</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/science/#computational-geometry">
+              Computational Geometry
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/science/"
+              >Science</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Manipulation and analysis of geometric objects in the Cartesian plane.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-16">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/shapely/shapely"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/shapely/shapely</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="other">
+<a href="/categories/science/other/">Other</a>              <span class="group-count">2 projects</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-colour-science"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-17"
+        >
+          <td class="col-num">17</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/colour-science/colour" target="_blank" rel="noopener"
+              >colour-science</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/science/#other">
+              Other
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/science/"
+              >Science</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Implementing a comprehensive number of colour theory transformations and algorithms.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-17">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/colour-science/colour"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/colour-science/colour</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-manim"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-18"
+        >
+          <td class="col-num">18</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/ManimCommunity/manim" target="_blank" rel="noopener"
+              >manim</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/science/#other">
+              Other
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/science/"
+              >Science</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">An animation engine for explanatory math videos.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-18">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/ManimCommunity/manim"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/ManimCommunity/manim</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+
+      </tbody>
+    </table>
+  </div>
+
+  <div class="no-results" hidden data-nosnippet>
+    <p>No projects match your search.</p>
+    <p class="no-results-hint">
+      Try a broader term, or
+      <button class="no-results-clear">browse all projects</button>.
+    </p>
+  </div>
+</section>
+
+<section class="guide-band" id="guide">
+  <div class="guide-section section-shell">
+    <h2>Science guide</h2>
+    <div class="guide-body"><h3>NumPy</h3>
+<p>Start with NumPy: much of the scientific Python software <a href="https://numpy.org/doc/stable/user/whatisnumpy.html" target="_blank" rel="noopener">takes and returns NumPy arrays</a>, so you need them even when another library does the work. Write math on whole arrays instead of Python loops. NumPy calls this <a href="https://numpy.org/doc/stable/user/whatisnumpy.html#why-is-numpy-fast" target="_blank" rel="noopener">vectorization</a>, and the looping runs in pre-compiled C code behind the scenes.</p>
+<h3>SciPy</h3>
+<p>Add SciPy for the algorithms you run on those arrays: it covers <a href="https://scipy.org/" target="_blank" rel="noopener">optimization, integration, interpolation, eigenvalue problems, differential equations, and statistics</a>, plus data structures like sparse matrices. Its algorithms live in subpackages such as <code>optimize</code>, <code>integrate</code>, and <code>stats</code>, and its docs say to <a href="https://docs.scipy.org/doc/scipy/reference/index.html#guidelines-for-importing-functions-from-scipy" target="_blank" rel="noopener">import through those namespaces</a>, like <code>from scipy import optimize</code>, then <code>optimize.curve_fit()</code>.</p>
+<h3>Numba</h3>
+<p>Reach for Numba when a numeric loop won't vectorize, like a step that depends on the one before it. Numba is <a href="https://numba.pydata.org/" target="_blank" rel="noopener">designed to be used with NumPy arrays and functions</a>. Its docs say it's <a href="https://numba.readthedocs.io/en/stable/user/performance-tips.html#loops" target="_blank" rel="noopener">perfectly happy with loops</a>, so write the loop the plain way, as you would in C. Decorate the function with <code>@njit</code>, which compiles it in <a href="https://numba.readthedocs.io/en/stable/user/5minguide.html#what-is-object-mode" target="_blank" rel="noopener">nopython mode, the recommended way to use Numba</a>.</p>
+<h3>SymPy</h3>
+<p>Use SymPy for symbolic math, where <a href="https://docs.sympy.org/latest/tutorials/intro-tutorial/intro.html" target="_blank" rel="noopener">expressions are represented exactly</a>, not approximately, and variables stay as symbols. Most computer algebra systems invent their own language, while SymPy is <a href="https://www.sympy.org/en/index.html" target="_blank" rel="noopener">written entirely in Python</a> and embeds in your own code as a library. It <a href="https://docs.sympy.org/latest/explanation/best-practices.html#separate-symbolic-and-numeric-code" target="_blank" rel="noopener">isn't designed to work with NumPy arrays</a>, so its docs suggest two steps. Define symbols with <code>symbols()</code> and model the problem symbolically, then turn the result into a numeric function with <code>lambdify()</code> that runs on NumPy arrays.</p>
+<h3>statsmodels</h3>
+<p>Pick statsmodels to estimate a statistical model and test it, not only to predict with it. Its FAQ says it <a href="https://www.statsmodels.org/stable/faq.html#what-is-statsmodels" target="_blank" rel="noopener">focuses more on the statistics and diagnostics underlying the models</a> than on cutting-edge predictive models, and its results are tested against existing statistical packages. Fitting typically takes <a href="https://www.statsmodels.org/stable/gettingstarted.html" target="_blank" rel="noopener">three steps</a>: describe the model, fit it, and read the results with <code>summary()</code>. Write the model as <a href="https://www.statsmodels.org/stable/index.html#introduction" target="_blank" rel="noopener">an R-style formula on a pandas DataFrame</a> through <code>statsmodels.formula.api</code>.</p>
+<h3>pgmpy</h3>
+<p>Pick pgmpy when your question is about cause and effect between variables, modeled as a graph. It covers <a href="https://pgmpy.org/" target="_blank" rel="noopener">the full workflow</a>, from learning causal graphs from data to estimating causal effects, running probabilistic inference, and simulating data from fitted models. Its docs start with <a href="https://pgmpy.org/documentation.html" target="_blank" rel="noopener">learning the graph</a>, then estimating its conditional probability distributions from data.</p>
+<h3>RDKit</h3>
+<p>Pick RDKit for cheminformatics: it's <a href="https://www.rdkit.org/docs/Overview.html" target="_blank" rel="noopener">a C++ toolkit with Python wrappers</a>, covering 2D and 3D molecular operations and descriptor generation for machine learning. Most of what you need is <a href="https://www.rdkit.org/docs/GettingStartedInPython.html" target="_blank" rel="noopener">in <code>rdkit.Chem</code></a>: build one molecule with a function like <code>Chem.MolFromSmiles()</code>, and read a file of them through a Supplier, like <code>SDMolSupplier</code>.</p>
+<h3>Biopython</h3>
+<p>Pick Biopython for computational molecular biology, starting with <a href="https://biopython.org/docs/latest/Tutorial/chapter_introduction.html" target="_blank" rel="noopener">parsing bioinformatics files</a> like FASTA, GenBank, and BLAST output into Python objects. Read sequences with <a href="https://biopython.org/docs/latest/Tutorial/chapter_seqio.html#parsing-or-reading-sequences" target="_blank" rel="noopener"><code>Bio.SeqIO.parse()</code></a>, which gives you <code>SeqRecord</code> objects one at a time, or with <code>Bio.SeqIO.read()</code> when the file holds exactly one record.</p>
+<h3>Pint</h3>
+<p>Pick Pint to carry physical units through your calculations. A quantity is <a href="https://pint.readthedocs.io/en/stable/getting/overview.html" target="_blank" rel="noopener">a number times a unit</a>, and arithmetic and unit conversions work on it, as do many NumPy operations. Start by <a href="https://pint.readthedocs.io/en/stable/getting/tutorial.html" target="_blank" rel="noopener">creating a <code>UnitRegistry</code></a>, multiply a number by one of its units, as in <code>42 * ureg.kilometers</code>, and convert the result with <code>.to()</code>.</p>
+<h3>Astropy</h3>
+<p>Pick Astropy for astronomy and astrophysics: it holds <a href="https://docs.astropy.org/en/stable/" target="_blank" rel="noopener">the key functionality and common tools</a> for that work. Most of it lives in subpackages, so <a href="https://docs.astropy.org/en/stable/importing_astropy.html" target="_blank" rel="noopener">import the one you need</a>, like <code>from astropy import units as u</code>. Then <a href="https://docs.astropy.org/en/stable/units/index.html" target="_blank" rel="noopener">multiply a value by one of its units</a> to get a <code>Quantity</code>.</p>
+<h3>ObsPy</h3>
+<p>Pick ObsPy for seismology: it gives you <a href="https://docs.obspy.org/" target="_blank" rel="noopener">parsers for common file formats, clients for data centers, and signal processing</a> for seismic time series. <a href="https://docs.obspy.org/tutorial/code_snippets/reading_seismograms.html" target="_blank" rel="noopener">Load seismograms with <code>read()</code></a>, which takes formats like SAC and MiniSEED and returns a <code>Stream</code> of <code>Trace</code> objects, each holding its samples in a NumPy array.</p>
+<h3>PyMC</h3>
+<p>Pick PyMC to build a Bayesian model and fit it with <a href="https://www.pymc.io/" target="_blank" rel="noopener">algorithms like Markov chain Monte Carlo</a>. You write the model <a href="https://www.pymc.io/projects/docs/en/stable/learn/core_notebooks/pymc_overview.html" target="_blank" rel="noopener">in Python code, not a domain-specific language</a>, declaring priors and the likelihood inside a <code>with pm.Model()</code> block. Then <code>pm.sample()</code> draws from the posterior. PyMC integrates with ArviZ, which plots and diagnoses the results.</p>
+<h3>SimPy</h3>
+<p>Pick SimPy when processes wait on limited shared resources, like customers at checkout counters. It's <a href="https://simpy.readthedocs.io/en/stable/" target="_blank" rel="noopener">a process-based discrete-event simulation framework</a>, and its docs call it overkill for fixed-step simulations whose processes don't interact with each other or with shared resources. Each process is <a href="https://simpy.readthedocs.io/en/stable/simpy_intro/basic_concepts.html" target="_blank" rel="noopener">a Python generator that yields events</a> to wait for them, and all processes live in one environment.</p>
+<h3>Mesa</h3>
+<p>Pick Mesa for agent-based models, where many agents act and interact in a space. It gives you <a href="https://mesa.readthedocs.io/stable/" target="_blank" rel="noopener">built-in components like spatial grids</a> and a browser-based interface to visualize the model, and you analyze the results with Python's data analysis tools. Most models are <a href="https://mesa.readthedocs.io/stable/overview.html" target="_blank" rel="noopener">one <code>Model</code> class and one or more <code>Agent</code> classes</a>, and each agent's <code>step()</code> method says what it does when activated.</p>
+<h3>NetworkX</h3>
+<p>Pick NetworkX to build and analyze graphs: it's for <a href="https://networkx.org/documentation/stable/" target="_blank" rel="noopener">the creation, manipulation, and study of complex networks</a>, like social, biological, and infrastructure networks. Create one with <code>nx.Graph()</code> and add nodes and edges, where <a href="https://networkx.org/documentation/stable/reference/introduction.html" target="_blank" rel="noopener">any hashable object can be a node</a>, like a string or a tuple.</p>
+<h3>Shapely</h3>
+<p>Pick Shapely to analyze points, lines, and polygons in a plane. It <a href="https://shapely.readthedocs.io/en/stable/" target="_blank" rel="noopener">wraps the GEOS geometry library</a>, with a Geometry interface for single geometries and NumPy ufuncs that run one operation over a whole array of them. Every operation <a href="https://shapely.readthedocs.io/en/stable/manual.html#coordinate-systems" target="_blank" rel="noopener">presumes your features share one Cartesian plane</a>.</p>
+<h3>Colour</h3>
+<p>Pick Colour for colour science: it's <a href="https://www.colour-science.org/" target="_blank" rel="noopener">a comprehensive set of algorithms and datasets</a> for the field. Most objects sit in the <code>colour</code> namespace, and <a href="https://colour.readthedocs.io/en/latest/" target="_blank" rel="noopener"><code>colour.convert()</code></a> finds the conversion path between two representations for you, such as from a spectral distribution to sRGB.</p>
+<h3>Manim</h3>
+<p>Pick Manim to animate math in code. This Community Edition is <a href="https://docs.manim.community/en/latest/" target="_blank" rel="noopener">a fork of Grant Sanderson's original Manim</a>. Its docs <a href="https://docs.manim.community/en/latest/faq/installation.html#which-version-should-i-use" target="_blank" rel="noopener">recommend it especially for beginners</a>, since it's more stable, better tested, and documented. Write each animation in <a href="https://docs.manim.community/en/latest/tutorials/quickstart.html" target="_blank" rel="noopener">the <code>construct()</code> method of a <code>Scene</code> subclass</a>, then render it with the <code>manim</code> command.</p>
+<h3>More scientific Python libraries</h3>
+<p>For more scientific Python libraries and resources, see <a href="https://github.com/TomNicholas/Python-for-Scientists" target="_blank" rel="noopener">Python-for-Scientists</a>.</p>
+</div>
+  </div>
+</section>
+
+<section class="final-cta" data-nosnippet>
+  <div class="section-shell">
+    <p class="section-label">Contribute</p>
+    <h2>Know a project that belongs here?</h2>
+    <p>Tell us what it does and why it stands out.</p>
+    <div class="final-cta-actions">
+      <a
+        href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+        class="hero-action hero-action-primary"
+        target="_blank"
+        rel="noopener"
+        >Submit a project</a
+      >
+      <a
+        href="https://github.com/vinta/awesome-python"
+        class="hero-action hero-action-secondary"
+        target="_blank"
+        rel="noopener"
+        >Star the repository</a
+      >
+    </div>
+  </div>
+</section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-left">
+        <a href="/" class="footer-brand">Awesome Python</a>
+        <span class="footer-sep">/</span>
+        <a href="/sponsorship/">Sponsorship</a>
+      </div>
+      <div class="footer-links">
+        <span
+          >Made by
+          <a href="https://vinta.ws/" target="_blank" rel="noopener"
+            >Vinta</a
+          ></span
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://github.com/vinta" target="_blank" rel="noopener"
+          >GitHub</a
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://x.com/vinta" target="_blank" rel="noopener"
+          >X (Twitter)</a
+        >
+      </div>
+    </footer>
+
+    <script src="/static/main.js?v=6b343226c7aa"></script>
+  </body>
+</html>

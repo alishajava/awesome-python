@@ -1,0 +1,684 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Python Caching Libraries - Awesome Python</title>
+    <meta name="description" content="Where the cache lives picks your Python caching library: cachetools keeps it in memory, DiskCache on local disk, and dogpile.cache in Redis or Memcached." />
+    <link rel="canonical" href="https://awesome-python.com/categories/caching/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Python Caching Libraries - Awesome Python" />
+    <meta property="og:description" content="Where the cache lives picks your Python caching library: cachetools keeps it in memory, DiskCache on local disk, and dogpile.cache in Redis or Memcached." />
+    <meta property="og:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta property="og:url" content="https://awesome-python.com/categories/caching/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Python Caching Libraries - Awesome Python" />
+    <meta name="twitter:description" content="Where the cache lives picks your Python caching library: cachetools keeps it in memory, DiskCache on local disk, and dogpile.cache in Redis or Memcached." />
+    <meta name="twitter:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta name="theme-color" content="#1c1410" />
+    <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="/static/fonts/cormorant-garamond-600-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/static/fonts/manrope-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/static/style.css?v=5715775221a9" />
+    <script>
+      // Local previews must not report to the production property.
+      if (["localhost", "127.0.0.1"].includes(location.hostname)) {
+        window["ga-disable-G-0LMLYE0HER"] = true;
+      }
+    </script>
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-0LMLYE0HER"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-0LMLYE0HER");
+    </script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://awesome-python.com/#website", "@type": "WebSite", "inLanguage": "en", "name": "Awesome Python", "sameAs": "https://github.com/vinta/awesome-python", "url": "https://awesome-python.com/"}, {"@id": "https://awesome-python.com/categories/caching/", "@type": "CollectionPage", "description": "Where the cache lives picks your Python caching library: cachetools keeps it in memory, DiskCache on local disk, and dogpile.cache in Redis or Memcached.", "inLanguage": "en", "isPartOf": {"@id": "https://awesome-python.com/#website", "@type": "WebSite"}, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "name": "cachetools", "position": 1, "url": "https://github.com/tkem/cachetools"}, {"@type": "ListItem", "name": "diskcache", "position": 2, "url": "https://github.com/grantjenks/python-diskcache"}, {"@type": "ListItem", "name": "dogpile.cache", "position": 3, "url": "https://github.com/sqlalchemy/dogpile.cache"}, {"@type": "ListItem", "name": "hishel", "position": 4, "url": "https://github.com/karpetrosyan/hishel"}, {"@type": "ListItem", "name": "django-redis", "position": 5, "url": "https://github.com/jazzband/django-redis"}, {"@type": "ListItem", "name": "django-cacheops", "position": 6, "url": "https://github.com/Suor/django-cacheops"}], "numberOfItems": 6}, "name": "Python Caching Libraries", "url": "https://awesome-python.com/categories/caching/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://awesome-python.com/", "name": "Awesome Python", "position": 1}, {"@type": "ListItem", "item": "https://awesome-python.com/categories/caching/", "name": "Caching", "position": 2}]}]}</script>
+  </head>
+  <body>
+    <a href="#content" class="skip-link">Skip to content</a>
+
+<header class="category-hero">
+  <div class="hero-noise" aria-hidden="true"></div>
+
+  <div class="category-hero-shell">
+    <nav class="hero-topbar category-topbar" aria-label="Site">
+      <a href="/" class="hero-brand-mini">Awesome Python</a>
+      <div class="hero-topbar-actions">
+        <a href="/#library-index" class="hero-topbar-link">All projects</a>
+        <a
+          href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+          class="hero-topbar-link"
+          target="_blank"
+          rel="noopener"
+          >Submit a project</a
+        >
+        <a href="/sponsorship/" class="hero-topbar-link hero-topbar-link-strong">Sponsorship</a>
+      </div>
+    </nav>
+
+    <div class="category-hero-copy">
+      <h1>Caching</h1>
+      <div class="category-intro"><p>Where the cache lives picks your Python caching library: cachetools keeps it in memory, DiskCache on local disk, and dogpile.cache in Redis or Memcached.</p>
+<p>How to choose:</p>
+<ul>
+<li>Function results cached in memory, with a size limit or expiry: <a href="#entry-cachetools">cachetools</a></li>
+<li>A cache on local disk, shared by processes and kept across restarts, with no server to run: <a href="#entry-diskcache">DiskCache</a></li>
+<li>One caching API over Redis, Memcached, and other backends: <a href="#entry-dogpilecache">dogpile.cache</a></li>
+<li>A Django cache backend on local disk: <a href="#entry-diskcache">DiskCache</a></li>
+<li>HTTP responses, for httpx or Requests calls or an ASGI app like FastAPI: <a href="#entry-hishel">Hishel</a></li>
+<li>Redis locks, pattern deletes, or the raw client through Django's cache: <a href="#entry-django-redis">django-redis</a></li>
+<li>Django ORM querysets, invalidated when your models change: <a href="#entry-django-cacheops">django-cacheops</a></li>
+</ul>
+</div>
+      <nav class="jump-links" aria-label="On this page">
+        <a class="jump-link" href="#general">General</a>
+        <a class="jump-link" href="#http-responses">HTTP Responses</a>
+        <a class="jump-link" href="#django">Django</a>
+        <a class="jump-link" href="#guide">Caching guide</a>
+      </nav>
+    </div>
+
+  </div>
+</header>
+    <main id="content">
+      <noscript
+        ><div class="noscript-msg" data-nosnippet>
+          Search, sorting, and row details need JavaScript. The full list is also on
+          <a href="https://github.com/vinta/awesome-python">GitHub</a>.
+        </div></noscript
+      >
+<section class="sponsor-band" aria-labelledby="sponsor-heading" data-nosnippet>
+  <div class="section-shell sponsor-shell">
+    <header class="sponsor-meta">
+      <p class="section-label" id="sponsor-heading">Sponsors</p>
+      <a class="sponsor-become" href="/sponsorship/"> Become a sponsor </a>
+    </header>
+    <ul class="sponsor-list">
+      <li class="sponsor">
+        <a
+          class="sponsor-link"
+          href="https://ipulseai.com?utm_source=awesome-python&amp;utm_medium=sponsorship&amp;utm_campaign=sponsor&amp;utm_content=website"
+          target="_blank"
+          rel="sponsored noopener"
+        >
+          <span class="sponsor-name">iPulse AI</span>
+        </a>
+        <p class="sponsor-desc">Open Agentic Investment Research Platform. Inspect deep multi-agent market forecasts and stock picks.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="results-section" id="library-index">
+  <div class="results-intro section-shell" data-nosnippet>
+    <p class="order-note">
+Listed in editorial order, grouped by use case.      <strong>Click a column header</strong> to re-sort the whole list.
+    </p>
+    <p class="results-note">
+Press <kbd>/</kbd> to search. Tags open their category. Click a row for
+      details.
+    </p>
+  </div>
+
+  <div class="controls section-shell" data-nosnippet>
+    <h2 class="sr-only">Search and filter</h2>
+    <div class="search-wrap">
+      <svg
+        class="search-icon"
+        aria-hidden="true"
+        width="16"
+        height="16"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <circle cx="11" cy="11" r="8" />
+        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+      </svg>
+      <input
+        type="search"
+        class="search"
+        placeholder="Search 6 projects in Caching…"
+        data-short-placeholder="Search 6 projects…"
+        aria-label="Search projects"
+      />
+    </div>
+  </div>
+
+  <h2 class="sr-only">Results</h2>
+  <div
+    class="table-wrap"
+    tabindex="0"
+    role="region"
+    aria-label="Projects table"
+  >
+    <table class="table" data-default-sort="editorial">
+      <thead>
+        <tr>
+          <th class="col-num"><span class="sr-only">Row number</span></th>
+          <th class="col-name" data-sort="name">
+            <button type="button" class="sort-btn">Project Name</button>
+          </th>
+          <th class="col-downloads" data-sort="downloads">
+            <button type="button" class="sort-btn" title="PyPI downloads, last 30 days">PyPI Downloads</button>
+          </th>
+          <th class="col-stars" data-sort="stars">
+            <button type="button" class="sort-btn">GitHub Stars</button>
+          </th>
+          <th class="col-commit" data-sort="commit-time">
+            <button type="button" class="sort-btn">Last Commit</button>
+          </th>
+          <th class="col-cat">Tags</th>
+          <th class="col-arrow">
+            <button class="back-to-top" aria-label="Back to top">
+              <span class="back-to-top-label">Top</span> &uarr;
+            </button>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="general">
+<a href="/categories/caching/general/">General</a>              <span class="group-count">3 projects</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-cachetools"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-1"
+        >
+          <td class="col-num">1</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/tkem/cachetools" target="_blank" rel="noopener"
+              >cachetools</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Caching</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/caching/#general">
+              General
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/caching/"
+              >Caching</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/database-storage/"
+            >
+              Database &amp; Storage
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Extensible memoizing collections and decorators.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-1">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/tkem/cachetools"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/tkem/cachetools</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-diskcache"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-2"
+        >
+          <td class="col-num">2</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/grantjenks/python-diskcache" target="_blank" rel="noopener"
+              >diskcache</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Caching</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/caching/#general">
+              General
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/caching/"
+              >Caching</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/database-storage/"
+            >
+              Database &amp; Storage
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">SQLite and file-backed cache backend, compatible with Django.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-2">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/grantjenks/python-diskcache"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/grantjenks/python-diskcache</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-dogpilecache"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-3"
+        >
+          <td class="col-num">3</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/sqlalchemy/dogpile.cache" target="_blank" rel="noopener"
+              >dogpile.cache</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Caching</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/caching/#general">
+              General
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/caching/"
+              >Caching</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/database-storage/"
+            >
+              Database &amp; Storage
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A caching API for Redis, Memcached, and others, with coordinated value regeneration.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-3">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/sqlalchemy/dogpile.cache"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/sqlalchemy/dogpile.cache</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="http-responses">
+<a href="/categories/caching/http-responses/">HTTP Responses</a>              <span class="group-count">1 project</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-hishel"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-4"
+        >
+          <td class="col-num">4</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/karpetrosyan/hishel" target="_blank" rel="noopener"
+              >hishel</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Caching</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/caching/#http-responses">
+              HTTP Responses
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/caching/"
+              >Caching</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/database-storage/"
+            >
+              Database &amp; Storage
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">RFC 9111-compliant HTTP caching for clients like httpx and requests and servers like FastAPI, with sync and async support.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-4">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/karpetrosyan/hishel"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/karpetrosyan/hishel</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="django">
+<a href="/categories/caching/django/">Django</a>              <span class="group-count">2 projects</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-django-redis"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-5"
+        >
+          <td class="col-num">5</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/jazzband/django-redis" target="_blank" rel="noopener"
+              >django-redis</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Caching</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/caching/#django">
+              Django
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/caching/"
+              >Caching</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/database-storage/"
+            >
+              Database &amp; Storage
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Full-featured Redis cache backend for Django.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-5">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/jazzband/django-redis"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/jazzband/django-redis</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-django-cacheops"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-6"
+        >
+          <td class="col-num">6</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/Suor/django-cacheops" target="_blank" rel="noopener"
+              >django-cacheops</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Caching</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/caching/#django">
+              Django
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/caching/"
+              >Caching</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/database-storage/"
+            >
+              Database &amp; Storage
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A slick ORM cache with automatic granular event-driven invalidation.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-6">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/Suor/django-cacheops"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/Suor/django-cacheops</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+
+      </tbody>
+    </table>
+  </div>
+
+  <div class="no-results" hidden data-nosnippet>
+    <p>No projects match your search.</p>
+    <p class="no-results-hint">
+      Try a broader term, or
+      <button class="no-results-clear">browse all projects</button>.
+    </p>
+  </div>
+</section>
+
+<section class="guide-band" id="guide">
+  <div class="guide-section section-shell">
+    <h2>Caching guide</h2>
+    <div class="guide-body"><h3>cachetools</h3>
+<p>Pick cachetools to cache function results in memory, with a size limit or an expiry time. Its decorators are <a href="https://cachetools.readthedocs.io/en/latest/" target="_blank" rel="noopener">variants of the standard library's <code>@lru_cache</code></a>, and the cache behind them can evict by LRU, LFU, or a per-item time-to-live. Wrap a function in <a href="https://github.com/tkem/cachetools" target="_blank" rel="noopener"><code>@cached(cache=TTLCache(maxsize=1024, ttl=600))</code></a> to keep up to 1024 of its results in memory, each for 600 seconds.</p>
+<h3>DiskCache</h3>
+<p>Pick DiskCache when cached data should survive a restart and be shared by the processes on one machine, with no cache server to run. It's a <a href="https://grantjenks.com/docs/diskcache/" target="_blank" rel="noopener">disk and file backed cache library, written in pure Python</a>, and each <code>Cache</code> keeps its keys and values in a SQLite database and a directory. Two <code>Cache</code> objects can <a href="https://grantjenks.com/docs/diskcache/tutorial.html#cache" target="_blank" rel="noopener">open the same directory from separate processes</a>. To cache a function's results, decorate it with <code>@cache.memoize(expire=...)</code>. In Django, set <code>BACKEND</code> to <a href="https://grantjenks.com/docs/diskcache/tutorial.html#djangocache" target="_blank" rel="noopener"><code>diskcache.DjangoCache</code></a> and <code>LOCATION</code> to a directory.</p>
+<h3>dogpile.cache</h3>
+<p>Pick dogpile.cache when your app caches in Redis, Memcached, or another backend, and you want one API across them. It provides <a href="https://dogpilecache.sqlalchemy.org/en/latest/" target="_blank" rel="noopener">a generic interface to caching backends of any variety</a>, built around the dogpile lock. When a value expires, one caller regenerates it, while the others read the old value or wait if there is none. <a href="https://dogpilecache.sqlalchemy.org/en/latest/usage.html#rudimentary-usage" target="_blank" rel="noopener">Create a region</a> with <code>make_region()</code>, pass its backend and expiration time to <code>configure()</code>, and decorate functions with <code>@region.cache_on_arguments()</code>.</p>
+<h3>Hishel</h3>
+<p>Pick Hishel to cache HTTP responses, both for the calls your code makes with httpx or Requests and for your own ASGI app. It <a href="https://github.com/karpetrosyan/hishel" target="_blank" rel="noopener">adds caching to httpx, Requests, and ASGI apps with minimal code changes</a>, in sync or async code, and keeps responses in <a href="https://hishel.com/storages" target="_blank" rel="noopener">SQLite or Redis</a>. Start from the integration for your library: <a href="https://hishel.com/httpx" target="_blank" rel="noopener">its cache-enabled httpx client</a>, <a href="https://hishel.com/requests" target="_blank" rel="noopener">an adapter you mount on a Requests session</a>, or <a href="https://hishel.com/fastapi" target="_blank" rel="noopener">middleware for your FastAPI app</a>.</p>
+<h3>django-redis</h3>
+<p>Pick django-redis when your Django app caches in Redis and you want Redis features through Django's cache. It's <a href="https://github.com/jazzband/django-redis" target="_blank" rel="noopener">a full-featured Redis cache and session backend for Django</a>. <a href="https://github.com/jazzband/django-redis#configure-as-cache-backend" target="_blank" rel="noopener">Set <code>BACKEND</code> to <code>django_redis.cache.RedisCache</code></a> and <code>LOCATION</code> to a <code>redis://</code> URL. On top of Django's cache API, it adds <a href="https://github.com/jazzband/django-redis#locks" target="_blank" rel="noopener">distributed locks</a> with <code>cache.lock()</code>, <a href="https://github.com/jazzband/django-redis#scan--delete-keys-in-bulk" target="_blank" rel="noopener"><code>delete_pattern()</code></a> to delete keys by glob pattern, and <a href="https://github.com/jazzband/django-redis#raw-client-access" target="_blank" rel="noopener">raw access to the Redis client</a> with <code>get_redis_connection()</code>.</p>
+<h3>django-cacheops</h3>
+<p>Pick django-cacheops to cache Django ORM querysets and have them invalidated for you. It <a href="https://github.com/Suor/django-cacheops#invalidation" target="_blank" rel="noopener">listens on model signals</a> and invalidates the affected caches on <code>save()</code>, <code>delete()</code>, and many-to-many changes, and it tries to keep querysets cached when a change can't affect them. It keeps this cache in Redis. Add <code>cacheops</code> to <code>INSTALLED_APPS</code>, then turn caching on per model or app in <code>CACHEOPS</code>. Its README recommends <a href="https://github.com/Suor/django-cacheops#setup" target="_blank" rel="noopener">restricting by app with <code>'app_name.*'</code></a> over <code>'*.*'</code>, which can cache tables you don't know about, like the migrations table.</p>
+</div>
+  </div>
+</section>
+
+<section class="final-cta" data-nosnippet>
+  <div class="section-shell">
+    <p class="section-label">Contribute</p>
+    <h2>Know a project that belongs here?</h2>
+    <p>Tell us what it does and why it stands out.</p>
+    <div class="final-cta-actions">
+      <a
+        href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+        class="hero-action hero-action-primary"
+        target="_blank"
+        rel="noopener"
+        >Submit a project</a
+      >
+      <a
+        href="https://github.com/vinta/awesome-python"
+        class="hero-action hero-action-secondary"
+        target="_blank"
+        rel="noopener"
+        >Star the repository</a
+      >
+    </div>
+  </div>
+</section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-left">
+        <a href="/" class="footer-brand">Awesome Python</a>
+        <span class="footer-sep">/</span>
+        <a href="/sponsorship/">Sponsorship</a>
+      </div>
+      <div class="footer-links">
+        <span
+          >Made by
+          <a href="https://vinta.ws/" target="_blank" rel="noopener"
+            >Vinta</a
+          ></span
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://github.com/vinta" target="_blank" rel="noopener"
+          >GitHub</a
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://x.com/vinta" target="_blank" rel="noopener"
+          >X (Twitter)</a
+        >
+      </div>
+    </footer>
+
+    <script src="/static/main.js?v=6b343226c7aa"></script>
+  </body>
+</html>

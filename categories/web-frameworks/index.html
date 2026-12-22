@@ -1,0 +1,889 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Python Web Frameworks - Awesome Python</title>
+    <meta name="description" content="Pick Django when an app needs an ORM, admin, and logins, or Flask to choose each piece. Async API services belong on the Web APIs page." />
+    <link rel="canonical" href="https://awesome-python.com/categories/web-frameworks/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Python Web Frameworks - Awesome Python" />
+    <meta property="og:description" content="Pick Django when an app needs an ORM, admin, and logins, or Flask to choose each piece. Async API services belong on the Web APIs page." />
+    <meta property="og:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta property="og:url" content="https://awesome-python.com/categories/web-frameworks/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Python Web Frameworks - Awesome Python" />
+    <meta name="twitter:description" content="Pick Django when an app needs an ORM, admin, and logins, or Flask to choose each piece. Async API services belong on the Web APIs page." />
+    <meta name="twitter:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta name="theme-color" content="#1c1410" />
+    <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="/static/fonts/cormorant-garamond-600-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/static/fonts/manrope-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/static/style.css?v=5715775221a9" />
+    <script>
+      // Local previews must not report to the production property.
+      if (["localhost", "127.0.0.1"].includes(location.hostname)) {
+        window["ga-disable-G-0LMLYE0HER"] = true;
+      }
+    </script>
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-0LMLYE0HER"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-0LMLYE0HER");
+    </script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://awesome-python.com/#website", "@type": "WebSite", "inLanguage": "en", "name": "Awesome Python", "sameAs": "https://github.com/vinta/awesome-python", "url": "https://awesome-python.com/"}, {"@id": "https://awesome-python.com/categories/web-frameworks/", "@type": "CollectionPage", "description": "Pick Django when an app needs an ORM, admin, and logins, or Flask to choose each piece. Async API services belong on the Web APIs page.", "inLanguage": "en", "isPartOf": {"@id": "https://awesome-python.com/#website", "@type": "WebSite"}, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "name": "flask", "position": 1, "url": "https://github.com/pallets/flask"}, {"@type": "ListItem", "name": "django", "position": 2, "url": "https://github.com/django/django"}, {"@type": "ListItem", "name": "bottle", "position": 3, "url": "https://github.com/bottlepy/bottle"}, {"@type": "ListItem", "name": "pyramid", "position": 4, "url": "https://github.com/Pylons/pyramid"}, {"@type": "ListItem", "name": "fasthtml", "position": 5, "url": "https://github.com/AnswerDotAI/fasthtml"}, {"@type": "ListItem", "name": "starlette", "position": 6, "url": "https://github.com/Kludex/starlette"}, {"@type": "ListItem", "name": "tornado", "position": 7, "url": "https://github.com/tornadoweb/tornado"}, {"@type": "ListItem", "name": "litestar", "position": 8, "url": "https://github.com/litestar-org/litestar"}, {"@type": "ListItem", "name": "reflex", "position": 9, "url": "https://github.com/reflex-dev/reflex"}], "numberOfItems": 9}, "name": "Python Web Frameworks", "url": "https://awesome-python.com/categories/web-frameworks/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://awesome-python.com/", "name": "Awesome Python", "position": 1}, {"@type": "ListItem", "item": "https://awesome-python.com/categories/web-frameworks/", "name": "Web Frameworks", "position": 2}]}]}</script>
+  </head>
+  <body>
+    <a href="#content" class="skip-link">Skip to content</a>
+
+<header class="category-hero">
+  <div class="hero-noise" aria-hidden="true"></div>
+
+  <div class="category-hero-shell">
+    <nav class="hero-topbar category-topbar" aria-label="Site">
+      <a href="/" class="hero-brand-mini">Awesome Python</a>
+      <div class="hero-topbar-actions">
+        <a href="/#library-index" class="hero-topbar-link">All projects</a>
+        <a
+          href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+          class="hero-topbar-link"
+          target="_blank"
+          rel="noopener"
+          >Submit a project</a
+        >
+        <a href="/sponsorship/" class="hero-topbar-link hero-topbar-link-strong">Sponsorship</a>
+      </div>
+    </nav>
+
+    <div class="category-hero-copy">
+      <h1>Web Frameworks</h1>
+      <div class="category-intro"><p>Pick Django when an app needs an ORM, admin, and logins, or Flask to choose each piece. Async API services belong on the Web APIs page.</p>
+<p>How to choose:</p>
+<ul>
+<li>An app that needs an ORM, admin, and logins built in: <a href="#entry-django">Django</a></li>
+<li>A small app where you pick each library: <a href="#entry-flask">Flask</a></li>
+<li>A prototype in one file with no dependencies: <a href="#entry-bottle">Bottle</a></li>
+<li>A small app that may grow large without a rewrite: <a href="#entry-pyramid">Pyramid</a></li>
+<li>HTML pages driven by HTMX, if you know HTML and HTTP: <a href="#entry-fasthtml">FastHTML</a></li>
+<li>A small async service on a minimal toolkit: <a href="#entry-starlette">Starlette</a></li>
+<li>Long-lived connections on Tornado's own server: <a href="#entry-tornado">Tornado</a></li>
+<li>An async app with dependency injection and OpenAPI built in: <a href="#entry-litestar">Litestar</a></li>
+<li>An interactive UI in pure Python, no web experience needed: <a href="#entry-reflex">Reflex</a></li>
+</ul>
+</div>
+      <nav class="jump-links" aria-label="On this page">
+        <a class="jump-link" href="#synchronous">Synchronous</a>
+        <a class="jump-link" href="#asynchronous">Asynchronous</a>
+        <a class="jump-link" href="#guide">Web Frameworks guide</a>
+      </nav>
+    </div>
+
+  </div>
+</header>
+    <main id="content">
+      <noscript
+        ><div class="noscript-msg" data-nosnippet>
+          Search, sorting, and row details need JavaScript. The full list is also on
+          <a href="https://github.com/vinta/awesome-python">GitHub</a>.
+        </div></noscript
+      >
+<section class="sponsor-band" aria-labelledby="sponsor-heading" data-nosnippet>
+  <div class="section-shell sponsor-shell">
+    <header class="sponsor-meta">
+      <p class="section-label" id="sponsor-heading">Sponsors</p>
+      <a class="sponsor-become" href="/sponsorship/"> Become a sponsor </a>
+    </header>
+    <ul class="sponsor-list">
+      <li class="sponsor">
+        <a
+          class="sponsor-link"
+          href="https://ipulseai.com?utm_source=awesome-python&amp;utm_medium=sponsorship&amp;utm_campaign=sponsor&amp;utm_content=website"
+          target="_blank"
+          rel="sponsored noopener"
+        >
+          <span class="sponsor-name">iPulse AI</span>
+        </a>
+        <p class="sponsor-desc">Open Agentic Investment Research Platform. Inspect deep multi-agent market forecasts and stock picks.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="results-section" id="library-index">
+  <div class="results-intro section-shell" data-nosnippet>
+    <p class="order-note">
+Listed in editorial order, grouped by use case.      <strong>Click a column header</strong> to re-sort the whole list.
+    </p>
+    <p class="results-note">
+Press <kbd>/</kbd> to search. Tags open their category. Click a row for
+      details.
+    </p>
+  </div>
+
+  <div class="controls section-shell" data-nosnippet>
+    <h2 class="sr-only">Search and filter</h2>
+    <div class="search-wrap">
+      <svg
+        class="search-icon"
+        aria-hidden="true"
+        width="16"
+        height="16"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <circle cx="11" cy="11" r="8" />
+        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+      </svg>
+      <input
+        type="search"
+        class="search"
+        placeholder="Search 9 projects in Web Frameworks…"
+        data-short-placeholder="Search 9 projects…"
+        aria-label="Search projects"
+      />
+    </div>
+  </div>
+
+  <h2 class="sr-only">Results</h2>
+  <div
+    class="table-wrap"
+    tabindex="0"
+    role="region"
+    aria-label="Projects table"
+  >
+    <table class="table" data-default-sort="editorial">
+      <thead>
+        <tr>
+          <th class="col-num"><span class="sr-only">Row number</span></th>
+          <th class="col-name" data-sort="name">
+            <button type="button" class="sort-btn">Project Name</button>
+          </th>
+          <th class="col-downloads" data-sort="downloads">
+            <button type="button" class="sort-btn" title="PyPI downloads, last 30 days">PyPI Downloads</button>
+          </th>
+          <th class="col-stars" data-sort="stars">
+            <button type="button" class="sort-btn">GitHub Stars</button>
+          </th>
+          <th class="col-commit" data-sort="commit-time">
+            <button type="button" class="sort-btn">Last Commit</button>
+          </th>
+          <th class="col-cat">Tags</th>
+          <th class="col-arrow">
+            <button class="back-to-top" aria-label="Back to top">
+              <span class="back-to-top-label">Top</span> &uarr;
+            </button>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="synchronous">
+<a href="/categories/web-frameworks/synchronous/">Synchronous</a>              <span class="group-count">5 projects</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-flask"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-1"
+        >
+          <td class="col-num">1</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/pallets/flask" target="_blank" rel="noopener"
+              >flask</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Web Frameworks</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/web-frameworks/#synchronous">
+              Synchronous
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/web-frameworks/"
+              >Web Frameworks</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/web-development/"
+            >
+              Web Development
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A microframework for Python.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-1">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-also-see">
+                Also see: <a
+                  href="https://github.com/humiaozuzu/awesome-flask"
+                  target="_blank"
+                  rel="noopener"
+                  >awesome-flask</a
+                >              </div>
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/pallets/flask"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/pallets/flask</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-django"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-2"
+        >
+          <td class="col-num">2</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/django/django" target="_blank" rel="noopener"
+              >django</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Web Frameworks</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/web-frameworks/#synchronous">
+              Synchronous
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/web-frameworks/"
+              >Web Frameworks</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/web-development/"
+            >
+              Web Development
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A high-level web framework that encourages rapid development and clean, pragmatic design.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-2">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-also-see">
+                Also see: <a
+                  href="https://github.com/wsvincent/awesome-django"
+                  target="_blank"
+                  rel="noopener"
+                  >awesome-django</a
+                >              </div>
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/django/django"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/django/django</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-bottle"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-3"
+        >
+          <td class="col-num">3</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/bottlepy/bottle" target="_blank" rel="noopener"
+              >bottle</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Web Frameworks</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/web-frameworks/#synchronous">
+              Synchronous
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/web-frameworks/"
+              >Web Frameworks</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/web-development/"
+            >
+              Web Development
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A fast and simple micro-framework distributed as a single file with no dependencies.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-3">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/bottlepy/bottle"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/bottlepy/bottle</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-pyramid"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-4"
+        >
+          <td class="col-num">4</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/Pylons/pyramid" target="_blank" rel="noopener"
+              >pyramid</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Web Frameworks</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/web-frameworks/#synchronous">
+              Synchronous
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/web-frameworks/"
+              >Web Frameworks</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/web-development/"
+            >
+              Web Development
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A small, fast, down-to-earth, open source Python web framework.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-4">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/Pylons/pyramid"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/Pylons/pyramid</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-fasthtml"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-5"
+        >
+          <td class="col-num">5</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/AnswerDotAI/fasthtml" target="_blank" rel="noopener"
+              >fasthtml</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Web Frameworks</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/web-frameworks/#synchronous">
+              Synchronous
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/web-frameworks/"
+              >Web Frameworks</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/web-development/"
+            >
+              Web Development
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">The fastest way to create an HTML app.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-5">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/AnswerDotAI/fasthtml"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/AnswerDotAI/fasthtml</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="asynchronous">
+<a href="/categories/web-frameworks/asynchronous/">Asynchronous</a>              <span class="group-count">4 projects</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-starlette"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-6"
+        >
+          <td class="col-num">6</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/Kludex/starlette" target="_blank" rel="noopener"
+              >starlette</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Web Frameworks</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/web-frameworks/#asynchronous">
+              Asynchronous
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/web-frameworks/"
+              >Web Frameworks</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/web-development/"
+            >
+              Web Development
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A lightweight ASGI framework and toolkit for building high-performance async services.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-6">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/Kludex/starlette"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/Kludex/starlette</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-tornado"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-7"
+        >
+          <td class="col-num">7</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/tornadoweb/tornado" target="_blank" rel="noopener"
+              >tornado</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Web Frameworks</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/web-frameworks/#asynchronous">
+              Asynchronous
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/web-frameworks/"
+              >Web Frameworks</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/web-development/"
+            >
+              Web Development
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A web framework and asynchronous networking library.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-7">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/tornadoweb/tornado"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/tornadoweb/tornado</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-litestar"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-8"
+        >
+          <td class="col-num">8</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/litestar-org/litestar" target="_blank" rel="noopener"
+              >litestar</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Web Frameworks</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/web-frameworks/#asynchronous">
+              Asynchronous
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/web-frameworks/"
+              >Web Frameworks</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/web-development/"
+            >
+              Web Development
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Production-ready, capable and extensible ASGI web framework.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-8">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/litestar-org/litestar"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/litestar-org/litestar</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-reflex"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-9"
+        >
+          <td class="col-num">9</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/reflex-dev/reflex" target="_blank" rel="noopener"
+              >reflex</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Web Frameworks</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/web-frameworks/#asynchronous">
+              Asynchronous
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/web-frameworks/"
+              >Web Frameworks</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/web-development/"
+            >
+              Web Development
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A framework for building reactive, full-stack web applications entirely with Python.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-9">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/reflex-dev/reflex"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/reflex-dev/reflex</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+
+      </tbody>
+    </table>
+  </div>
+
+  <div class="no-results" hidden data-nosnippet>
+    <p>No projects match your search.</p>
+    <p class="no-results-hint">
+      Try a broader term, or
+      <button class="no-results-clear">browse all projects</button>.
+    </p>
+  </div>
+</section>
+
+<section class="guide-band" id="guide">
+  <div class="guide-section section-shell">
+    <h2>Web Frameworks guide</h2>
+    <div class="guide-body"><h3>Django</h3>
+<p>Pick Django when your app needs logins, an admin, and relational models, since it ships all three. Describe your tables as Python models, and Django <a href="https://docs.djangoproject.com/en/stable/intro/overview/" target="_blank" rel="noopener">builds a production-ready admin</a> from them, where your staff can add, change, and delete records. Start with <a href="https://docs.djangoproject.com/en/stable/intro/tutorial01/" target="_blank" rel="noopener"><code>django-admin startproject</code></a>.</p>
+<h3>Flask</h3>
+<p>Pick Flask for a small app where you'd rather choose each library yourself. Flask <a href="https://flask.palletsprojects.com/en/stable/design/" target="_blank" rel="noopener">won't make many decisions for you</a>, and leaves the database layer and form validation to extensions you add. Start with an <a href="https://flask.palletsprojects.com/en/stable/patterns/appfactories/" target="_blank" rel="noopener">application factory</a>: a function that creates the app, so your tests can build it with different settings.</p>
+<h3>Bottle</h3>
+<p>Bottle's docs aim it at <a href="https://bottlepy.org/docs/stable/faq.html" target="_blank" rel="noopener">prototyping, weekend projects, and small applications</a>. It is <a href="https://bottlepy.org/docs/stable/" target="_blank" rel="noopener">a single file with no dependencies</a> outside the standard library. Start with the <code>@route</code> decorator, which maps a URL to a function.</p>
+<h3>Pyramid</h3>
+<p>Pick Pyramid for an app that starts small but may grow large. Its docs say you <a href="https://docs.pylonsproject.org/projects/pyramid/en/latest/narr/introduction.html" target="_blank" rel="noopener">shouldn't have to rewrite a small application</a> in another framework once it gets too big. Start with a <code>Configurator</code>, which registers your routes and views.</p>
+<h3>FastHTML</h3>
+<p>Pick FastHTML for <a href="https://fastht.ml/about/tech" target="_blank" rel="noopener">hypermedia apps</a>, where your handlers return HTML and HTMX puts it on the page. Its docs say you <a href="https://fastht.ml/docs/" target="_blank" rel="noopener">need to understand HTML and HTTP</a> to use it fully. Start with <code>fast_app()</code>, which creates the app and its route decorator.</p>
+<h3>Starlette</h3>
+<p>Pick Starlette for a small async service, or as the base of a framework layer of your own. It works <a href="https://starlette.dev/" target="_blank" rel="noopener">as a complete framework or as an ASGI toolkit</a>, and you can use any of its components on their own. Start from the <code>Starlette</code> class with a list of routes.</p>
+<h3>Tornado</h3>
+<p>Pick Tornado for connections held open to each user, served by <a href="https://www.tornadoweb.org/en/stable/guide/running.html" target="_blank" rel="noopener">its own HTTP server</a> instead of a WSGI container. Its docs call it <a href="https://www.tornadoweb.org/en/stable/" target="_blank" rel="noopener">ideal for long polling and WebSockets</a>. Start with a <code>RequestHandler</code> subclass for each URL.</p>
+<h3>Litestar</h3>
+<p>Pick Litestar for an async app that wants its structure built in rather than assembled. It ships with <a href="https://docs.litestar.dev/latest/" target="_blank" rel="noopener">dependency injection and OpenAPI schema generation</a>, and puts class-based controllers at its core. Start by passing your route handlers to the <code>Litestar</code> app.</p>
+<h3>Reflex</h3>
+<p>Pick Reflex to write a dashboard or an internal tool <a href="https://reflex.dev/docs/getting-started/introduction/" target="_blank" rel="noopener">entirely in Python</a>, with no JavaScript. Its docs say you need no web development experience. Reflex <a href="https://reflex.dev/docs/advanced-onboarding/how-reflex-works/" target="_blank" rel="noopener">compiles the interface to React</a> and runs your state handlers on the server. Start with a subclass of <code>rx.State</code>, which holds your app's data.</p>
+<h3>APIs and add-on packages</h3>
+<p>For an API that serves no HTML pages, see the <a href="/categories/web-apis/" target="_blank" rel="noopener">Web APIs</a> page. For packages that extend Django or Flask, see <a href="https://github.com/wsvincent/awesome-django" target="_blank" rel="noopener">awesome-django</a> and <a href="https://github.com/humiaozuzu/awesome-flask" target="_blank" rel="noopener">awesome-flask</a>.</p>
+</div>
+  </div>
+</section>
+
+<section class="final-cta" data-nosnippet>
+  <div class="section-shell">
+    <p class="section-label">Contribute</p>
+    <h2>Know a project that belongs here?</h2>
+    <p>Tell us what it does and why it stands out.</p>
+    <div class="final-cta-actions">
+      <a
+        href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+        class="hero-action hero-action-primary"
+        target="_blank"
+        rel="noopener"
+        >Submit a project</a
+      >
+      <a
+        href="https://github.com/vinta/awesome-python"
+        class="hero-action hero-action-secondary"
+        target="_blank"
+        rel="noopener"
+        >Star the repository</a
+      >
+    </div>
+  </div>
+</section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-left">
+        <a href="/" class="footer-brand">Awesome Python</a>
+        <span class="footer-sep">/</span>
+        <a href="/sponsorship/">Sponsorship</a>
+      </div>
+      <div class="footer-links">
+        <span
+          >Made by
+          <a href="https://vinta.ws/" target="_blank" rel="noopener"
+            >Vinta</a
+          ></span
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://github.com/vinta" target="_blank" rel="noopener"
+          >GitHub</a
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://x.com/vinta" target="_blank" rel="noopener"
+          >X (Twitter)</a
+        >
+      </div>
+    </footer>
+
+    <script src="/static/main.js?v=6b343226c7aa"></script>
+  </body>
+</html>

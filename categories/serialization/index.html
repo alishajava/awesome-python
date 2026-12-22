@@ -1,0 +1,677 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Python Serialization Libraries - Awesome Python</title>
+    <meta name="description" content="orjson decodes JSON into plain dicts, and msgspec into typed, validated objects. Pickle functions for remote workers with cloudpickle, or whole sessions with dill." />
+    <link rel="canonical" href="https://awesome-python.com/categories/serialization/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Python Serialization Libraries - Awesome Python" />
+    <meta property="og:description" content="orjson decodes JSON into plain dicts, and msgspec into typed, validated objects. Pickle functions for remote workers with cloudpickle, or whole sessions with dill." />
+    <meta property="og:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta property="og:url" content="https://awesome-python.com/categories/serialization/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Python Serialization Libraries - Awesome Python" />
+    <meta name="twitter:description" content="orjson decodes JSON into plain dicts, and msgspec into typed, validated objects. Pickle functions for remote workers with cloudpickle, or whole sessions with dill." />
+    <meta name="twitter:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta name="theme-color" content="#1c1410" />
+    <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="/static/fonts/cormorant-garamond-600-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/static/fonts/manrope-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/static/style.css?v=5715775221a9" />
+    <script>
+      // Local previews must not report to the production property.
+      if (["localhost", "127.0.0.1"].includes(location.hostname)) {
+        window["ga-disable-G-0LMLYE0HER"] = true;
+      }
+    </script>
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-0LMLYE0HER"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-0LMLYE0HER");
+    </script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://awesome-python.com/#website", "@type": "WebSite", "inLanguage": "en", "name": "Awesome Python", "sameAs": "https://github.com/vinta/awesome-python", "url": "https://awesome-python.com/"}, {"@id": "https://awesome-python.com/categories/serialization/", "@type": "CollectionPage", "description": "orjson decodes JSON into plain dicts, and msgspec into typed, validated objects. Pickle functions for remote workers with cloudpickle, or whole sessions with dill.", "inLanguage": "en", "isPartOf": {"@id": "https://awesome-python.com/#website", "@type": "WebSite"}, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "name": "msgpack", "position": 1, "url": "https://github.com/msgpack/msgpack-python"}, {"@type": "ListItem", "name": "orjson", "position": 2, "url": "https://github.com/ijl/orjson"}, {"@type": "ListItem", "name": "marshmallow", "position": 3, "url": "https://github.com/marshmallow-code/marshmallow"}, {"@type": "ListItem", "name": "msgspec", "position": 4, "url": "https://github.com/msgspec/msgspec"}, {"@type": "ListItem", "name": "cloudpickle", "position": 5, "url": "https://github.com/cloudpipe/cloudpickle"}, {"@type": "ListItem", "name": "dill", "position": 6, "url": "https://github.com/uqfoundation/dill"}], "numberOfItems": 6}, "name": "Python Serialization Libraries", "url": "https://awesome-python.com/categories/serialization/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://awesome-python.com/", "name": "Awesome Python", "position": 1}, {"@type": "ListItem", "item": "https://awesome-python.com/categories/serialization/", "name": "Serialization", "position": 2}]}]}</script>
+  </head>
+  <body>
+    <a href="#content" class="skip-link">Skip to content</a>
+
+<header class="category-hero">
+  <div class="hero-noise" aria-hidden="true"></div>
+
+  <div class="category-hero-shell">
+    <nav class="hero-topbar category-topbar" aria-label="Site">
+      <a href="/" class="hero-brand-mini">Awesome Python</a>
+      <div class="hero-topbar-actions">
+        <a href="/#library-index" class="hero-topbar-link">All projects</a>
+        <a
+          href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+          class="hero-topbar-link"
+          target="_blank"
+          rel="noopener"
+          >Submit a project</a
+        >
+        <a href="/sponsorship/" class="hero-topbar-link hero-topbar-link-strong">Sponsorship</a>
+      </div>
+    </nav>
+
+    <div class="category-hero-copy">
+      <h1>Serialization</h1>
+      <div class="category-intro"><p>orjson decodes JSON into plain dicts, and msgspec into typed, validated objects. Pickle functions for remote workers with cloudpickle, or whole sessions with dill.</p>
+<p>How to choose:</p>
+<ul>
+<li>JSON in and out as plain dicts and lists: <a href="#entry-orjson">orjson</a></li>
+<li>JSON or MessagePack decoded into typed objects, with validation: <a href="#entry-msgspec">msgspec</a></li>
+<li>Lambdas and notebook-defined functions sent to remote workers: <a href="#entry-cloudpickle">cloudpickle</a></li>
+<li>A drop-in pickle replacement, or saving a whole interpreter session: <a href="#entry-dill">dill</a></li>
+<li>MessagePack without a schema, or a stream of messages: <a href="#entry-msgpack">msgpack</a></li>
+<li>Your app's objects, like ORM models, mapped by separate schema classes: <a href="#entry-marshmallow">marshmallow</a></li>
+</ul>
+</div>
+      <nav class="jump-links" aria-label="On this page">
+        <a class="jump-link" href="#data-formats">Data Formats</a>
+        <a class="jump-link" href="#object-pickling">Object Pickling</a>
+        <a class="jump-link" href="#guide">Serialization guide</a>
+      </nav>
+    </div>
+
+  </div>
+</header>
+    <main id="content">
+      <noscript
+        ><div class="noscript-msg" data-nosnippet>
+          Search, sorting, and row details need JavaScript. The full list is also on
+          <a href="https://github.com/vinta/awesome-python">GitHub</a>.
+        </div></noscript
+      >
+<section class="sponsor-band" aria-labelledby="sponsor-heading" data-nosnippet>
+  <div class="section-shell sponsor-shell">
+    <header class="sponsor-meta">
+      <p class="section-label" id="sponsor-heading">Sponsors</p>
+      <a class="sponsor-become" href="/sponsorship/"> Become a sponsor </a>
+    </header>
+    <ul class="sponsor-list">
+      <li class="sponsor">
+        <a
+          class="sponsor-link"
+          href="https://ipulseai.com?utm_source=awesome-python&amp;utm_medium=sponsorship&amp;utm_campaign=sponsor&amp;utm_content=website"
+          target="_blank"
+          rel="sponsored noopener"
+        >
+          <span class="sponsor-name">iPulse AI</span>
+        </a>
+        <p class="sponsor-desc">Open Agentic Investment Research Platform. Inspect deep multi-agent market forecasts and stock picks.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="results-section" id="library-index">
+  <div class="results-intro section-shell" data-nosnippet>
+    <p class="order-note">
+Listed in editorial order, grouped by use case.      <strong>Click a column header</strong> to re-sort the whole list.
+    </p>
+    <p class="results-note">
+Press <kbd>/</kbd> to search. Tags open their category. Click a row for
+      details.
+    </p>
+  </div>
+
+  <div class="controls section-shell" data-nosnippet>
+    <h2 class="sr-only">Search and filter</h2>
+    <div class="search-wrap">
+      <svg
+        class="search-icon"
+        aria-hidden="true"
+        width="16"
+        height="16"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <circle cx="11" cy="11" r="8" />
+        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+      </svg>
+      <input
+        type="search"
+        class="search"
+        placeholder="Search 6 projects in Serialization…"
+        data-short-placeholder="Search 6 projects…"
+        aria-label="Search projects"
+      />
+    </div>
+  </div>
+
+  <h2 class="sr-only">Results</h2>
+  <div
+    class="table-wrap"
+    tabindex="0"
+    role="region"
+    aria-label="Projects table"
+  >
+    <table class="table" data-default-sort="editorial">
+      <thead>
+        <tr>
+          <th class="col-num"><span class="sr-only">Row number</span></th>
+          <th class="col-name" data-sort="name">
+            <button type="button" class="sort-btn">Project Name</button>
+          </th>
+          <th class="col-downloads" data-sort="downloads">
+            <button type="button" class="sort-btn" title="PyPI downloads, last 30 days">PyPI Downloads</button>
+          </th>
+          <th class="col-stars" data-sort="stars">
+            <button type="button" class="sort-btn">GitHub Stars</button>
+          </th>
+          <th class="col-commit" data-sort="commit-time">
+            <button type="button" class="sort-btn">Last Commit</button>
+          </th>
+          <th class="col-cat">Tags</th>
+          <th class="col-arrow">
+            <button class="back-to-top" aria-label="Back to top">
+              <span class="back-to-top-label">Top</span> &uarr;
+            </button>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="data-formats">
+<a href="/categories/serialization/data-formats/">Data Formats</a>              <span class="group-count">4 projects</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-msgpack"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-1"
+        >
+          <td class="col-num">1</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/msgpack/msgpack-python" target="_blank" rel="noopener"
+              >msgpack</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Serialization</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/serialization/#data-formats">
+              Data Formats
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/serialization/"
+              >Serialization</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/database-storage/"
+            >
+              Database &amp; Storage
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">MessagePack serializer implementation for Python.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-1">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/msgpack/msgpack-python"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/msgpack/msgpack-python</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-orjson"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-2"
+        >
+          <td class="col-num">2</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/ijl/orjson" target="_blank" rel="noopener"
+              >orjson</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Serialization</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/serialization/#data-formats">
+              Data Formats
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/serialization/"
+              >Serialization</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/database-storage/"
+            >
+              Database &amp; Storage
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Fast, correct JSON library.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-2">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/ijl/orjson"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/ijl/orjson</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-marshmallow"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-3"
+        >
+          <td class="col-num">3</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/marshmallow-code/marshmallow" target="_blank" rel="noopener"
+              >marshmallow</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Serialization</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/serialization/#data-formats">
+              Data Formats
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/serialization/"
+              >Serialization</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/database-storage/"
+            >
+              Database &amp; Storage
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A lightweight library for converting complex objects to and from simple Python datatypes.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-3">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/marshmallow-code/marshmallow"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/marshmallow-code/marshmallow</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-msgspec"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-4"
+        >
+          <td class="col-num">4</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/msgspec/msgspec" target="_blank" rel="noopener"
+              >msgspec</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Serialization</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/serialization/#data-formats">
+              Data Formats
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/serialization/"
+              >Serialization</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/database-storage/"
+            >
+              Database &amp; Storage
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A fast serialization and validation library supporting JSON, MessagePack, YAML, and TOML.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-4">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/msgspec/msgspec"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/msgspec/msgspec</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="object-pickling">
+<a href="/categories/serialization/object-pickling/">Object Pickling</a>              <span class="group-count">2 projects</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-cloudpickle"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-5"
+        >
+          <td class="col-num">5</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/cloudpipe/cloudpickle" target="_blank" rel="noopener"
+              >cloudpickle</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Serialization</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/serialization/#object-pickling">
+              Object Pickling
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/serialization/"
+              >Serialization</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/database-storage/"
+            >
+              Database &amp; Storage
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Extends pickle to functions, lambdas, and interactively defined classes, for shipping code to remote workers.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-5">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/cloudpipe/cloudpickle"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/cloudpipe/cloudpickle</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-dill"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-6"
+        >
+          <td class="col-num">6</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/uqfoundation/dill" target="_blank" rel="noopener"
+              >dill</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Serialization</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/serialization/#object-pickling">
+              Object Pickling
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/serialization/"
+              >Serialization</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/database-storage/"
+            >
+              Database &amp; Storage
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Extends pickle to serialize almost any object, including closures and interpreter sessions.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-6">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/uqfoundation/dill"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/uqfoundation/dill</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+
+      </tbody>
+    </table>
+  </div>
+
+  <div class="no-results" hidden data-nosnippet>
+    <p>No projects match your search.</p>
+    <p class="no-results-hint">
+      Try a broader term, or
+      <button class="no-results-clear">browse all projects</button>.
+    </p>
+  </div>
+</section>
+
+<section class="guide-band" id="guide">
+  <div class="guide-section section-shell">
+    <h2>Serialization guide</h2>
+    <div class="guide-body"><h3>orjson</h3>
+<p>Pick orjson when you want JSON in and out as plain dicts and lists, without defining a schema. It's <a href="https://github.com/ijl/orjson" target="_blank" rel="noopener">a fast, correct JSON library</a> that serializes dataclass, datetime, and UUID instances natively. Call <code>orjson.dumps()</code> and <code>orjson.loads()</code>. For typed objects back, use msgspec: decoding into dataclasses or other types <a href="https://github.com/ijl/orjson#questions" target="_blank" rel="noopener">needs a schema</a>, which orjson leaves to libraries a level above it.</p>
+<h3>msgspec</h3>
+<p>Pick msgspec when your messages have a known shape and you want typed objects back instead of dicts. msgspec's docs call <a href="https://msgspec.dev/porting/orjson#typed-decoding" target="_blank" rel="noopener">typed decoding</a> its main advantage over orjson. Validation happens in the same pass, so a missing field or a wrong type raises <code>msgspec.ValidationError</code>. Define each schema as a <a href="https://msgspec.dev/structs" target="_blank" rel="noopener"><code>msgspec.Struct</code></a>, the preferred way to describe structured data in msgspec. Then encode with <code>msgspec.json.encode()</code> and decode with <code>msgspec.json.decode(data, type=User)</code>. JSON, MessagePack, YAML, and TOML each get a submodule with <a href="https://msgspec.dev/usage" target="_blank" rel="noopener">the same interface</a>.</p>
+<h3>cloudpickle</h3>
+<p>Pick cloudpickle to send code to worker processes or remote machines. It's <a href="https://github.com/cloudpipe/cloudpickle" target="_blank" rel="noopener">especially useful for cluster computing</a>, where Python code ships over the network to run on remote hosts. It also pickles what the standard library's <code>pickle</code> doesn't support, like lambdas and the functions and classes you define in a script, a shell, or a Jupyter notebook. Dump with <code>cloudpickle.dumps()</code>, and load on the other end with plain <code>pickle.loads()</code>. It's built for objects in transit: both ends need the exact same version of Python, and its README strongly discourages using it for long-term storage.</p>
+<h3>dill</h3>
+<p>Pick dill to pickle more of Python than <code>pickle</code> can, or to save a whole interpreter session. It <a href="https://github.com/uqfoundation/dill#about-dill" target="_blank" rel="noopener">extends <code>pickle</code> with the same interface</a>, so it works as <a href="https://github.com/uqfoundation/dill#basic-usage" target="_blank" rel="noopener">a drop-in replacement</a>: change <code>import pickle</code> to <code>import dill as pickle</code>. <code>dill.dump_module()</code> <a href="https://dill.readthedocs.io/en/latest/#dill.dump_module" target="_blank" rel="noopener">pickles the state of <code>__main__</code> to a file</a>, and <code>dill.load_module()</code> restores it, even in a new interpreter on another computer.</p>
+<h3>MessagePack for Python</h3>
+<p>Pick MessagePack for Python, imported as <code>msgpack</code>, for MessagePack data without a schema: a binary format that <a href="https://github.com/msgpack/msgpack-python#what-is-this" target="_blank" rel="noopener">exchanges data across languages like JSON, but faster and smaller</a>. Pack with <code>msgpack.packb()</code> and unpack with <code>msgpack.unpackb()</code>. For many messages in a row, the <a href="https://github.com/msgpack/msgpack-python#streaming-unpacking" target="_blank" rel="noopener">streaming <code>Unpacker</code></a> reads one object after another from a file-like object, or from bytes you <code>feed()</code> it. When your messages have a schema to decode into, msgspec reads MessagePack too.</p>
+<h3>marshmallow</h3>
+<p>Pick marshmallow to convert your app's objects to and from native Python types through schema classes kept apart from those objects. It <a href="https://marshmallow.readthedocs.io/en/latest/why.html#agnostic" target="_blank" rel="noopener">works with just about any ORM, ODM, or no ORM at all</a>, and <a href="https://marshmallow.readthedocs.io/en/latest/why.html#consistency-meets-flexibility" target="_blank" rel="noopener">one schema can produce several output formats</a>, like a full view and a smaller one for a low-latency endpoint. <a href="https://marshmallow.readthedocs.io/en/latest/quickstart.html#declaring-schemas" target="_blank" rel="noopener">Declare a schema</a> as a class whose attributes are fields. Its <code>dump()</code> serializes an object, and <code>load()</code> validates and deserializes input, raising <code>ValidationError</code> on invalid data.</p>
+<h3>Loading untrusted pickles</h3>
+<p>Only unpickle data you trust, whether cloudpickle or dill wrote it: loading a pickle can run any code its author put in it. cloudpickle's README says to <a href="https://github.com/cloudpipe/cloudpickle" target="_blank" rel="noopener">only load pickle data from trusted sources</a>, and dill's says it's <a href="https://github.com/uqfoundation/dill#about-dill" target="_blank" rel="noopener">not intended to be secure against maliciously constructed data</a>.</p>
+</div>
+  </div>
+</section>
+
+<section class="final-cta" data-nosnippet>
+  <div class="section-shell">
+    <p class="section-label">Contribute</p>
+    <h2>Know a project that belongs here?</h2>
+    <p>Tell us what it does and why it stands out.</p>
+    <div class="final-cta-actions">
+      <a
+        href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+        class="hero-action hero-action-primary"
+        target="_blank"
+        rel="noopener"
+        >Submit a project</a
+      >
+      <a
+        href="https://github.com/vinta/awesome-python"
+        class="hero-action hero-action-secondary"
+        target="_blank"
+        rel="noopener"
+        >Star the repository</a
+      >
+    </div>
+  </div>
+</section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-left">
+        <a href="/" class="footer-brand">Awesome Python</a>
+        <span class="footer-sep">/</span>
+        <a href="/sponsorship/">Sponsorship</a>
+      </div>
+      <div class="footer-links">
+        <span
+          >Made by
+          <a href="https://vinta.ws/" target="_blank" rel="noopener"
+            >Vinta</a
+          ></span
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://github.com/vinta" target="_blank" rel="noopener"
+          >GitHub</a
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://x.com/vinta" target="_blank" rel="noopener"
+          >X (Twitter)</a
+        >
+      </div>
+    </footer>
+
+    <script src="/static/main.js?v=6b343226c7aa"></script>
+  </body>
+</html>

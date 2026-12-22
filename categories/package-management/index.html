@@ -1,0 +1,1012 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Python Package Management Libraries - Awesome Python</title>
+    <meta name="description" content="Manage a new project with uv. Use pip where you can&#39;t install more tools, and conda when your packages need non-Python libraries." />
+    <link rel="canonical" href="https://awesome-python.com/categories/package-management/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Python Package Management Libraries - Awesome Python" />
+    <meta property="og:description" content="Manage a new project with uv. Use pip where you can&#39;t install more tools, and conda when your packages need non-Python libraries." />
+    <meta property="og:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta property="og:url" content="https://awesome-python.com/categories/package-management/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Python Package Management Libraries - Awesome Python" />
+    <meta name="twitter:description" content="Manage a new project with uv. Use pip where you can&#39;t install more tools, and conda when your packages need non-Python libraries." />
+    <meta name="twitter:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta name="theme-color" content="#1c1410" />
+    <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="/static/fonts/cormorant-garamond-600-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/static/fonts/manrope-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/static/style.css?v=5715775221a9" />
+    <script>
+      // Local previews must not report to the production property.
+      if (["localhost", "127.0.0.1"].includes(location.hostname)) {
+        window["ga-disable-G-0LMLYE0HER"] = true;
+      }
+    </script>
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-0LMLYE0HER"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-0LMLYE0HER");
+    </script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://awesome-python.com/#website", "@type": "WebSite", "inLanguage": "en", "name": "Awesome Python", "sameAs": "https://github.com/vinta/awesome-python", "url": "https://awesome-python.com/"}, {"@id": "https://awesome-python.com/categories/package-management/", "@type": "CollectionPage", "description": "Manage a new project with uv. Use pip where you can\u0027t install more tools, and conda when your packages need non-Python libraries.", "inLanguage": "en", "isPartOf": {"@id": "https://awesome-python.com/#website", "@type": "WebSite"}, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "name": "pip", "position": 1, "url": "https://github.com/pypa/pip"}, {"@type": "ListItem", "name": "uv", "position": 2, "url": "https://github.com/astral-sh/uv"}, {"@type": "ListItem", "name": "poetry", "position": 3, "url": "https://github.com/python-poetry/poetry"}, {"@type": "ListItem", "name": "hatch", "position": 4, "url": "https://github.com/pypa/hatch"}, {"@type": "ListItem", "name": "pipx", "position": 5, "url": "https://github.com/pypa/pipx"}, {"@type": "ListItem", "name": "conda", "position": 6, "url": "https://github.com/conda/conda"}, {"@type": "ListItem", "name": "setuptools", "position": 7, "url": "https://github.com/pypa/setuptools"}, {"@type": "ListItem", "name": "hatchling", "position": 8, "url": "https://github.com/pypa/hatch"}, {"@type": "ListItem", "name": "poetry-core", "position": 9, "url": "https://github.com/python-poetry/poetry-core"}, {"@type": "ListItem", "name": "flit-core", "position": 10, "url": "https://github.com/pypa/flit"}, {"@type": "ListItem", "name": "uv-build", "position": 11, "url": "https://github.com/astral-sh/uv"}], "numberOfItems": 11}, "name": "Python Package Management Libraries", "url": "https://awesome-python.com/categories/package-management/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://awesome-python.com/", "name": "Awesome Python", "position": 1}, {"@type": "ListItem", "item": "https://awesome-python.com/categories/package-management/", "name": "Package Management", "position": 2}]}]}</script>
+  </head>
+  <body>
+    <a href="#content" class="skip-link">Skip to content</a>
+
+<header class="category-hero">
+  <div class="hero-noise" aria-hidden="true"></div>
+
+  <div class="category-hero-shell">
+    <nav class="hero-topbar category-topbar" aria-label="Site">
+      <a href="/" class="hero-brand-mini">Awesome Python</a>
+      <div class="hero-topbar-actions">
+        <a href="/#library-index" class="hero-topbar-link">All projects</a>
+        <a
+          href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+          class="hero-topbar-link"
+          target="_blank"
+          rel="noopener"
+          >Submit a project</a
+        >
+        <a href="/sponsorship/" class="hero-topbar-link hero-topbar-link-strong">Sponsorship</a>
+      </div>
+    </nav>
+
+    <div class="category-hero-copy">
+      <h1>Package Management</h1>
+      <div class="category-intro"><p>Manage a new project with uv. Use pip where you can't install more tools, and conda when your packages need non-Python libraries.</p>
+<p>How to choose:</p>
+<ul>
+<li>A new project: <a href="#entry-uv">uv</a></li>
+<li>Learning Python, or no tools beyond a standard install: <a href="#entry-pip">pip</a></li>
+<li>Non-Python libraries, as scientific stacks often need: <a href="#entry-conda">conda</a></li>
+<li>A project already on Poetry, or one built around its plugins: <a href="#entry-poetry">Poetry</a></li>
+<li>Testing a library across Python versions: <a href="#entry-hatch">Hatch</a></li>
+<li>Command-line apps, when you don't already use uv: <a href="#entry-pipx">pipx</a></li>
+<li>A build backend for C or C++ extensions: <a href="#entry-setuptools">setuptools</a></li>
+<li>A build backend for a pure-Python package: <a href="#entry-hatchling">Hatchling</a></li>
+<li>A build backend for a Poetry project: <a href="#entry-poetry-core">poetry-core</a></li>
+<li>A minimal build backend with no plugins: <a href="#entry-flit-core">flit-core</a></li>
+<li>A build backend for a pure-Python uv project: <a href="#entry-uv-build">uv-build</a></li>
+</ul>
+</div>
+      <nav class="jump-links" aria-label="On this page">
+        <a class="jump-link" href="#package-managers">Package Managers</a>
+        <a class="jump-link" href="#build-backends">Build Backends</a>
+        <a class="jump-link" href="#guide">Package Management guide</a>
+      </nav>
+    </div>
+
+  </div>
+</header>
+    <main id="content">
+      <noscript
+        ><div class="noscript-msg" data-nosnippet>
+          Search, sorting, and row details need JavaScript. The full list is also on
+          <a href="https://github.com/vinta/awesome-python">GitHub</a>.
+        </div></noscript
+      >
+<section class="sponsor-band" aria-labelledby="sponsor-heading" data-nosnippet>
+  <div class="section-shell sponsor-shell">
+    <header class="sponsor-meta">
+      <p class="section-label" id="sponsor-heading">Sponsors</p>
+      <a class="sponsor-become" href="/sponsorship/"> Become a sponsor </a>
+    </header>
+    <ul class="sponsor-list">
+      <li class="sponsor">
+        <a
+          class="sponsor-link"
+          href="https://ipulseai.com?utm_source=awesome-python&amp;utm_medium=sponsorship&amp;utm_campaign=sponsor&amp;utm_content=website"
+          target="_blank"
+          rel="sponsored noopener"
+        >
+          <span class="sponsor-name">iPulse AI</span>
+        </a>
+        <p class="sponsor-desc">Open Agentic Investment Research Platform. Inspect deep multi-agent market forecasts and stock picks.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="results-section" id="library-index">
+  <div class="results-intro section-shell" data-nosnippet>
+    <p class="order-note">
+Listed in editorial order, grouped by use case.      <strong>Click a column header</strong> to re-sort the whole list.
+    </p>
+    <p class="results-note">
+Press <kbd>/</kbd> to search. Tags open their category. Click a row for
+      details.
+    </p>
+  </div>
+
+  <div class="controls section-shell" data-nosnippet>
+    <h2 class="sr-only">Search and filter</h2>
+    <div class="search-wrap">
+      <svg
+        class="search-icon"
+        aria-hidden="true"
+        width="16"
+        height="16"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <circle cx="11" cy="11" r="8" />
+        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+      </svg>
+      <input
+        type="search"
+        class="search"
+        placeholder="Search 11 projects in Package Management…"
+        data-short-placeholder="Search 11 projects…"
+        aria-label="Search projects"
+      />
+    </div>
+  </div>
+
+  <h2 class="sr-only">Results</h2>
+  <div
+    class="table-wrap"
+    tabindex="0"
+    role="region"
+    aria-label="Projects table"
+  >
+    <table class="table" data-default-sort="editorial">
+      <thead>
+        <tr>
+          <th class="col-num"><span class="sr-only">Row number</span></th>
+          <th class="col-name" data-sort="name">
+            <button type="button" class="sort-btn">Project Name</button>
+          </th>
+          <th class="col-downloads" data-sort="downloads">
+            <button type="button" class="sort-btn" title="PyPI downloads, last 30 days">PyPI Downloads</button>
+          </th>
+          <th class="col-stars" data-sort="stars">
+            <button type="button" class="sort-btn">GitHub Stars</button>
+          </th>
+          <th class="col-commit" data-sort="commit-time">
+            <button type="button" class="sort-btn">Last Commit</button>
+          </th>
+          <th class="col-cat">Tags</th>
+          <th class="col-arrow">
+            <button class="back-to-top" aria-label="Back to top">
+              <span class="back-to-top-label">Top</span> &uarr;
+            </button>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="package-managers">
+<a href="/categories/package-management/package-managers/">Package Managers</a>              <span class="group-count">6 projects</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-pip"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-1"
+        >
+          <td class="col-num">1</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/pypa/pip" target="_blank" rel="noopener"
+              >pip</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Package Management</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/package-management/#package-managers">
+              Package Managers
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/package-management/"
+              >Package Management</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/python-toolchain/"
+            >
+              Python Toolchain
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">The package installer for Python.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-1">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/pypa/pip"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/pypa/pip</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-uv"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-2"
+        >
+          <td class="col-num">2</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/astral-sh/uv" target="_blank" rel="noopener"
+              >uv</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Package Management</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/package-management/#package-managers">
+              Package Managers
+            </a>
+            <a
+              class="tag"
+              href="/categories/environment-management/"
+              >Environment Management</a
+            >
+            <a
+              class="tag active repeats-heading"
+              href="/categories/package-management/"
+              >Package Management</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/python-toolchain/"
+            >
+              Python Toolchain
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">An extremely fast Python version, package and project manager, written in Rust.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-2">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/astral-sh/uv"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/astral-sh/uv</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-poetry"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-3"
+        >
+          <td class="col-num">3</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/python-poetry/poetry" target="_blank" rel="noopener"
+              >poetry</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Package Management</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/package-management/#package-managers">
+              Package Managers
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/package-management/"
+              >Package Management</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/python-toolchain/"
+            >
+              Python Toolchain
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Python dependency management and packaging made easy.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-3">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/python-poetry/poetry"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/python-poetry/poetry</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-hatch"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-4"
+        >
+          <td class="col-num">4</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/pypa/hatch" target="_blank" rel="noopener"
+              >hatch</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Package Management</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/package-management/#package-managers">
+              Package Managers
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/package-management/"
+              >Package Management</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/python-toolchain/"
+            >
+              Python Toolchain
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Modern, extensible Python project manager for environments, builds, and publishing.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-4">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/pypa/hatch"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/pypa/hatch</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-pipx"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-5"
+        >
+          <td class="col-num">5</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/pypa/pipx" target="_blank" rel="noopener"
+              >pipx</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Package Management</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/package-management/#package-managers">
+              Package Managers
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/package-management/"
+              >Package Management</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/python-toolchain/"
+            >
+              Python Toolchain
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Install and run Python applications in isolated environments. Like <code>npx</code> in Node.js.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-5">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/pypa/pipx"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/pypa/pipx</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-conda"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-6"
+        >
+          <td class="col-num">6</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/conda/conda" target="_blank" rel="noopener"
+              >conda</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Package Management</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/package-management/#package-managers">
+              Package Managers
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/package-management/"
+              >Package Management</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/python-toolchain/"
+            >
+              Python Toolchain
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Cross-platform, Python-agnostic binary package manager.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-6">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/conda/conda"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/conda/conda</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="build-backends">
+<a href="/categories/package-management/build-backends/">Build Backends</a>              <span class="group-count">5 projects</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-setuptools"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-7"
+        >
+          <td class="col-num">7</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/pypa/setuptools" target="_blank" rel="noopener"
+              >setuptools</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Package Management</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/package-management/#build-backends">
+              Build Backends
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/package-management/"
+              >Package Management</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/python-toolchain/"
+            >
+              Python Toolchain
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">The historical and still most widely used pyproject build backend.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-7">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/pypa/setuptools"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/pypa/setuptools</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-hatchling"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-8"
+        >
+          <td class="col-num">8</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/pypa/hatch" target="_blank" rel="noopener"
+              >hatchling</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Package Management</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/package-management/#build-backends">
+              Build Backends
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/package-management/"
+              >Package Management</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/python-toolchain/"
+            >
+              Python Toolchain
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Modern, extensible build backend from the hatch project.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-8">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/pypa/hatch"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/pypa/hatch</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-poetry-core"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-9"
+        >
+          <td class="col-num">9</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/python-poetry/poetry-core" target="_blank" rel="noopener"
+              >poetry-core</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Package Management</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/package-management/#build-backends">
+              Build Backends
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/package-management/"
+              >Package Management</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/python-toolchain/"
+            >
+              Python Toolchain
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Poetry&#39;s PEP 517 build backend, usable without Poetry itself.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-9">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/python-poetry/poetry-core"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/python-poetry/poetry-core</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-flit-core"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-10"
+        >
+          <td class="col-num">10</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/pypa/flit" target="_blank" rel="noopener"
+              >flit-core</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Package Management</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/package-management/#build-backends">
+              Build Backends
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/package-management/"
+              >Package Management</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/python-toolchain/"
+            >
+              Python Toolchain
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Minimal, dependency-free build backend for pure-Python packages.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-10">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/pypa/flit"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/pypa/flit</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-uv-build"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-11"
+        >
+          <td class="col-num">11</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/astral-sh/uv" target="_blank" rel="noopener"
+              >uv-build</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Package Management</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/package-management/#build-backends">
+              Build Backends
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/package-management/"
+              >Package Management</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/python-toolchain/"
+            >
+              Python Toolchain
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">uv&#39;s fast, minimal build backend for pure-Python projects.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-11">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/astral-sh/uv"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/astral-sh/uv</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+
+      </tbody>
+    </table>
+  </div>
+
+  <div class="no-results" hidden data-nosnippet>
+    <p>No projects match your search.</p>
+    <p class="no-results-hint">
+      Try a broader term, or
+      <button class="no-results-clear">browse all projects</button>.
+    </p>
+  </div>
+</section>
+
+<section class="guide-band" id="guide">
+  <div class="guide-section section-shell">
+    <h2>Package Management guide</h2>
+    <div class="guide-body"><h3>uv</h3>
+<p>Pick uv for a new project. It <a href="https://docs.astral.sh/uv/" target="_blank" rel="noopener">manages your project's dependencies and environments</a> and keeps a lockfile. Its docs pitch it as one tool to replace pip, pipx, and Poetry, among others. Add each dependency with <a href="https://docs.astral.sh/uv/guides/projects/#managing-dependencies" target="_blank" rel="noopener"><code>uv add</code></a>, which writes it to pyproject.toml and updates the lockfile and the project's environment.</p>
+<h3>pip</h3>
+<p>Use pip when you're learning Python, or where you can't install tools beyond a standard Python setup. It's <a href="https://packaging.python.org/en/latest/guides/tool-recommendations/#installing-packages" target="_blank" rel="noopener">the standard tool to install packages from PyPI</a>, and it comes with most Python installations. Pip manages the packages in an environment, and leaves creating environments and <a href="https://pip.pypa.io/en/latest/topics/workflow/" target="_blank" rel="noopener">managing the overall project</a> to other tools. To repeat an install on another machine, <a href="https://pip.pypa.io/en/latest/topics/repeatable-installs/#pinning-the-package-versions" target="_blank" rel="noopener"><code>pip freeze</code></a> writes a requirements file that pins every package, dependencies included.</p>
+<h3>conda</h3>
+<p>Pick conda when your packages need non-Python libraries, as scientific stacks often do. Conda manages packages <a href="https://packaging.python.org/en/latest/key_projects/#conda" target="_blank" rel="noopener">for any language</a>, but installs only those built for conda, not the ones on PyPI. Start with <code>conda create</code> to make an environment. When you also need PyPI packages, <a href="https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#using-pip-in-an-environment" target="_blank" rel="noopener">install as much as you can with conda</a>, then use pip for the rest.</p>
+<h3>Poetry</h3>
+<p>Keep Poetry on a project already built on it, especially one that relies on a plugin: Poetry <a href="https://python-poetry.org/docs/plugins/" target="_blank" rel="noopener">supports plugins</a> that alter or expand what it does. On such a project, <a href="https://python-poetry.org/docs/basic-usage/#installing-with-poetrylock" target="_blank" rel="noopener"><code>poetry install</code></a> installs the exact versions listed in poetry.lock.</p>
+<h3>Hatch</h3>
+<p>Pick Hatch to test a library across Python versions. Its environments can define <a href="https://hatch.pypa.io/latest/config/environment/advanced/#matrix" target="_blank" rel="noopener">a matrix</a> of Python versions, and <a href="https://hatch.pypa.io/latest/tutorials/testing/overview/#environment-selection" target="_blank" rel="noopener"><code>hatch test</code></a> runs your tests in one of them or in all of them.</p>
+<h3>pipx</h3>
+<p>Use pipx to install command-line apps when you don't already use uv. Its own docs <a href="https://pipx.pypa.io/latest/explanation/comparisons.html#picking-one" target="_blank" rel="noopener">point you to <code>uv tool</code></a> when you already run uv for Python installs or scripts and want one binary for everything. <a href="https://pipx.pypa.io/latest/" target="_blank" rel="noopener"><code>pipx install</code></a> puts each app in its own virtual environment, so their dependencies never collide.</p>
+<h3>setuptools</h3>
+<p>Pick setuptools to build C or C++ extension modules, which Hatch's docs <a href="https://hatch.pypa.io/latest/why/#build-backend" target="_blank" rel="noopener">leave to setuptools</a> or a backend built for compilers. Declare each module as a <a href="https://setuptools.pypa.io/en/latest/userguide/ext_modules.html" target="_blank" rel="noopener"><code>setuptools.Extension</code></a> in setup.py, and keep everything else in pyproject.toml.</p>
+<h3>Hatchling</h3>
+<p>Pick Hatchling for a pure-Python package. For such a package, the backend matters little. The Python Packaging User Guide's tutorial <a href="https://packaging.python.org/en/latest/tutorials/packaging-projects/#choosing-a-build-backend" target="_blank" rel="noopener">uses Hatchling by default</a>, and says its steps work the same with any backend that reads the standard <code>[project]</code> table. Name <code>hatchling.build</code> as the build backend in pyproject.toml.</p>
+<h3>poetry-core</h3>
+<p>Use poetry-core as the build backend of a Poetry project, where <code>poetry new</code> sets it up. With it in place, <a href="https://github.com/python-poetry/poetry-core" target="_blank" rel="noopener">pip can build and install your project</a> without Poetry installed.</p>
+<h3>flit-core</h3>
+<p>Pick flit-core for plain Python code with no build step, when you want <a href="https://packaging.python.org/en/latest/guides/tool-recommendations/#build-backends" target="_blank" rel="noopener">a minimal backend with no plugins</a>. It <a href="https://flit.pypa.io/en/latest/rationale.html" target="_blank" rel="noopener">takes the version number</a> from your package's <code>__version__</code>, and includes subpackages and data files automatically.</p>
+<h3>uv-build</h3>
+<p>Use uv-build for a pure-Python package in a uv project, where <code>uv init</code> sets it up. It checks your metadata and project layout to catch common mistakes. When you need build scripts or a more flexible layout, uv's docs <a href="https://docs.astral.sh/uv/concepts/build-backend/" target="_blank" rel="noopener">suggest Hatchling instead</a>.</p>
+<h3>Committing the lockfile</h3>
+<p>In a uv or Poetry project, commit the lockfile, so every machine installs the same versions. uv's docs say <a href="https://docs.astral.sh/uv/guides/projects/#uvlock" target="_blank" rel="noopener">uv.lock should be checked into version control</a>, and Poetry's tell app developers to <a href="https://python-poetry.org/docs/basic-usage/#committing-your-poetrylock-file-to-version-control" target="_blank" rel="noopener">commit poetry.lock</a>.</p>
+</div>
+  </div>
+</section>
+
+<section class="final-cta" data-nosnippet>
+  <div class="section-shell">
+    <p class="section-label">Contribute</p>
+    <h2>Know a project that belongs here?</h2>
+    <p>Tell us what it does and why it stands out.</p>
+    <div class="final-cta-actions">
+      <a
+        href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+        class="hero-action hero-action-primary"
+        target="_blank"
+        rel="noopener"
+        >Submit a project</a
+      >
+      <a
+        href="https://github.com/vinta/awesome-python"
+        class="hero-action hero-action-secondary"
+        target="_blank"
+        rel="noopener"
+        >Star the repository</a
+      >
+    </div>
+  </div>
+</section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-left">
+        <a href="/" class="footer-brand">Awesome Python</a>
+        <span class="footer-sep">/</span>
+        <a href="/sponsorship/">Sponsorship</a>
+      </div>
+      <div class="footer-links">
+        <span
+          >Made by
+          <a href="https://vinta.ws/" target="_blank" rel="noopener"
+            >Vinta</a
+          ></span
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://github.com/vinta" target="_blank" rel="noopener"
+          >GitHub</a
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://x.com/vinta" target="_blank" rel="noopener"
+          >X (Twitter)</a
+        >
+      </div>
+    </footer>
+
+    <script src="/static/main.js?v=6b343226c7aa"></script>
+  </body>
+</html>

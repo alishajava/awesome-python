@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Python Admin Panels - Awesome Python</title>
+    <meta name="description" content="Django ships its own admin panel, and Unfold and Grappelli theme it. Use Flask-Admin for Flask, and SQLAdmin for SQLAlchemy models in FastAPI or Starlette." />
+    <link rel="canonical" href="https://awesome-python.com/categories/admin-panels/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Python Admin Panels - Awesome Python" />
+    <meta property="og:description" content="Django ships its own admin panel, and Unfold and Grappelli theme it. Use Flask-Admin for Flask, and SQLAdmin for SQLAlchemy models in FastAPI or Starlette." />
+    <meta property="og:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta property="og:url" content="https://awesome-python.com/categories/admin-panels/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Python Admin Panels - Awesome Python" />
+    <meta name="twitter:description" content="Django ships its own admin panel, and Unfold and Grappelli theme it. Use Flask-Admin for Flask, and SQLAdmin for SQLAlchemy models in FastAPI or Starlette." />
+    <meta name="twitter:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta name="theme-color" content="#1c1410" />
+    <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="/static/fonts/cormorant-garamond-600-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/static/fonts/manrope-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/static/style.css?v=5715775221a9" />
+    <script>
+      // Local previews must not report to the production property.
+      if (["localhost", "127.0.0.1"].includes(location.hostname)) {
+        window["ga-disable-G-0LMLYE0HER"] = true;
+      }
+    </script>
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-0LMLYE0HER"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-0LMLYE0HER");
+    </script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://awesome-python.com/#website", "@type": "WebSite", "inLanguage": "en", "name": "Awesome Python", "sameAs": "https://github.com/vinta/awesome-python", "url": "https://awesome-python.com/"}, {"@id": "https://awesome-python.com/categories/admin-panels/", "@type": "CollectionPage", "description": "Django ships its own admin panel, and Unfold and Grappelli theme it. Use Flask-Admin for Flask, and SQLAdmin for SQLAlchemy models in FastAPI or Starlette.", "inLanguage": "en", "isPartOf": {"@id": "https://awesome-python.com/#website", "@type": "WebSite"}, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "name": "flask-admin", "position": 1, "url": "https://github.com/pallets-eco/flask-admin"}, {"@type": "ListItem", "name": "django-unfold", "position": 2, "url": "https://github.com/unfoldadmin/django-unfold"}, {"@type": "ListItem", "name": "sqladmin", "position": 3, "url": "https://github.com/smithyhq/sqladmin"}, {"@type": "ListItem", "name": "django-grappelli", "position": 4, "url": "https://github.com/sehmaschine/django-grappelli"}], "numberOfItems": 4}, "name": "Python Admin Panels", "url": "https://awesome-python.com/categories/admin-panels/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://awesome-python.com/", "name": "Awesome Python", "position": 1}, {"@type": "ListItem", "item": "https://awesome-python.com/categories/admin-panels/", "name": "Admin Panels", "position": 2}]}]}</script>
+  </head>
+  <body>
+    <a href="#content" class="skip-link">Skip to content</a>
+
+<header class="category-hero">
+  <div class="hero-noise" aria-hidden="true"></div>
+
+  <div class="category-hero-shell">
+    <nav class="hero-topbar category-topbar" aria-label="Site">
+      <a href="/" class="hero-brand-mini">Awesome Python</a>
+      <div class="hero-topbar-actions">
+        <a href="/#library-index" class="hero-topbar-link">All projects</a>
+        <a
+          href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+          class="hero-topbar-link"
+          target="_blank"
+          rel="noopener"
+          >Submit a project</a
+        >
+        <a href="/sponsorship/" class="hero-topbar-link hero-topbar-link-strong">Sponsorship</a>
+      </div>
+    </nav>
+
+    <div class="category-hero-copy">
+      <h1>Admin Panels</h1>
+      <div class="category-intro"><p>Django ships its own admin panel, and Unfold and Grappelli theme it. Use Flask-Admin for Flask, and SQLAdmin for SQLAlchemy models in FastAPI or Starlette.</p>
+<p>How to choose:</p>
+<ul>
+<li>Django's admin with dashboards and custom pages: <a href="#entry-django-unfold">Unfold</a></li>
+<li>Django's admin with a grid layout and drag-and-drop inlines: <a href="#entry-django-grappelli">Grappelli</a></li>
+<li>A Flask app: <a href="#entry-flask-admin">Flask-Admin</a></li>
+<li>A FastAPI or Starlette app with SQLAlchemy models: <a href="#entry-sqladmin">SQLAdmin</a></li>
+</ul>
+</div>
+      <nav class="jump-links" aria-label="On this page">
+        <a class="jump-link" href="#guide">Admin Panels guide</a>
+      </nav>
+    </div>
+
+  </div>
+</header>
+    <main id="content">
+      <noscript
+        ><div class="noscript-msg" data-nosnippet>
+          Search, sorting, and row details need JavaScript. The full list is also on
+          <a href="https://github.com/vinta/awesome-python">GitHub</a>.
+        </div></noscript
+      >
+<section class="sponsor-band" aria-labelledby="sponsor-heading" data-nosnippet>
+  <div class="section-shell sponsor-shell">
+    <header class="sponsor-meta">
+      <p class="section-label" id="sponsor-heading">Sponsors</p>
+      <a class="sponsor-become" href="/sponsorship/"> Become a sponsor </a>
+    </header>
+    <ul class="sponsor-list">
+      <li class="sponsor">
+        <a
+          class="sponsor-link"
+          href="https://ipulseai.com?utm_source=awesome-python&amp;utm_medium=sponsorship&amp;utm_campaign=sponsor&amp;utm_content=website"
+          target="_blank"
+          rel="sponsored noopener"
+        >
+          <span class="sponsor-name">iPulse AI</span>
+        </a>
+        <p class="sponsor-desc">Open Agentic Investment Research Platform. Inspect deep multi-agent market forecasts and stock picks.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="results-section" id="library-index">
+  <div class="results-intro section-shell" data-nosnippet>
+    <p class="order-note">
+Listed in editorial order.      <strong>Click a column header</strong> to re-sort the whole list.
+    </p>
+    <p class="results-note">
+Press <kbd>/</kbd> to search. Tags open their category. Click a row for
+      details.
+    </p>
+  </div>
+
+  <div class="controls section-shell" data-nosnippet>
+    <h2 class="sr-only">Search and filter</h2>
+    <div class="search-wrap">
+      <svg
+        class="search-icon"
+        aria-hidden="true"
+        width="16"
+        height="16"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <circle cx="11" cy="11" r="8" />
+        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+      </svg>
+      <input
+        type="search"
+        class="search"
+        placeholder="Search 4 projects in Admin Panels…"
+        data-short-placeholder="Search 4 projects…"
+        aria-label="Search projects"
+      />
+    </div>
+  </div>
+
+  <h2 class="sr-only">Results</h2>
+  <div
+    class="table-wrap"
+    tabindex="0"
+    role="region"
+    aria-label="Projects table"
+  >
+    <table class="table" data-default-sort="editorial">
+      <thead>
+        <tr>
+          <th class="col-num"><span class="sr-only">Row number</span></th>
+          <th class="col-name" data-sort="name">
+            <button type="button" class="sort-btn">Project Name</button>
+          </th>
+          <th class="col-downloads" data-sort="downloads">
+            <button type="button" class="sort-btn" title="PyPI downloads, last 30 days">PyPI Downloads</button>
+          </th>
+          <th class="col-stars" data-sort="stars">
+            <button type="button" class="sort-btn">GitHub Stars</button>
+          </th>
+          <th class="col-commit" data-sort="commit-time">
+            <button type="button" class="sort-btn">Last Commit</button>
+          </th>
+          <th class="col-cat">Tags</th>
+          <th class="col-arrow">
+            <button class="back-to-top" aria-label="Back to top">
+              <span class="back-to-top-label">Top</span> &uarr;
+            </button>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+                <tr
+          class="row"
+id="entry-flask-admin"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-1"
+        >
+          <td class="col-num">1</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/pallets-eco/flask-admin" target="_blank" rel="noopener"
+              >flask-admin</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Admin Panels</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag active repeats-heading"
+              href="/categories/admin-panels/"
+              >Admin Panels</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/web-development/"
+            >
+              Web Development
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Simple and extensible administrative interface framework for Flask.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-1">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/pallets-eco/flask-admin"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/pallets-eco/flask-admin</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-django-unfold"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-2"
+        >
+          <td class="col-num">2</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/unfoldadmin/django-unfold" target="_blank" rel="noopener"
+              >django-unfold</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Admin Panels</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag active repeats-heading"
+              href="/categories/admin-panels/"
+              >Admin Panels</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/web-development/"
+            >
+              Web Development
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A modern Django admin theme for building dashboards, internal tools, and business applications.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-2">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/unfoldadmin/django-unfold"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/unfoldadmin/django-unfold</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-sqladmin"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-3"
+        >
+          <td class="col-num">3</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/smithyhq/sqladmin" target="_blank" rel="noopener"
+              >sqladmin</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Admin Panels</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag active repeats-heading"
+              href="/categories/admin-panels/"
+              >Admin Panels</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/web-development/"
+            >
+              Web Development
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">An admin interface for SQLAlchemy models in FastAPI and Starlette.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-3">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/smithyhq/sqladmin"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/smithyhq/sqladmin</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-django-grappelli"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-4"
+        >
+          <td class="col-num">4</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/sehmaschine/django-grappelli" target="_blank" rel="noopener"
+              >django-grappelli</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Admin Panels</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag active repeats-heading"
+              href="/categories/admin-panels/"
+              >Admin Panels</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/web-development/"
+            >
+              Web Development
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A jazzy skin for the Django Admin-Interface.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-4">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/sehmaschine/django-grappelli"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/sehmaschine/django-grappelli</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+
+      </tbody>
+    </table>
+  </div>
+
+  <div class="no-results" hidden data-nosnippet>
+    <p>No projects match your search.</p>
+    <p class="no-results-hint">
+      Try a broader term, or
+      <button class="no-results-clear">browse all projects</button>.
+    </p>
+  </div>
+</section>
+
+<section class="guide-band" id="guide">
+  <div class="guide-section section-shell">
+    <h2>Admin Panels guide</h2>
+    <div class="guide-body"><h3>Unfold</h3>
+<p>Pick Unfold when you want more from Django's admin than a new look: it adds dashboards, custom pages, and widgets. After installing it, <a href="https://unfoldadmin.com/docs/installation/quickstart/" target="_blank" rel="noopener">switch your admin classes to <code>unfold.admin.ModelAdmin</code></a>, since the default class leaves forms unstyled.</p>
+<h3>Grappelli</h3>
+<p>Pick Grappelli for a grid-based admin with a customizable dashboard, TinyMCE integration, and inlines you reorder by drag and drop. Its FAQ says that if you like how Django's admin already looks, <a href="https://django-grappelli.readthedocs.io/en/latest/faq.html" target="_blank" rel="noopener">you probably shouldn't use it</a>. To start, <a href="https://django-grappelli.readthedocs.io/en/latest/quickstart.html" target="_blank" rel="noopener">add <code>grappelli</code> to <code>INSTALLED_APPS</code> before <code>django.contrib.admin</code></a> and include its URLs.</p>
+<h3>Flask-Admin</h3>
+<p>Pick Flask-Admin for a Flask app. It works with SQLAlchemy, other databases, and file stores. <a href="https://flask-admin.readthedocs.io/en/latest/introduction/#adding-model-views" target="_blank" rel="noopener">Create a <code>ModelView</code> for each model</a>, and you get list, create, and edit pages for it.</p>
+<h3>SQLAdmin</h3>
+<p>Pick SQLAdmin for SQLAlchemy models in a FastAPI or Starlette app, with sync or async engines. <a href="https://smithyhq.github.io/sqladmin/#related-projects-and-inspirations" target="_blank" rel="noopener">Flask-Admin inspired it</a>, and most features and options work the same: subclass <code>ModelView</code> for each model and add it to the admin.</p>
+<h3>Keeping the admin internal</h3>
+<p>Django's admin is for <a href="https://docs.djangoproject.com/en/stable/ref/contrib/admin/" target="_blank" rel="noopener">an organization's internal management tool</a>, not your site's front end, and when your staff need a process instead of tables, write your own views.</p>
+<p>Django has logins built in, but Flask-Admin and SQLAdmin leave them to you. Protect your data with Flask-Admin's <a href="https://flask-admin.readthedocs.io/en/latest/introduction/#authorization-permissions" target="_blank" rel="noopener"><code>is_accessible</code></a> or SQLAdmin's <a href="https://smithyhq.github.io/sqladmin/authentication/" target="_blank" rel="noopener"><code>AuthenticationBackend</code></a>.</p>
+</div>
+  </div>
+</section>
+
+<section class="final-cta" data-nosnippet>
+  <div class="section-shell">
+    <p class="section-label">Contribute</p>
+    <h2>Know a project that belongs here?</h2>
+    <p>Tell us what it does and why it stands out.</p>
+    <div class="final-cta-actions">
+      <a
+        href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+        class="hero-action hero-action-primary"
+        target="_blank"
+        rel="noopener"
+        >Submit a project</a
+      >
+      <a
+        href="https://github.com/vinta/awesome-python"
+        class="hero-action hero-action-secondary"
+        target="_blank"
+        rel="noopener"
+        >Star the repository</a
+      >
+    </div>
+  </div>
+</section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-left">
+        <a href="/" class="footer-brand">Awesome Python</a>
+        <span class="footer-sep">/</span>
+        <a href="/sponsorship/">Sponsorship</a>
+      </div>
+      <div class="footer-links">
+        <span
+          >Made by
+          <a href="https://vinta.ws/" target="_blank" rel="noopener"
+            >Vinta</a
+          ></span
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://github.com/vinta" target="_blank" rel="noopener"
+          >GitHub</a
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://x.com/vinta" target="_blank" rel="noopener"
+          >X (Twitter)</a
+        >
+      </div>
+    </footer>
+
+    <script src="/static/main.js?v=6b343226c7aa"></script>
+  </body>
+</html>

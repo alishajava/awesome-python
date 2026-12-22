@@ -1,0 +1,581 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Python Distributed Computing Libraries - Awesome Python</title>
+    <meta name="description" content="Run SQL and ETL jobs on PySpark, and scale pandas or NumPy code with Dask. Ray scales ML training and serving, and Python apps built from tasks and actors." />
+    <link rel="canonical" href="https://awesome-python.com/categories/distributed-computing/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Python Distributed Computing Libraries - Awesome Python" />
+    <meta property="og:description" content="Run SQL and ETL jobs on PySpark, and scale pandas or NumPy code with Dask. Ray scales ML training and serving, and Python apps built from tasks and actors." />
+    <meta property="og:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta property="og:url" content="https://awesome-python.com/categories/distributed-computing/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Python Distributed Computing Libraries - Awesome Python" />
+    <meta name="twitter:description" content="Run SQL and ETL jobs on PySpark, and scale pandas or NumPy code with Dask. Ray scales ML training and serving, and Python apps built from tasks and actors." />
+    <meta name="twitter:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta name="theme-color" content="#1c1410" />
+    <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="/static/fonts/cormorant-garamond-600-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/static/fonts/manrope-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/static/style.css?v=5715775221a9" />
+    <script>
+      // Local previews must not report to the production property.
+      if (["localhost", "127.0.0.1"].includes(location.hostname)) {
+        window["ga-disable-G-0LMLYE0HER"] = true;
+      }
+    </script>
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-0LMLYE0HER"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-0LMLYE0HER");
+    </script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://awesome-python.com/#website", "@type": "WebSite", "inLanguage": "en", "name": "Awesome Python", "sameAs": "https://github.com/vinta/awesome-python", "url": "https://awesome-python.com/"}, {"@id": "https://awesome-python.com/categories/distributed-computing/", "@type": "CollectionPage", "description": "Run SQL and ETL jobs on PySpark, and scale pandas or NumPy code with Dask. Ray scales ML training and serving, and Python apps built from tasks and actors.", "inLanguage": "en", "isPartOf": {"@id": "https://awesome-python.com/#website", "@type": "WebSite"}, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "name": "pyspark", "position": 1, "url": "https://github.com/apache/spark"}, {"@type": "ListItem", "name": "dask", "position": 2, "url": "https://github.com/dask/dask"}, {"@type": "ListItem", "name": "ray", "position": 3, "url": "https://github.com/ray-project/ray"}, {"@type": "ListItem", "name": "joblib", "position": 4, "url": "https://github.com/joblib/joblib"}, {"@type": "ListItem", "name": "mpi4py", "position": 5, "url": "https://github.com/mpi4py/mpi4py"}], "numberOfItems": 5}, "name": "Python Distributed Computing Libraries", "url": "https://awesome-python.com/categories/distributed-computing/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://awesome-python.com/", "name": "Awesome Python", "position": 1}, {"@type": "ListItem", "item": "https://awesome-python.com/categories/distributed-computing/", "name": "Distributed Computing", "position": 2}]}]}</script>
+  </head>
+  <body>
+    <a href="#content" class="skip-link">Skip to content</a>
+
+<header class="category-hero">
+  <div class="hero-noise" aria-hidden="true"></div>
+
+  <div class="category-hero-shell">
+    <nav class="hero-topbar category-topbar" aria-label="Site">
+      <a href="/" class="hero-brand-mini">Awesome Python</a>
+      <div class="hero-topbar-actions">
+        <a href="/#library-index" class="hero-topbar-link">All projects</a>
+        <a
+          href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+          class="hero-topbar-link"
+          target="_blank"
+          rel="noopener"
+          >Submit a project</a
+        >
+        <a href="/sponsorship/" class="hero-topbar-link hero-topbar-link-strong">Sponsorship</a>
+      </div>
+    </nav>
+
+    <div class="category-hero-copy">
+      <h1>Distributed Computing</h1>
+      <div class="category-intro"><p>Run SQL and ETL jobs on PySpark, and scale pandas or NumPy code with Dask. Ray scales ML training and serving, and Python apps built from tasks and actors.</p>
+<p>How to choose:</p>
+<ul>
+<li>SQL and ETL jobs, or an existing Spark setup: <a href="#entry-pyspark">PySpark</a></li>
+<li>Scaling pandas, NumPy, or scikit-learn code: <a href="#entry-dask">Dask</a></li>
+<li>ML training, tuning, and serving: <a href="#entry-ray">Ray</a></li>
+<li>A Python app built from tasks and stateful actors: <a href="#entry-ray">Ray</a></li>
+<li>Parallel loops and disk caching on one machine: <a href="#entry-joblib">joblib</a></li>
+<li>MPI programs on an HPC cluster: <a href="#entry-mpi4py">mpi4py</a></li>
+</ul>
+</div>
+      <nav class="jump-links" aria-label="On this page">
+        <a class="jump-link" href="#guide">Distributed Computing guide</a>
+      </nav>
+    </div>
+
+  </div>
+</header>
+    <main id="content">
+      <noscript
+        ><div class="noscript-msg" data-nosnippet>
+          Search, sorting, and row details need JavaScript. The full list is also on
+          <a href="https://github.com/vinta/awesome-python">GitHub</a>.
+        </div></noscript
+      >
+<section class="sponsor-band" aria-labelledby="sponsor-heading" data-nosnippet>
+  <div class="section-shell sponsor-shell">
+    <header class="sponsor-meta">
+      <p class="section-label" id="sponsor-heading">Sponsors</p>
+      <a class="sponsor-become" href="/sponsorship/"> Become a sponsor </a>
+    </header>
+    <ul class="sponsor-list">
+      <li class="sponsor">
+        <a
+          class="sponsor-link"
+          href="https://ipulseai.com?utm_source=awesome-python&amp;utm_medium=sponsorship&amp;utm_campaign=sponsor&amp;utm_content=website"
+          target="_blank"
+          rel="sponsored noopener"
+        >
+          <span class="sponsor-name">iPulse AI</span>
+        </a>
+        <p class="sponsor-desc">Open Agentic Investment Research Platform. Inspect deep multi-agent market forecasts and stock picks.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="results-section" id="library-index">
+  <div class="results-intro section-shell" data-nosnippet>
+    <p class="order-note">
+Listed in editorial order.      <strong>Click a column header</strong> to re-sort the whole list.
+    </p>
+    <p class="results-note">
+Press <kbd>/</kbd> to search. Tags open their category. Click a row for
+      details.
+    </p>
+  </div>
+
+  <div class="controls section-shell" data-nosnippet>
+    <h2 class="sr-only">Search and filter</h2>
+    <div class="search-wrap">
+      <svg
+        class="search-icon"
+        aria-hidden="true"
+        width="16"
+        height="16"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <circle cx="11" cy="11" r="8" />
+        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+      </svg>
+      <input
+        type="search"
+        class="search"
+        placeholder="Search 5 projects in Distributed Computing…"
+        data-short-placeholder="Search 5 projects…"
+        aria-label="Search projects"
+      />
+    </div>
+  </div>
+
+  <h2 class="sr-only">Results</h2>
+  <div
+    class="table-wrap"
+    tabindex="0"
+    role="region"
+    aria-label="Projects table"
+  >
+    <table class="table" data-default-sort="editorial">
+      <thead>
+        <tr>
+          <th class="col-num"><span class="sr-only">Row number</span></th>
+          <th class="col-name" data-sort="name">
+            <button type="button" class="sort-btn">Project Name</button>
+          </th>
+          <th class="col-downloads" data-sort="downloads">
+            <button type="button" class="sort-btn" title="PyPI downloads, last 30 days">PyPI Downloads</button>
+          </th>
+          <th class="col-stars" data-sort="stars">
+            <button type="button" class="sort-btn">GitHub Stars</button>
+          </th>
+          <th class="col-commit" data-sort="commit-time">
+            <button type="button" class="sort-btn">Last Commit</button>
+          </th>
+          <th class="col-cat">Tags</th>
+          <th class="col-arrow">
+            <button class="back-to-top" aria-label="Back to top">
+              <span class="back-to-top-label">Top</span> &uarr;
+            </button>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+                <tr
+          class="row"
+id="entry-pyspark"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-1"
+        >
+          <td class="col-num">1</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/apache/spark" target="_blank" rel="noopener"
+              >pyspark</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Distributed Computing</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag active repeats-heading"
+              href="/categories/distributed-computing/"
+              >Distributed Computing</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text"><a href="https://spark.apache.org/" target="_blank" rel="noopener">Apache Spark</a> Python API.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-1">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/apache/spark"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/apache/spark</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-dask"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-2"
+        >
+          <td class="col-num">2</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/dask/dask" target="_blank" rel="noopener"
+              >dask</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Distributed Computing</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag active repeats-heading"
+              href="/categories/distributed-computing/"
+              >Distributed Computing</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A flexible parallel computing library for analytic computing.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-2">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/dask/dask"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/dask/dask</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-ray"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-3"
+        >
+          <td class="col-num">3</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/ray-project/ray" target="_blank" rel="noopener"
+              >ray</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Distributed Computing</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag active repeats-heading"
+              href="/categories/distributed-computing/"
+              >Distributed Computing</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A unified framework for scaling AI and Python applications.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-3">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/ray-project/ray"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/ray-project/ray</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-joblib"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-4"
+        >
+          <td class="col-num">4</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/joblib/joblib" target="_blank" rel="noopener"
+              >joblib</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Distributed Computing</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag active repeats-heading"
+              href="/categories/distributed-computing/"
+              >Distributed Computing</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Parallel computing and disk-based caching for Python functions.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-4">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/joblib/joblib"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/joblib/joblib</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-mpi4py"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-5"
+        >
+          <td class="col-num">5</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/mpi4py/mpi4py" target="_blank" rel="noopener"
+              >mpi4py</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Distributed Computing</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag active repeats-heading"
+              href="/categories/distributed-computing/"
+              >Distributed Computing</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Python bindings for MPI.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-5">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/mpi4py/mpi4py"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/mpi4py/mpi4py</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+
+      </tbody>
+    </table>
+  </div>
+
+  <div class="no-results" hidden data-nosnippet>
+    <p>No projects match your search.</p>
+    <p class="no-results-hint">
+      Try a broader term, or
+      <button class="no-results-clear">browse all projects</button>.
+    </p>
+  </div>
+</section>
+
+<section class="guide-band" id="guide">
+  <div class="guide-section section-shell">
+    <h2>Distributed Computing guide</h2>
+    <div class="guide-body"><h3>PySpark</h3>
+<p>Pick PySpark for SQL and ETL work on structured data, or when your team already runs Spark or other JVM infrastructure. Even Dask's own comparison lists <a href="https://docs.dask.org/en/latest/spark.html#reasons-you-might-choose-spark" target="_blank" rel="noopener">preferring SQL and running mostly JVM infrastructure</a> as reasons to choose Spark. PySpark is <a href="https://spark.apache.org/docs/latest/api/python/index.html" target="_blank" rel="noopener">the Python API for Apache Spark</a>, with Spark SQL, DataFrames, Structured Streaming, and MLlib. Your Python and SQL code run on the same engine. If you're new to Spark, its docs say to <a href="https://spark.apache.org/docs/latest/api/python/tutorial/pandas_on_spark/faq.html" target="_blank" rel="noopener">start with PySpark's DataFrame API</a> rather than the pandas API on Spark, which is for people who already know pandas. A program opens with <a href="https://spark.apache.org/docs/latest/api/python/getting_started/quickstart_df.html" target="_blank" rel="noopener"><code>SparkSession.builder.getOrCreate()</code></a> and builds DataFrames from that session.</p>
+<h3>Dask</h3>
+<p>Pick Dask to scale pandas, NumPy, and scikit-learn code <a href="https://docs.dask.org/en/latest/why.html#dask-has-a-familiar-api" target="_blank" rel="noopener">with minimal rewriting</a>, staying in pure Python. It beats PySpark when your code base is already Python or your problem <a href="https://docs.dask.org/en/latest/spark.html#reasons-you-might-choose-dask" target="_blank" rel="noopener">doesn't fit the Spark computing model</a>. A Dask DataFrame is <a href="https://docs.dask.org/en/latest/" target="_blank" rel="noopener">a collection of pandas DataFrames</a> on different machines, and Dask Arrays parallelize NumPy for data larger than your RAM. Dask <a href="https://docs.dask.org/en/latest/deploying.html#local-machine" target="_blank" rel="noopener">runs without any setup</a>, using threads on your own machine.</p>
+<h3>Ray</h3>
+<p>Pick Ray to scale ML training, tuning, and serving, or a Python app built from tasks and actors. Its getting-started guide <a href="https://docs.ray.io/en/latest/ray-overview/getting-started.html#choose-your-path" target="_blank" rel="noopener">sends ML workloads</a> to Ray's libraries (Data, Train, Tune, Serve, and RLlib) and general Python applications to Ray Core. In Ray Core, decorate a function with <code>@ray.remote</code>, call it with <code>.remote()</code>, and fetch the result with <code>ray.get()</code>. For state that lasts between calls, use <a href="https://docs.ray.io/en/latest/ray-core/walkthrough.html#calling-an-actor" target="_blank" rel="noopener">actors</a>, Ray's stateful workers. Ray Data handles batch processing too, with <a href="https://docs.ray.io/en/latest/data/comparisons.html" target="_blank" rel="noopener">a streaming design suited to GPU workloads</a> for deep learning inference. A data pipeline with no ML in it fits PySpark or Dask better.</p>
+<h3>joblib</h3>
+<p>Pick joblib when one machine's cores are enough. It runs a for loop in parallel or caches a slow function's results on disk, and leaves your code <a href="https://joblib.readthedocs.io/en/latest/" target="_blank" rel="noopener">as unmodified as possible</a>. scikit-learn's <code>n_jobs</code> parameter <a href="https://scikit-learn.org/stable/computing/parallelism.html#higher-level-parallelism-with-joblib" target="_blank" rel="noopener">runs its parallelism through joblib</a>. Write the loop as a generator passed to <a href="https://joblib.readthedocs.io/en/latest/user_guide/parallel.html#common-usage" target="_blank" rel="noopener"><code>Parallel(n_jobs=2)</code>, with each call wrapped in <code>delayed()</code></a>. For caching, decorate the function with <code>@memory.cache</code> from a <a href="https://joblib.readthedocs.io/en/latest/user_guide/memory.html" target="_blank" rel="noopener"><code>Memory</code></a> object, and calls with the same arguments skip the rerun. joblib runs on one machine by default; a Dask, Ray, or Spark cluster can take its jobs through <a href="https://joblib.readthedocs.io/en/latest/user_guide/parallel.html#setting-up-joblib-s-backend-with-parallel-config" target="_blank" rel="noopener">a backend</a>.</p>
+<h3>MPI for Python</h3>
+<p>Pick MPI for Python (mpi4py) for MPI programs on HPC clusters and supercomputers, where you write the message passing between processes yourself. It provides <a href="https://mpi4py.readthedocs.io/en/latest/" target="_blank" rel="noopener">Python bindings for the MPI standard</a>, so it needs an MPI implementation such as <a href="https://mpi4py.readthedocs.io/en/latest/intro.html" target="_blank" rel="noopener">MPICH or Open MPI</a>. Run your script with <a href="https://mpi4py.readthedocs.io/en/latest/tutorial.html#running-python-scripts-with-mpi" target="_blank" rel="noopener"><code>mpiexec -n 4 python script.py</code></a> to start 4 processes. Lowercase methods like <code>comm.send()</code> pass any picklable Python object, and capitalized ones like <code>comm.Send()</code> pass buffers such as NumPy arrays directly.</p>
+<h3>Scaling out</h3>
+<p>Parallelism brings extra complexity and overhead, and Dask's best practices say <a href="https://docs.dask.org/en/latest/best-practices.html#start-small" target="_blank" rel="noopener">it's often not necessary</a>. Before adding a cluster, profile to see why your code is slow. Then try better algorithms in the libraries you use, efficient binary file formats, or a sample of your data. When one framework isn't enough, you can run two on the same hardware. Dask's docs say it's easy to use <a href="https://docs.dask.org/en/latest/spark.html#reasons-to-choose-both" target="_blank" rel="noopener">Dask and Spark on the same data and the same cluster</a>, and Ray can run <a href="https://docs.ray.io/en/latest/ray-more-libs/dask-on-ray.html" target="_blank" rel="noopener">Dask's collections on a Ray cluster</a>.</p>
+</div>
+  </div>
+</section>
+
+<section class="final-cta" data-nosnippet>
+  <div class="section-shell">
+    <p class="section-label">Contribute</p>
+    <h2>Know a project that belongs here?</h2>
+    <p>Tell us what it does and why it stands out.</p>
+    <div class="final-cta-actions">
+      <a
+        href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+        class="hero-action hero-action-primary"
+        target="_blank"
+        rel="noopener"
+        >Submit a project</a
+      >
+      <a
+        href="https://github.com/vinta/awesome-python"
+        class="hero-action hero-action-secondary"
+        target="_blank"
+        rel="noopener"
+        >Star the repository</a
+      >
+    </div>
+  </div>
+</section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-left">
+        <a href="/" class="footer-brand">Awesome Python</a>
+        <span class="footer-sep">/</span>
+        <a href="/sponsorship/">Sponsorship</a>
+      </div>
+      <div class="footer-links">
+        <span
+          >Made by
+          <a href="https://vinta.ws/" target="_blank" rel="noopener"
+            >Vinta</a
+          ></span
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://github.com/vinta" target="_blank" rel="noopener"
+          >GitHub</a
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://x.com/vinta" target="_blank" rel="noopener"
+          >X (Twitter)</a
+        >
+      </div>
+    </footer>
+
+    <script src="/static/main.js?v=6b343226c7aa"></script>
+  </body>
+</html>

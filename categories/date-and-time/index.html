@@ -1,0 +1,587 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Python Date and Time Libraries - Awesome Python</title>
+    <meta name="description" content="Keep Python&#39;s datetime, and add zoneinfo for time zones and dateutil to parse date strings. For DST-safe types that replace datetime, use whenever." />
+    <link rel="canonical" href="https://awesome-python.com/categories/date-and-time/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Python Date and Time Libraries - Awesome Python" />
+    <meta property="og:description" content="Keep Python&#39;s datetime, and add zoneinfo for time zones and dateutil to parse date strings. For DST-safe types that replace datetime, use whenever." />
+    <meta property="og:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta property="og:url" content="https://awesome-python.com/categories/date-and-time/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Python Date and Time Libraries - Awesome Python" />
+    <meta name="twitter:description" content="Keep Python&#39;s datetime, and add zoneinfo for time zones and dateutil to parse date strings. For DST-safe types that replace datetime, use whenever." />
+    <meta name="twitter:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta name="theme-color" content="#1c1410" />
+    <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="/static/fonts/cormorant-garamond-600-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/static/fonts/manrope-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/static/style.css?v=5715775221a9" />
+    <script>
+      // Local previews must not report to the production property.
+      if (["localhost", "127.0.0.1"].includes(location.hostname)) {
+        window["ga-disable-G-0LMLYE0HER"] = true;
+      }
+    </script>
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-0LMLYE0HER"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-0LMLYE0HER");
+    </script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://awesome-python.com/#website", "@type": "WebSite", "inLanguage": "en", "name": "Awesome Python", "sameAs": "https://github.com/vinta/awesome-python", "url": "https://awesome-python.com/"}, {"@id": "https://awesome-python.com/categories/date-and-time/", "@type": "CollectionPage", "description": "Keep Python\u0027s datetime, and add zoneinfo for time zones and dateutil to parse date strings. For DST-safe types that replace datetime, use whenever.", "inLanguage": "en", "isPartOf": {"@id": "https://awesome-python.com/#website", "@type": "WebSite"}, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "name": "zoneinfo", "position": 1, "url": "https://docs.python.org/3/library/zoneinfo.html"}, {"@type": "ListItem", "name": "python-dateutil", "position": 2, "url": "https://github.com/dateutil/dateutil"}, {"@type": "ListItem", "name": "dateparser", "position": 3, "url": "https://github.com/scrapinghub/dateparser"}, {"@type": "ListItem", "name": "pendulum", "position": 4, "url": "https://github.com/python-pendulum/pendulum"}, {"@type": "ListItem", "name": "whenever", "position": 5, "url": "https://github.com/ariebovenberg/whenever"}], "numberOfItems": 5}, "name": "Python Date and Time Libraries", "url": "https://awesome-python.com/categories/date-and-time/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://awesome-python.com/", "name": "Awesome Python", "position": 1}, {"@type": "ListItem", "item": "https://awesome-python.com/categories/date-and-time/", "name": "Date and Time", "position": 2}]}]}</script>
+  </head>
+  <body>
+    <a href="#content" class="skip-link">Skip to content</a>
+
+<header class="category-hero">
+  <div class="hero-noise" aria-hidden="true"></div>
+
+  <div class="category-hero-shell">
+    <nav class="hero-topbar category-topbar" aria-label="Site">
+      <a href="/" class="hero-brand-mini">Awesome Python</a>
+      <div class="hero-topbar-actions">
+        <a href="/#library-index" class="hero-topbar-link">All projects</a>
+        <a
+          href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+          class="hero-topbar-link"
+          target="_blank"
+          rel="noopener"
+          >Submit a project</a
+        >
+        <a href="/sponsorship/" class="hero-topbar-link hero-topbar-link-strong">Sponsorship</a>
+      </div>
+    </nav>
+
+    <div class="category-hero-copy">
+      <h1>Date and Time</h1>
+      <div class="category-intro"><p>Keep Python's datetime, and add zoneinfo for time zones and dateutil to parse date strings. For DST-safe types that replace datetime, use whenever.</p>
+<p>How to choose:</p>
+<ul>
+<li>Time zones by IANA name, like Europe/Paris: <a href="#entry-zoneinfo">zoneinfo</a></li>
+<li>Date strings in a common format you don't know in advance: <a href="#entry-python-dateutil">python-dateutil</a></li>
+<li>Adding months, or recurring dates like every other Tuesday: <a href="#entry-python-dateutil">python-dateutil</a></li>
+<li>Separate types for exact and local times, with DST-safe arithmetic: <a href="#entry-whenever">whenever</a></li>
+<li>Relative, multilingual, or scraped date text, like &quot;3 days ago&quot;: <a href="#entry-dateparser">dateparser</a></li>
+<li>A friendlier datetime API whose objects still work as datetimes: <a href="#entry-pendulum">pendulum</a></li>
+</ul>
+</div>
+      <nav class="jump-links" aria-label="On this page">
+        <a class="jump-link" href="#guide">Date and Time guide</a>
+      </nav>
+    </div>
+
+  </div>
+</header>
+    <main id="content">
+      <noscript
+        ><div class="noscript-msg" data-nosnippet>
+          Search, sorting, and row details need JavaScript. The full list is also on
+          <a href="https://github.com/vinta/awesome-python">GitHub</a>.
+        </div></noscript
+      >
+<section class="sponsor-band" aria-labelledby="sponsor-heading" data-nosnippet>
+  <div class="section-shell sponsor-shell">
+    <header class="sponsor-meta">
+      <p class="section-label" id="sponsor-heading">Sponsors</p>
+      <a class="sponsor-become" href="/sponsorship/"> Become a sponsor </a>
+    </header>
+    <ul class="sponsor-list">
+      <li class="sponsor">
+        <a
+          class="sponsor-link"
+          href="https://ipulseai.com?utm_source=awesome-python&amp;utm_medium=sponsorship&amp;utm_campaign=sponsor&amp;utm_content=website"
+          target="_blank"
+          rel="sponsored noopener"
+        >
+          <span class="sponsor-name">iPulse AI</span>
+        </a>
+        <p class="sponsor-desc">Open Agentic Investment Research Platform. Inspect deep multi-agent market forecasts and stock picks.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="results-section" id="library-index">
+  <div class="results-intro section-shell" data-nosnippet>
+    <p class="order-note">
+Listed in editorial order.      <strong>Click a column header</strong> to re-sort the whole list.
+    </p>
+    <p class="results-note">
+Press <kbd>/</kbd> to search. Tags open their category. Click a row for
+      details.
+    </p>
+  </div>
+
+  <div class="controls section-shell" data-nosnippet>
+    <h2 class="sr-only">Search and filter</h2>
+    <div class="search-wrap">
+      <svg
+        class="search-icon"
+        aria-hidden="true"
+        width="16"
+        height="16"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <circle cx="11" cy="11" r="8" />
+        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+      </svg>
+      <input
+        type="search"
+        class="search"
+        placeholder="Search 5 projects in Date and Time…"
+        data-short-placeholder="Search 5 projects…"
+        aria-label="Search projects"
+      />
+    </div>
+  </div>
+
+  <h2 class="sr-only">Results</h2>
+  <div
+    class="table-wrap"
+    tabindex="0"
+    role="region"
+    aria-label="Projects table"
+  >
+    <table class="table" data-default-sort="editorial">
+      <thead>
+        <tr>
+          <th class="col-num"><span class="sr-only">Row number</span></th>
+          <th class="col-name" data-sort="name">
+            <button type="button" class="sort-btn">Project Name</button>
+          </th>
+          <th class="col-downloads" data-sort="downloads">
+            <button type="button" class="sort-btn" title="PyPI downloads, last 30 days">PyPI Downloads</button>
+          </th>
+          <th class="col-stars" data-sort="stars">
+            <button type="button" class="sort-btn">GitHub Stars</button>
+          </th>
+          <th class="col-commit" data-sort="commit-time">
+            <button type="button" class="sort-btn">Last Commit</button>
+          </th>
+          <th class="col-cat">Tags</th>
+          <th class="col-arrow">
+            <button class="back-to-top" aria-label="Back to top">
+              <span class="back-to-top-label">Top</span> &uarr;
+            </button>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+                <tr
+          class="row"
+id="entry-zoneinfo"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-1"
+        >
+          <td class="col-num">1</td>
+          <td class="col-name">
+            <a class="project-link" href="https://docs.python.org/3/library/zoneinfo.html" target="_blank" rel="noopener"
+              >zoneinfo</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Date and Time</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Stdlib</span>          </td>
+          <td class="col-stars">
+<span class="source-badge"
+              >Stdlib</span
+            >          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag active repeats-heading"
+              href="/categories/date-and-time/"
+              >Date and Time</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/python-language/"
+            >
+              Python Language
+            </a>
+            <a
+              class="tag tag-source"
+              href="/categories/built-in/"
+            >
+              Stdlib
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">(Python standard library) IANA time zone support. Brings the <a href="https://en.wikipedia.org/wiki/Tz_database" target="_blank" rel="noopener">tz database</a> into Python.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-1">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://docs.python.org/3/library/zoneinfo.html"
+                  target="_blank"
+                  rel="noopener"
+                  >docs.python.org/3/library/zoneinfo.html</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-python-dateutil"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-2"
+        >
+          <td class="col-num">2</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/dateutil/dateutil" target="_blank" rel="noopener"
+              >python-dateutil</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Date and Time</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag active repeats-heading"
+              href="/categories/date-and-time/"
+              >Date and Time</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/python-language/"
+            >
+              Python Language
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Extensions to the standard Python <a href="https://docs.python.org/3/library/datetime.html" target="_blank" rel="noopener">datetime</a> module.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-2">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/dateutil/dateutil"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/dateutil/dateutil</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-dateparser"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-3"
+        >
+          <td class="col-num">3</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/scrapinghub/dateparser" target="_blank" rel="noopener"
+              >dateparser</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Date and Time</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag active repeats-heading"
+              href="/categories/date-and-time/"
+              >Date and Time</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/python-language/"
+            >
+              Python Language
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A Python parser for human-readable dates in over 200 language locales.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-3">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/scrapinghub/dateparser"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/scrapinghub/dateparser</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-pendulum"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-4"
+        >
+          <td class="col-num">4</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/python-pendulum/pendulum" target="_blank" rel="noopener"
+              >pendulum</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Date and Time</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag active repeats-heading"
+              href="/categories/date-and-time/"
+              >Date and Time</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/python-language/"
+            >
+              Python Language
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Python datetimes made easy.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-4">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/python-pendulum/pendulum"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/python-pendulum/pendulum</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-whenever"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-5"
+        >
+          <td class="col-num">5</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/ariebovenberg/whenever" target="_blank" rel="noopener"
+              >whenever</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Date and Time</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag active repeats-heading"
+              href="/categories/date-and-time/"
+              >Date and Time</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/python-language/"
+            >
+              Python Language
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A modern datetime library, type-safe and DST-safe, in Rust or pure Python.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-5">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/ariebovenberg/whenever"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/ariebovenberg/whenever</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+
+      </tbody>
+    </table>
+  </div>
+
+  <div class="no-results" hidden data-nosnippet>
+    <p>No projects match your search.</p>
+    <p class="no-results-hint">
+      Try a broader term, or
+      <button class="no-results-clear">browse all projects</button>.
+    </p>
+  </div>
+</section>
+
+<section class="guide-band" id="guide">
+  <div class="guide-section section-shell">
+    <h2>Date and Time guide</h2>
+    <div class="guide-body"><h3>zoneinfo</h3>
+<p>Pick zoneinfo over dateutil's tz module for IANA time zones: it's in the standard library, and the datetime docs say <a href="https://docs.python.org/3/library/datetime.html#tzinfo-objects" target="_blank" rel="noopener">its usage is recommended</a>. Pass a zone name to <code>ZoneInfo</code> and attach the result to a datetime. Add a day across a daylight saving change, and the result <a href="https://docs.python.org/3/library/zoneinfo.html#using-zoneinfo" target="_blank" rel="noopener">takes the zone's new offset</a>.</p>
+<h3>dateutil</h3>
+<p>Pick dateutil to parse date strings when you don't know the format in advance but it's a common one. Its <a href="https://dateutil.readthedocs.io/en/stable/parser.html" target="_blank" rel="noopener"><code>parser.parse()</code></a> reads most known formats. It also adds calendar math: <a href="https://dateutil.readthedocs.io/en/stable/" target="_blank" rel="noopener">relative deltas and iCalendar recurrence rules</a>, for things like next month, the last week of a month, or every other Tuesday.</p>
+<h3>whenever</h3>
+<p>Pick whenever over Pendulum when you want separate types for exact and local times, so your type checker catches mixed-up naive and aware ones. It also <a href="https://whenever.readthedocs.io/en/latest/" target="_blank" rel="noopener">handles DST correctly in all arithmetic</a>. Its docs say fixing the standard library's issues <a href="https://whenever.readthedocs.io/en/latest/faq.html#why-no-drop-in-replacement-for-datetime" target="_blank" rel="noopener">needs a different API</a>, so it replaces datetime instead of extending it. Where other libraries expect a datetime, <a href="https://whenever.readthedocs.io/en/latest/guide/stdlib-convert.html" target="_blank" rel="noopener">convert to and from one</a>. Start by <a href="https://whenever.readthedocs.io/en/latest/guide/choosing-a-type.html" target="_blank" rel="noopener">choosing a type</a>: an <code>Instant</code> stores when something happened, regardless of location, and a zoned type keeps the local time too.</p>
+<h3>dateparser</h3>
+<p>Pick dateparser for dates written by humans: relative dates like &quot;two weeks ago&quot;, text in any of <a href="https://dateparser.readthedocs.io/en/latest/" target="_blank" rel="noopener">more than 200 language locales</a>, or <a href="https://dateparser.readthedocs.io/en/latest/#common-use-cases" target="_blank" rel="noopener">scraped pages</a> that mix formats. It tries many formats and languages, which makes it slower, so keep dateutil for input in a common format. Start with <a href="https://dateparser.readthedocs.io/en/latest/#how-to-use" target="_blank" rel="noopener"><code>dateparser.parse()</code></a>.</p>
+<h3>Pendulum</h3>
+<p>Pick Pendulum for an easier API that still hands datetimes to other code: its classes are <a href="https://pendulum.eustace.io/docs/#introduction" target="_blank" rel="noopener">drop-in replacements that inherit from the native ones</a>, so most code that expects a datetime takes them. Its <a href="https://pendulum.eustace.io/docs/#instantiation" target="_blank" rel="noopener"><code>pendulum.datetime()</code></a> helper creates a timezone-aware datetime, in UTC unless you pass a zone.</p>
+</div>
+  </div>
+</section>
+
+<section class="final-cta" data-nosnippet>
+  <div class="section-shell">
+    <p class="section-label">Contribute</p>
+    <h2>Know a project that belongs here?</h2>
+    <p>Tell us what it does and why it stands out.</p>
+    <div class="final-cta-actions">
+      <a
+        href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+        class="hero-action hero-action-primary"
+        target="_blank"
+        rel="noopener"
+        >Submit a project</a
+      >
+      <a
+        href="https://github.com/vinta/awesome-python"
+        class="hero-action hero-action-secondary"
+        target="_blank"
+        rel="noopener"
+        >Star the repository</a
+      >
+    </div>
+  </div>
+</section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-left">
+        <a href="/" class="footer-brand">Awesome Python</a>
+        <span class="footer-sep">/</span>
+        <a href="/sponsorship/">Sponsorship</a>
+      </div>
+      <div class="footer-links">
+        <span
+          >Made by
+          <a href="https://vinta.ws/" target="_blank" rel="noopener"
+            >Vinta</a
+          ></span
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://github.com/vinta" target="_blank" rel="noopener"
+          >GitHub</a
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://x.com/vinta" target="_blank" rel="noopener"
+          >X (Twitter)</a
+        >
+      </div>
+    </footer>
+
+    <script src="/static/main.js?v=6b343226c7aa"></script>
+  </body>
+</html>

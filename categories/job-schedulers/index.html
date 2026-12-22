@@ -1,0 +1,677 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Python Job Schedulers - Awesome Python</title>
+    <meta name="description" content="For a Python scheduler in your app, APScheduler runs cron rules and can keep jobs across restarts. Small scripts use schedule; workflows need an orchestrator." />
+    <link rel="canonical" href="https://awesome-python.com/categories/job-schedulers/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Python Job Schedulers - Awesome Python" />
+    <meta property="og:description" content="For a Python scheduler in your app, APScheduler runs cron rules and can keep jobs across restarts. Small scripts use schedule; workflows need an orchestrator." />
+    <meta property="og:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta property="og:url" content="https://awesome-python.com/categories/job-schedulers/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Python Job Schedulers - Awesome Python" />
+    <meta name="twitter:description" content="For a Python scheduler in your app, APScheduler runs cron rules and can keep jobs across restarts. Small scripts use schedule; workflows need an orchestrator." />
+    <meta name="twitter:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta name="theme-color" content="#1c1410" />
+    <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="/static/fonts/cormorant-garamond-600-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/static/fonts/manrope-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/static/style.css?v=5715775221a9" />
+    <script>
+      // Local previews must not report to the production property.
+      if (["localhost", "127.0.0.1"].includes(location.hostname)) {
+        window["ga-disable-G-0LMLYE0HER"] = true;
+      }
+    </script>
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-0LMLYE0HER"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-0LMLYE0HER");
+    </script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://awesome-python.com/#website", "@type": "WebSite", "inLanguage": "en", "name": "Awesome Python", "sameAs": "https://github.com/vinta/awesome-python", "url": "https://awesome-python.com/"}, {"@id": "https://awesome-python.com/categories/job-schedulers/", "@type": "CollectionPage", "description": "For a Python scheduler in your app, APScheduler runs cron rules and can keep jobs across restarts. Small scripts use schedule; workflows need an orchestrator.", "inLanguage": "en", "isPartOf": {"@id": "https://awesome-python.com/#website", "@type": "WebSite"}, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "name": "apscheduler", "position": 1, "url": "https://github.com/agronholm/apscheduler"}, {"@type": "ListItem", "name": "schedule", "position": 2, "url": "https://github.com/dbader/schedule"}, {"@type": "ListItem", "name": "temporalio", "position": 3, "url": "https://github.com/temporalio/sdk-python"}, {"@type": "ListItem", "name": "dagster", "position": 4, "url": "https://github.com/dagster-io/dagster"}, {"@type": "ListItem", "name": "apache-airflow", "position": 5, "url": "https://github.com/apache/airflow"}, {"@type": "ListItem", "name": "prefect", "position": 6, "url": "https://github.com/PrefectHQ/prefect"}], "numberOfItems": 6}, "name": "Python Job Schedulers", "url": "https://awesome-python.com/categories/job-schedulers/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://awesome-python.com/", "name": "Awesome Python", "position": 1}, {"@type": "ListItem", "item": "https://awesome-python.com/categories/job-schedulers/", "name": "Job Schedulers", "position": 2}]}]}</script>
+  </head>
+  <body>
+    <a href="#content" class="skip-link">Skip to content</a>
+
+<header class="category-hero">
+  <div class="hero-noise" aria-hidden="true"></div>
+
+  <div class="category-hero-shell">
+    <nav class="hero-topbar category-topbar" aria-label="Site">
+      <a href="/" class="hero-brand-mini">Awesome Python</a>
+      <div class="hero-topbar-actions">
+        <a href="/#library-index" class="hero-topbar-link">All projects</a>
+        <a
+          href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+          class="hero-topbar-link"
+          target="_blank"
+          rel="noopener"
+          >Submit a project</a
+        >
+        <a href="/sponsorship/" class="hero-topbar-link hero-topbar-link-strong">Sponsorship</a>
+      </div>
+    </nav>
+
+    <div class="category-hero-copy">
+      <h1>Job Schedulers</h1>
+      <div class="category-intro"><p>For a Python scheduler in your app, APScheduler runs cron rules and can keep jobs across restarts. Small scripts use schedule; workflows need an orchestrator.</p>
+<p>How to choose:</p>
+<ul>
+<li>Jobs inside a web app, service, or asyncio program, on cron rules or kept across restarts: <a href="#entry-apscheduler">APScheduler</a></li>
+<li>A small script that runs a few functions every so often: <a href="#entry-schedule">schedule</a></li>
+<li>Code that must finish despite crashes and waits of days, like payments or approvals: <a href="#entry-temporalio">Temporal</a></li>
+<li>Tables, files, and models rebuilt on a schedule, with their lineage: <a href="#entry-dagster">Dagster</a></li>
+<li>Batch pipelines with a clear start and end, written as a DAG of tasks: <a href="#entry-apache-airflow">Apache Airflow</a></li>
+<li>Python functions you already have, turned into scheduled, retried flows: <a href="#entry-prefect">Prefect</a></li>
+</ul>
+</div>
+      <nav class="jump-links" aria-label="On this page">
+        <a class="jump-link" href="#task-scheduling">Task Scheduling</a>
+        <a class="jump-link" href="#workflow-orchestration">Workflow Orchestration</a>
+        <a class="jump-link" href="#guide">Job Schedulers guide</a>
+      </nav>
+    </div>
+
+  </div>
+</header>
+    <main id="content">
+      <noscript
+        ><div class="noscript-msg" data-nosnippet>
+          Search, sorting, and row details need JavaScript. The full list is also on
+          <a href="https://github.com/vinta/awesome-python">GitHub</a>.
+        </div></noscript
+      >
+<section class="sponsor-band" aria-labelledby="sponsor-heading" data-nosnippet>
+  <div class="section-shell sponsor-shell">
+    <header class="sponsor-meta">
+      <p class="section-label" id="sponsor-heading">Sponsors</p>
+      <a class="sponsor-become" href="/sponsorship/"> Become a sponsor </a>
+    </header>
+    <ul class="sponsor-list">
+      <li class="sponsor">
+        <a
+          class="sponsor-link"
+          href="https://ipulseai.com?utm_source=awesome-python&amp;utm_medium=sponsorship&amp;utm_campaign=sponsor&amp;utm_content=website"
+          target="_blank"
+          rel="sponsored noopener"
+        >
+          <span class="sponsor-name">iPulse AI</span>
+        </a>
+        <p class="sponsor-desc">Open Agentic Investment Research Platform. Inspect deep multi-agent market forecasts and stock picks.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="results-section" id="library-index">
+  <div class="results-intro section-shell" data-nosnippet>
+    <p class="order-note">
+Listed in editorial order, grouped by use case.      <strong>Click a column header</strong> to re-sort the whole list.
+    </p>
+    <p class="results-note">
+Press <kbd>/</kbd> to search. Tags open their category. Click a row for
+      details.
+    </p>
+  </div>
+
+  <div class="controls section-shell" data-nosnippet>
+    <h2 class="sr-only">Search and filter</h2>
+    <div class="search-wrap">
+      <svg
+        class="search-icon"
+        aria-hidden="true"
+        width="16"
+        height="16"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <circle cx="11" cy="11" r="8" />
+        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+      </svg>
+      <input
+        type="search"
+        class="search"
+        placeholder="Search 6 projects in Job Schedulers…"
+        data-short-placeholder="Search 6 projects…"
+        aria-label="Search projects"
+      />
+    </div>
+  </div>
+
+  <h2 class="sr-only">Results</h2>
+  <div
+    class="table-wrap"
+    tabindex="0"
+    role="region"
+    aria-label="Projects table"
+  >
+    <table class="table" data-default-sort="editorial">
+      <thead>
+        <tr>
+          <th class="col-num"><span class="sr-only">Row number</span></th>
+          <th class="col-name" data-sort="name">
+            <button type="button" class="sort-btn">Project Name</button>
+          </th>
+          <th class="col-downloads" data-sort="downloads">
+            <button type="button" class="sort-btn" title="PyPI downloads, last 30 days">PyPI Downloads</button>
+          </th>
+          <th class="col-stars" data-sort="stars">
+            <button type="button" class="sort-btn">GitHub Stars</button>
+          </th>
+          <th class="col-commit" data-sort="commit-time">
+            <button type="button" class="sort-btn">Last Commit</button>
+          </th>
+          <th class="col-cat">Tags</th>
+          <th class="col-arrow">
+            <button class="back-to-top" aria-label="Back to top">
+              <span class="back-to-top-label">Top</span> &uarr;
+            </button>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="task-scheduling">
+<a href="/categories/job-schedulers/task-scheduling/">Task Scheduling</a>              <span class="group-count">2 projects</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-apscheduler"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-1"
+        >
+          <td class="col-num">1</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/agronholm/apscheduler" target="_blank" rel="noopener"
+              >apscheduler</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Job Schedulers</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/job-schedulers/#task-scheduling">
+              Task Scheduling
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/job-schedulers/"
+              >Job Schedulers</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A light but powerful in-process task scheduler that lets you schedule functions.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-1">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/agronholm/apscheduler"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/agronholm/apscheduler</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-schedule"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-2"
+        >
+          <td class="col-num">2</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/dbader/schedule" target="_blank" rel="noopener"
+              >schedule</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Job Schedulers</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/job-schedulers/#task-scheduling">
+              Task Scheduling
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/job-schedulers/"
+              >Job Schedulers</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Python job scheduling for humans.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-2">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/dbader/schedule"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/dbader/schedule</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="workflow-orchestration">
+<a href="/categories/job-schedulers/workflow-orchestration/">Workflow Orchestration</a>              <span class="group-count">4 projects</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-temporalio"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-3"
+        >
+          <td class="col-num">3</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/temporalio/sdk-python" target="_blank" rel="noopener"
+              >temporalio</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Job Schedulers</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/job-schedulers/#workflow-orchestration">
+              Workflow Orchestration
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/job-schedulers/"
+              >Job Schedulers</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Temporal SDK for durable, fault-tolerant workflows that survive crashes and retries.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-3">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/temporalio/sdk-python"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/temporalio/sdk-python</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-dagster"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-4"
+        >
+          <td class="col-num">4</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/dagster-io/dagster" target="_blank" rel="noopener"
+              >dagster</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Job Schedulers</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/job-schedulers/#workflow-orchestration">
+              Workflow Orchestration
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/job-schedulers/"
+              >Job Schedulers</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">An orchestration platform for the development, production, and observation of data assets.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-4">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/dagster-io/dagster"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/dagster-io/dagster</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-apache-airflow"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-5"
+        >
+          <td class="col-num">5</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/apache/airflow" target="_blank" rel="noopener"
+              >apache-airflow</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Job Schedulers</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/job-schedulers/#workflow-orchestration">
+              Workflow Orchestration
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/job-schedulers/"
+              >Job Schedulers</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Airflow is a platform to programmatically author, schedule and monitor workflows.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-5">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/apache/airflow"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/apache/airflow</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-prefect"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-6"
+        >
+          <td class="col-num">6</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/PrefectHQ/prefect" target="_blank" rel="noopener"
+              >prefect</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Job Schedulers</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/job-schedulers/#workflow-orchestration">
+              Workflow Orchestration
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/job-schedulers/"
+              >Job Schedulers</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A modern workflow orchestration framework that makes it easy to build, schedule and monitor robust data pipelines.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-6">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/PrefectHQ/prefect"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/PrefectHQ/prefect</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+
+      </tbody>
+    </table>
+  </div>
+
+  <div class="no-results" hidden data-nosnippet>
+    <p>No projects match your search.</p>
+    <p class="no-results-hint">
+      Try a broader term, or
+      <button class="no-results-clear">browse all projects</button>.
+    </p>
+  </div>
+</section>
+
+<section class="guide-band" id="guide">
+  <div class="guide-section section-shell">
+    <h2>Job Schedulers guide</h2>
+    <div class="guide-body"><h3>APScheduler</h3>
+<p>Pick APScheduler to schedule jobs inside an application, whether a web app, a long-running service, or an asyncio program. You add a function with a trigger, and its user guide covers the <a href="https://apscheduler.readthedocs.io/en/latest/userguide.html" target="_blank" rel="noopener">one-off, fixed-interval, and cron-style triggers</a> it ships with. Jobs live in memory by default. Store them in a database, and they survive restarts, even the ones you added while the app was running.</p>
+<h3>schedule</h3>
+<p>Pick schedule for a small script that runs a few functions periodically and sets up its schedule again each time it starts. It's an <a href="https://schedule.readthedocs.io/en/latest/" target="_blank" rel="noopener">in-process scheduler for periodic jobs</a> with no extra processes and no dependencies: write <code>schedule.every(10).minutes.do(job)</code>, then call <code>schedule.run_pending()</code> in a <code>while True</code> loop. Its own <a href="https://schedule.readthedocs.io/en/latest/#when-not-to-use-schedule" target="_blank" rel="noopener">when not to use</a> list rules out job persistence and concurrent execution. Jobs <a href="https://schedule.readthedocs.io/en/latest/parallel-execution.html" target="_blank" rel="noopener">run one after another</a>, so a long job delays the rest. When jobs must survive a restart or run side by side, move to APScheduler.</p>
+<h3>Temporal</h3>
+<p>Pick Temporal when code for payments, orders, or approvals must run to completion through crashes and waits of days. It runs your code as a <a href="https://docs.temporal.io/evaluate/understanding-temporal#durable-execution" target="_blank" rel="noopener">Durable Execution</a>: if the process crashes, another one picks up the work and resumes where it stopped. A step that waits days becomes <a href="https://docs.temporal.io/evaluate/why-temporal" target="_blank" rel="noopener">a Timer in Workflow code</a>, not a scheduler plus a polling job. Its companion is the Temporal Service, which you host yourself or get as Temporal Cloud, while your own Workers run your code. Calls to the outside world go in Activities. <a href="https://docs.temporal.io/develop/python/set-up-your-local-python" target="_blank" rel="noopener">Its Python setup guide</a> marks each Activity function with <code>@activity.defn</code>, and the Workflow class that calls them with <code>@workflow.defn</code>.</p>
+<h3>Dagster</h3>
+<p>Pick Dagster when what you schedule is data assets, like tables, files, and ML models, and you want their lineage. In Dagster, an asset is <a href="https://dagster.io/docs/getting-started/concepts#asset" target="_blank" rel="noopener">the core abstraction</a>, and assets that depend on other assets form that lineage. Airflow's core model is a DAG of tasks instead. You declare each asset as a Python function with <code>@dg.asset</code>, and its docs <a href="https://dagster.io/docs/guides/build/ops" target="_blank" rel="noopener">strongly recommend assets rather than ops</a> when you're getting started.</p>
+<h3>Apache Airflow</h3>
+<p>Pick Airflow for scheduled batch pipelines written as a DAG of tasks, especially when its built-in operators cover the systems you work with. Its docs say <a href="https://airflow.apache.org/docs/apache-airflow/stable/index.html#why-airflow" target="_blank" rel="noopener">workflows that have a clear start and end and run on a schedule</a> are a great fit. You can also backfill runs to process historical data, or rerun only the failed tasks. A minimal install runs a scheduler and a metadata database, <a href="https://airflow.apache.org/docs/apache-airflow/stable/core-concepts/overview.html" target="_blank" rel="noopener">among other components</a>. Write tasks with the <a href="https://airflow.apache.org/docs/apache-airflow/stable/tutorial/taskflow.html" target="_blank" rel="noopener">TaskFlow API</a>: you decorate plain Python functions, and Airflow wires up the dependencies and passes data between them.</p>
+<h3>Prefect</h3>
+<p>Pick Prefect when Python functions you already have should become scheduled, retried flows with the least new structure. It <a href="https://www.prefect.io/docs/v3/get-started" target="_blank" rel="noopener">turns your Python functions into production-grade data pipelines</a> with no DSL or complex config files. <a href="https://www.prefect.io/docs/v3/get-started/quickstart" target="_blank" rel="noopener">Its quickstart</a> adds <code>@flow</code> to your script's entry point and <code>@task</code> to the functions it calls. The script still runs with <code>python</code>, so you can develop it locally. To run it on a schedule, start a Prefect server and call <code>serve()</code> on the flow.</p>
+<h3>Making tasks safe to rerun</h3>
+<p>An orchestrator can retry a failed task, so write each task to give the same result when it runs twice. Airflow's best practices say <a href="https://airflow.apache.org/docs/apache-airflow/stable/best-practices.html#creating-a-task" target="_blank" rel="noopener">tasks should produce the same outcome on every re-run</a>, so replace INSERT with UPSERT to keep a rerun from adding duplicate rows. Temporal <a href="https://docs.temporal.io/activity-definition#idempotency" target="_blank" rel="noopener">recommends that Activities be idempotent</a>, since an Activity may be retried.</p>
+</div>
+  </div>
+</section>
+
+<section class="final-cta" data-nosnippet>
+  <div class="section-shell">
+    <p class="section-label">Contribute</p>
+    <h2>Know a project that belongs here?</h2>
+    <p>Tell us what it does and why it stands out.</p>
+    <div class="final-cta-actions">
+      <a
+        href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+        class="hero-action hero-action-primary"
+        target="_blank"
+        rel="noopener"
+        >Submit a project</a
+      >
+      <a
+        href="https://github.com/vinta/awesome-python"
+        class="hero-action hero-action-secondary"
+        target="_blank"
+        rel="noopener"
+        >Star the repository</a
+      >
+    </div>
+  </div>
+</section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-left">
+        <a href="/" class="footer-brand">Awesome Python</a>
+        <span class="footer-sep">/</span>
+        <a href="/sponsorship/">Sponsorship</a>
+      </div>
+      <div class="footer-links">
+        <span
+          >Made by
+          <a href="https://vinta.ws/" target="_blank" rel="noopener"
+            >Vinta</a
+          ></span
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://github.com/vinta" target="_blank" rel="noopener"
+          >GitHub</a
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://x.com/vinta" target="_blank" rel="noopener"
+          >X (Twitter)</a
+        >
+      </div>
+    </footer>
+
+    <script src="/static/main.js?v=6b343226c7aa"></script>
+  </body>
+</html>

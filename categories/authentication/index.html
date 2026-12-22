@@ -1,0 +1,749 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Python Authentication Libraries - Awesome Python</title>
+    <meta name="description" content="Add accounts and social login to a Django app with django-allauth, and OAuth login to Flask or FastAPI with Authlib. PyJWT signs and verifies JWTs." />
+    <link rel="canonical" href="https://awesome-python.com/categories/authentication/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Python Authentication Libraries - Awesome Python" />
+    <meta property="og:description" content="Add accounts and social login to a Django app with django-allauth, and OAuth login to Flask or FastAPI with Authlib. PyJWT signs and verifies JWTs." />
+    <meta property="og:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta property="og:url" content="https://awesome-python.com/categories/authentication/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Python Authentication Libraries - Awesome Python" />
+    <meta name="twitter:description" content="Add accounts and social login to a Django app with django-allauth, and OAuth login to Flask or FastAPI with Authlib. PyJWT signs and verifies JWTs." />
+    <meta name="twitter:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta name="theme-color" content="#1c1410" />
+    <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="/static/fonts/cormorant-garamond-600-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/static/fonts/manrope-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/static/style.css?v=5715775221a9" />
+    <script>
+      // Local previews must not report to the production property.
+      if (["localhost", "127.0.0.1"].includes(location.hostname)) {
+        window["ga-disable-G-0LMLYE0HER"] = true;
+      }
+    </script>
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-0LMLYE0HER"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-0LMLYE0HER");
+    </script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://awesome-python.com/#website", "@type": "WebSite", "inLanguage": "en", "name": "Awesome Python", "sameAs": "https://github.com/vinta/awesome-python", "url": "https://awesome-python.com/"}, {"@id": "https://awesome-python.com/categories/authentication/", "@type": "CollectionPage", "description": "Add accounts and social login to a Django app with django-allauth, and OAuth login to Flask or FastAPI with Authlib. PyJWT signs and verifies JWTs.", "inLanguage": "en", "isPartOf": {"@id": "https://awesome-python.com/#website", "@type": "WebSite"}, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "name": "oauthlib", "position": 1, "url": "https://github.com/oauthlib/oauthlib"}, {"@type": "ListItem", "name": "authlib", "position": 2, "url": "https://github.com/authlib/authlib"}, {"@type": "ListItem", "name": "django-allauth", "position": 3, "url": "https://github.com/pennersr/django-allauth"}, {"@type": "ListItem", "name": "django-oauth-toolkit", "position": 4, "url": "https://github.com/django-oauth/django-oauth-toolkit"}, {"@type": "ListItem", "name": "pyjwt", "position": 5, "url": "https://github.com/jpadilla/pyjwt"}, {"@type": "ListItem", "name": "django-guardian", "position": 6, "url": "https://github.com/django-guardian/django-guardian"}, {"@type": "ListItem", "name": "django-rules", "position": 7, "url": "https://github.com/dfunckt/django-rules"}], "numberOfItems": 7}, "name": "Python Authentication Libraries", "url": "https://awesome-python.com/categories/authentication/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://awesome-python.com/", "name": "Awesome Python", "position": 1}, {"@type": "ListItem", "item": "https://awesome-python.com/categories/authentication/", "name": "Authentication", "position": 2}]}]}</script>
+  </head>
+  <body>
+    <a href="#content" class="skip-link">Skip to content</a>
+
+<header class="category-hero">
+  <div class="hero-noise" aria-hidden="true"></div>
+
+  <div class="category-hero-shell">
+    <nav class="hero-topbar category-topbar" aria-label="Site">
+      <a href="/" class="hero-brand-mini">Awesome Python</a>
+      <div class="hero-topbar-actions">
+        <a href="/#library-index" class="hero-topbar-link">All projects</a>
+        <a
+          href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+          class="hero-topbar-link"
+          target="_blank"
+          rel="noopener"
+          >Submit a project</a
+        >
+        <a href="/sponsorship/" class="hero-topbar-link hero-topbar-link-strong">Sponsorship</a>
+      </div>
+    </nav>
+
+    <div class="category-hero-copy">
+      <h1>Authentication</h1>
+      <div class="category-intro"><p>Add accounts and social login to a Django app with django-allauth, and OAuth login to Flask or FastAPI with Authlib. PyJWT signs and verifies JWTs.</p>
+<p>How to choose:</p>
+<ul>
+<li>Accounts and social login in Django: <a href="#entry-django-allauth">django-allauth</a></li>
+<li>Logging in through an OAuth or OpenID Connect provider from Flask or FastAPI: <a href="#entry-authlib">Authlib</a></li>
+<li>Signing and verifying JWTs: <a href="#entry-pyjwt">PyJWT</a></li>
+<li>Adding OAuth support to a framework or HTTP library: <a href="#entry-oauthlib">oauthlib</a></li>
+<li>Issuing OAuth tokens to client apps from Django: <a href="#entry-django-oauth-toolkit">django-oauth-toolkit</a></li>
+<li>Per-object permissions you grant and query: <a href="#entry-django-guardian">django-guardian</a></li>
+<li>Permissions that follow from your data, like authors editing their own posts: <a href="#entry-django-rules">django-rules</a></li>
+</ul>
+</div>
+      <nav class="jump-links" aria-label="On this page">
+        <a class="jump-link" href="#oauth">OAuth</a>
+        <a class="jump-link" href="#jwt">JWT</a>
+        <a class="jump-link" href="#permissions">Permissions</a>
+        <a class="jump-link" href="#guide">Authentication guide</a>
+      </nav>
+    </div>
+
+  </div>
+</header>
+    <main id="content">
+      <noscript
+        ><div class="noscript-msg" data-nosnippet>
+          Search, sorting, and row details need JavaScript. The full list is also on
+          <a href="https://github.com/vinta/awesome-python">GitHub</a>.
+        </div></noscript
+      >
+<section class="sponsor-band" aria-labelledby="sponsor-heading" data-nosnippet>
+  <div class="section-shell sponsor-shell">
+    <header class="sponsor-meta">
+      <p class="section-label" id="sponsor-heading">Sponsors</p>
+      <a class="sponsor-become" href="/sponsorship/"> Become a sponsor </a>
+    </header>
+    <ul class="sponsor-list">
+      <li class="sponsor">
+        <a
+          class="sponsor-link"
+          href="https://ipulseai.com?utm_source=awesome-python&amp;utm_medium=sponsorship&amp;utm_campaign=sponsor&amp;utm_content=website"
+          target="_blank"
+          rel="sponsored noopener"
+        >
+          <span class="sponsor-name">iPulse AI</span>
+        </a>
+        <p class="sponsor-desc">Open Agentic Investment Research Platform. Inspect deep multi-agent market forecasts and stock picks.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="results-section" id="library-index">
+  <div class="results-intro section-shell" data-nosnippet>
+    <p class="order-note">
+Listed in editorial order, grouped by use case.      <strong>Click a column header</strong> to re-sort the whole list.
+    </p>
+    <p class="results-note">
+Press <kbd>/</kbd> to search. Tags open their category. Click a row for
+      details.
+    </p>
+  </div>
+
+  <div class="controls section-shell" data-nosnippet>
+    <h2 class="sr-only">Search and filter</h2>
+    <div class="search-wrap">
+      <svg
+        class="search-icon"
+        aria-hidden="true"
+        width="16"
+        height="16"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <circle cx="11" cy="11" r="8" />
+        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+      </svg>
+      <input
+        type="search"
+        class="search"
+        placeholder="Search 7 projects in Authentication…"
+        data-short-placeholder="Search 7 projects…"
+        aria-label="Search projects"
+      />
+    </div>
+  </div>
+
+  <h2 class="sr-only">Results</h2>
+  <div
+    class="table-wrap"
+    tabindex="0"
+    role="region"
+    aria-label="Projects table"
+  >
+    <table class="table" data-default-sort="editorial">
+      <thead>
+        <tr>
+          <th class="col-num"><span class="sr-only">Row number</span></th>
+          <th class="col-name" data-sort="name">
+            <button type="button" class="sort-btn">Project Name</button>
+          </th>
+          <th class="col-downloads" data-sort="downloads">
+            <button type="button" class="sort-btn" title="PyPI downloads, last 30 days">PyPI Downloads</button>
+          </th>
+          <th class="col-stars" data-sort="stars">
+            <button type="button" class="sort-btn">GitHub Stars</button>
+          </th>
+          <th class="col-commit" data-sort="commit-time">
+            <button type="button" class="sort-btn">Last Commit</button>
+          </th>
+          <th class="col-cat">Tags</th>
+          <th class="col-arrow">
+            <button class="back-to-top" aria-label="Back to top">
+              <span class="back-to-top-label">Top</span> &uarr;
+            </button>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="oauth">
+<a href="/categories/authentication/oauth/">OAuth</a>              <span class="group-count">4 projects</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-oauthlib"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-1"
+        >
+          <td class="col-num">1</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/oauthlib/oauthlib" target="_blank" rel="noopener"
+              >oauthlib</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Authentication</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/authentication/#oauth">
+              OAuth
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/authentication/"
+              >Authentication</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/web-development/"
+            >
+              Web Development
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A generic and thorough implementation of the OAuth request-signing logic.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-1">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/oauthlib/oauthlib"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/oauthlib/oauthlib</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-authlib"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-2"
+        >
+          <td class="col-num">2</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/authlib/authlib" target="_blank" rel="noopener"
+              >authlib</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Authentication</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/authentication/#oauth">
+              OAuth
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/authentication/"
+              >Authentication</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/web-development/"
+            >
+              Web Development
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A comprehensive library for building OAuth, OpenID Connect, and JWT/JWS/JWE/JWK/JWA.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-2">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/authlib/authlib"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/authlib/authlib</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-django-allauth"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-3"
+        >
+          <td class="col-num">3</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/pennersr/django-allauth" target="_blank" rel="noopener"
+              >django-allauth</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Authentication</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/authentication/#oauth">
+              OAuth
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/authentication/"
+              >Authentication</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/web-development/"
+            >
+              Web Development
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Authentication app for Django that &#34;just works.&#34;</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-3">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/pennersr/django-allauth"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/pennersr/django-allauth</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-django-oauth-toolkit"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-4"
+        >
+          <td class="col-num">4</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/django-oauth/django-oauth-toolkit" target="_blank" rel="noopener"
+              >django-oauth-toolkit</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Authentication</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/authentication/#oauth">
+              OAuth
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/authentication/"
+              >Authentication</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/web-development/"
+            >
+              Web Development
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">An OAuth 2.0 authorization server for Django.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-4">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/django-oauth/django-oauth-toolkit"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/django-oauth/django-oauth-toolkit</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="jwt">
+<a href="/categories/authentication/jwt/">JWT</a>              <span class="group-count">1 project</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-pyjwt"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-5"
+        >
+          <td class="col-num">5</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/jpadilla/pyjwt" target="_blank" rel="noopener"
+              >pyjwt</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Authentication</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/authentication/#jwt">
+              JWT
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/authentication/"
+              >Authentication</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/web-development/"
+            >
+              Web Development
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">JSON Web Token implementation in Python.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-5">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/jpadilla/pyjwt"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/jpadilla/pyjwt</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="permissions">
+<a href="/categories/authentication/permissions/">Permissions</a>              <span class="group-count">2 projects</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-django-guardian"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-6"
+        >
+          <td class="col-num">6</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/django-guardian/django-guardian" target="_blank" rel="noopener"
+              >django-guardian</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Authentication</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/authentication/#permissions">
+              Permissions
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/authentication/"
+              >Authentication</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/web-development/"
+            >
+              Web Development
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Implementation of per-object permissions for Django.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-6">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/django-guardian/django-guardian"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/django-guardian/django-guardian</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-django-rules"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-7"
+        >
+          <td class="col-num">7</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/dfunckt/django-rules" target="_blank" rel="noopener"
+              >django-rules</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Authentication</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/authentication/#permissions">
+              Permissions
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/authentication/"
+              >Authentication</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/web-development/"
+            >
+              Web Development
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A tiny but powerful app for object-level permissions in Django, without a database.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-7">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/dfunckt/django-rules"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/dfunckt/django-rules</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+
+      </tbody>
+    </table>
+  </div>
+
+  <div class="no-results" hidden data-nosnippet>
+    <p>No projects match your search.</p>
+    <p class="no-results-hint">
+      Try a broader term, or
+      <button class="no-results-clear">browse all projects</button>.
+    </p>
+  </div>
+</section>
+
+<section class="guide-band" id="guide">
+  <div class="guide-section section-shell">
+    <h2>Authentication guide</h2>
+    <div class="guide-body"><h3>django-allauth</h3>
+<p>Pick django-allauth when a Django app needs its own accounts and social login: it handles both in <a href="https://docs.allauth.org/en/latest/introduction/index.html" target="_blank" rel="noopener">one integrated app</a>. Its <a href="https://docs.allauth.org/en/latest/installation/quickstart.html" target="_blank" rel="noopener">quickstart</a> has you include <code>allauth.urls</code> in your URL patterns. It also covers multi-factor authentication, plus a <a href="https://docs.allauth.org/en/latest/headless/introduction.html" target="_blank" rel="noopener">headless mode</a> for single-page and mobile apps.</p>
+<h3>Authlib</h3>
+<p>Pick Authlib to log users in through an OAuth or OpenID Connect provider from a Flask or FastAPI app. It ships <a href="https://docs.authlib.org/en/stable/oauth2/client/index.html" target="_blank" rel="noopener">web client integrations for Flask, Django, Starlette, and FastAPI</a>. They <a href="https://docs.authlib.org/en/stable/oauth2/client/web/index.html" target="_blank" rel="noopener">share one API</a>: create an <code>OAuth()</code> registry, then call <code>oauth.register()</code> once per provider. To run your own provider in Flask, build an <a href="https://docs.authlib.org/en/stable/oauth2/authorization-server/index.html" target="_blank" rel="noopener">authorization server</a> with Authlib.</p>
+<h3>PyJWT</h3>
+<p>Pick PyJWT to sign and verify JSON Web Tokens: FastAPI's <a href="https://fastapi.tiangolo.com/tutorial/security/oauth2-jwt/" target="_blank" rel="noopener">security tutorial</a> uses it. Verify with <code>jwt.decode()</code> and an explicit <code>algorithms</code> list, which its docs say to <a href="https://pyjwt.readthedocs.io/en/latest/algorithms.html" target="_blank" rel="noopener">hard-code</a> instead of reading it from the token. Also <a href="https://pyjwt.readthedocs.io/en/latest/usage.html" target="_blank" rel="noopener">require the claims</a> you rely on, like <code>exp</code> and <code>iss</code>.</p>
+<h3>oauthlib</h3>
+<p>Pick oauthlib only when you're adding OAuth support to a framework or HTTP library. Its FAQ says <a href="https://oauthlib.readthedocs.io/en/latest/faq.html" target="_blank" rel="noopener">most people use it indirectly</a>. django-allauth and Django OAuth Toolkit build on it, and to call an OAuth API from your own code, oauthlib points you to a higher-level library. To write a provider with it, most of the work is <a href="https://oauthlib.readthedocs.io/en/latest/oauth2/server.html" target="_blank" rel="noopener">a <code>RequestValidator</code></a> that you map to your storage.</p>
+<h3>Django OAuth Toolkit</h3>
+<p>Pick Django OAuth Toolkit to issue OAuth 2.0 tokens to client apps from a Django project you already run. It can also <a href="https://django-oauth-toolkit.readthedocs.io/en/stable/" target="_blank" rel="noopener">protect a Django or Django REST framework API</a> as a resource server. To start, its <a href="https://django-oauth-toolkit.readthedocs.io/en/stable/tutorial/tutorial_01.html" target="_blank" rel="noopener">tutorial</a> has you include <code>oauth2_provider.urls</code> in your URL patterns.</p>
+<h3>django-guardian</h3>
+<p>Pick django-guardian when you grant permissions on single objects and need to list them later: it stores each grant in the database. Grant one with <a href="https://django-guardian.readthedocs.io/en/stable/userguide/assign/" target="_blank" rel="noopener"><code>assign_perm()</code></a>, and fetch the objects a user may access with <a href="https://django-guardian.readthedocs.io/en/stable/api/shortcuts/" target="_blank" rel="noopener"><code>get_objects_for_user()</code></a>.</p>
+<h3>django-rules</h3>
+<p>Pick django-rules when permissions follow from your data, like authors editing their own posts. It computes them from predicate functions, <a href="https://github.com/dfunckt/django-rules" target="_blank" rel="noopener">without a database</a>: write a check with <code>@rules.predicate</code>, then attach it to a permission with <code>rules.add_perm()</code>. Like django-guardian, it answers through Django's own <code>user.has_perm()</code>.</p>
+</div>
+  </div>
+</section>
+
+<section class="final-cta" data-nosnippet>
+  <div class="section-shell">
+    <p class="section-label">Contribute</p>
+    <h2>Know a project that belongs here?</h2>
+    <p>Tell us what it does and why it stands out.</p>
+    <div class="final-cta-actions">
+      <a
+        href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+        class="hero-action hero-action-primary"
+        target="_blank"
+        rel="noopener"
+        >Submit a project</a
+      >
+      <a
+        href="https://github.com/vinta/awesome-python"
+        class="hero-action hero-action-secondary"
+        target="_blank"
+        rel="noopener"
+        >Star the repository</a
+      >
+    </div>
+  </div>
+</section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-left">
+        <a href="/" class="footer-brand">Awesome Python</a>
+        <span class="footer-sep">/</span>
+        <a href="/sponsorship/">Sponsorship</a>
+      </div>
+      <div class="footer-links">
+        <span
+          >Made by
+          <a href="https://vinta.ws/" target="_blank" rel="noopener"
+            >Vinta</a
+          ></span
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://github.com/vinta" target="_blank" rel="noopener"
+          >GitHub</a
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://x.com/vinta" target="_blank" rel="noopener"
+          >X (Twitter)</a
+        >
+      </div>
+    </footer>
+
+    <script src="/static/main.js?v=6b343226c7aa"></script>
+  </body>
+</html>

@@ -1,0 +1,611 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Python Distribution Libraries - Awesome Python</title>
+    <meta name="description" content="Convert a Python script to an exe with PyInstaller, or with Nuitka to ship compiled code instead of bytecode. cx_Freeze also builds installers like MSI and DMG." />
+    <link rel="canonical" href="https://awesome-python.com/categories/distribution/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Python Distribution Libraries - Awesome Python" />
+    <meta property="og:description" content="Convert a Python script to an exe with PyInstaller, or with Nuitka to ship compiled code instead of bytecode. cx_Freeze also builds installers like MSI and DMG." />
+    <meta property="og:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta property="og:url" content="https://awesome-python.com/categories/distribution/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Python Distribution Libraries - Awesome Python" />
+    <meta name="twitter:description" content="Convert a Python script to an exe with PyInstaller, or with Nuitka to ship compiled code instead of bytecode. cx_Freeze also builds installers like MSI and DMG." />
+    <meta name="twitter:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta name="theme-color" content="#1c1410" />
+    <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="/static/fonts/cormorant-garamond-600-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/static/fonts/manrope-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/static/style.css?v=5715775221a9" />
+    <script>
+      // Local previews must not report to the production property.
+      if (["localhost", "127.0.0.1"].includes(location.hostname)) {
+        window["ga-disable-G-0LMLYE0HER"] = true;
+      }
+    </script>
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-0LMLYE0HER"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-0LMLYE0HER");
+    </script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://awesome-python.com/#website", "@type": "WebSite", "inLanguage": "en", "name": "Awesome Python", "sameAs": "https://github.com/vinta/awesome-python", "url": "https://awesome-python.com/"}, {"@id": "https://awesome-python.com/categories/distribution/", "@type": "CollectionPage", "description": "Convert a Python script to an exe with PyInstaller, or with Nuitka to ship compiled code instead of bytecode. cx_Freeze also builds installers like MSI and DMG.", "inLanguage": "en", "isPartOf": {"@id": "https://awesome-python.com/#website", "@type": "WebSite"}, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "name": "pyinstaller", "position": 1, "url": "https://github.com/pyinstaller/pyinstaller"}, {"@type": "ListItem", "name": "Nuitka", "position": 2, "url": "https://github.com/Nuitka/Nuitka"}, {"@type": "ListItem", "name": "pex", "position": 3, "url": "https://github.com/pex-tool/pex"}, {"@type": "ListItem", "name": "cx-Freeze", "position": 4, "url": "https://github.com/marcelotduarte/cx_Freeze"}, {"@type": "ListItem", "name": "pyarmor", "position": 5, "url": "https://github.com/dashingsoft/pyarmor"}], "numberOfItems": 5}, "name": "Python Distribution Libraries", "url": "https://awesome-python.com/categories/distribution/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://awesome-python.com/", "name": "Awesome Python", "position": 1}, {"@type": "ListItem", "item": "https://awesome-python.com/categories/distribution/", "name": "Distribution", "position": 2}]}]}</script>
+  </head>
+  <body>
+    <a href="#content" class="skip-link">Skip to content</a>
+
+<header class="category-hero">
+  <div class="hero-noise" aria-hidden="true"></div>
+
+  <div class="category-hero-shell">
+    <nav class="hero-topbar category-topbar" aria-label="Site">
+      <a href="/" class="hero-brand-mini">Awesome Python</a>
+      <div class="hero-topbar-actions">
+        <a href="/#library-index" class="hero-topbar-link">All projects</a>
+        <a
+          href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+          class="hero-topbar-link"
+          target="_blank"
+          rel="noopener"
+          >Submit a project</a
+        >
+        <a href="/sponsorship/" class="hero-topbar-link hero-topbar-link-strong">Sponsorship</a>
+      </div>
+    </nav>
+
+    <div class="category-hero-copy">
+      <h1>Distribution</h1>
+      <div class="category-intro"><p>Convert a Python script to an exe with PyInstaller, or with Nuitka to ship compiled code instead of bytecode. cx_Freeze also builds installers like MSI and DMG.</p>
+<p>How to choose:</p>
+<ul>
+<li>A standalone exe from your script: <a href="#entry-pyinstaller">pyinstaller</a></li>
+<li>Compiled code that's harder to decompile: <a href="#entry-nuitka">Nuitka</a></li>
+<li>An MSI, DMG, AppImage, or deb installer: <a href="#entry-cx-freeze">cx-Freeze</a></li>
+<li>One file for servers that already run Python: <a href="#entry-pex">pex</a></li>
+<li>Obfuscated scripts, bound to one machine or set to expire: <a href="#entry-pyarmor">pyarmor</a></li>
+</ul>
+</div>
+      <nav class="jump-links" aria-label="On this page">
+        <a class="jump-link" href="#executables">Executables</a>
+        <a class="jump-link" href="#obfuscation">Obfuscation</a>
+        <a class="jump-link" href="#guide">Distribution guide</a>
+      </nav>
+    </div>
+
+  </div>
+</header>
+    <main id="content">
+      <noscript
+        ><div class="noscript-msg" data-nosnippet>
+          Search, sorting, and row details need JavaScript. The full list is also on
+          <a href="https://github.com/vinta/awesome-python">GitHub</a>.
+        </div></noscript
+      >
+<section class="sponsor-band" aria-labelledby="sponsor-heading" data-nosnippet>
+  <div class="section-shell sponsor-shell">
+    <header class="sponsor-meta">
+      <p class="section-label" id="sponsor-heading">Sponsors</p>
+      <a class="sponsor-become" href="/sponsorship/"> Become a sponsor </a>
+    </header>
+    <ul class="sponsor-list">
+      <li class="sponsor">
+        <a
+          class="sponsor-link"
+          href="https://ipulseai.com?utm_source=awesome-python&amp;utm_medium=sponsorship&amp;utm_campaign=sponsor&amp;utm_content=website"
+          target="_blank"
+          rel="sponsored noopener"
+        >
+          <span class="sponsor-name">iPulse AI</span>
+        </a>
+        <p class="sponsor-desc">Open Agentic Investment Research Platform. Inspect deep multi-agent market forecasts and stock picks.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="results-section" id="library-index">
+  <div class="results-intro section-shell" data-nosnippet>
+    <p class="order-note">
+Listed in editorial order, grouped by use case.      <strong>Click a column header</strong> to re-sort the whole list.
+    </p>
+    <p class="results-note">
+Press <kbd>/</kbd> to search. Tags open their category. Click a row for
+      details.
+    </p>
+  </div>
+
+  <div class="controls section-shell" data-nosnippet>
+    <h2 class="sr-only">Search and filter</h2>
+    <div class="search-wrap">
+      <svg
+        class="search-icon"
+        aria-hidden="true"
+        width="16"
+        height="16"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <circle cx="11" cy="11" r="8" />
+        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+      </svg>
+      <input
+        type="search"
+        class="search"
+        placeholder="Search 5 projects in Distribution…"
+        data-short-placeholder="Search 5 projects…"
+        aria-label="Search projects"
+      />
+    </div>
+  </div>
+
+  <h2 class="sr-only">Results</h2>
+  <div
+    class="table-wrap"
+    tabindex="0"
+    role="region"
+    aria-label="Projects table"
+  >
+    <table class="table" data-default-sort="editorial">
+      <thead>
+        <tr>
+          <th class="col-num"><span class="sr-only">Row number</span></th>
+          <th class="col-name" data-sort="name">
+            <button type="button" class="sort-btn">Project Name</button>
+          </th>
+          <th class="col-downloads" data-sort="downloads">
+            <button type="button" class="sort-btn" title="PyPI downloads, last 30 days">PyPI Downloads</button>
+          </th>
+          <th class="col-stars" data-sort="stars">
+            <button type="button" class="sort-btn">GitHub Stars</button>
+          </th>
+          <th class="col-commit" data-sort="commit-time">
+            <button type="button" class="sort-btn">Last Commit</button>
+          </th>
+          <th class="col-cat">Tags</th>
+          <th class="col-arrow">
+            <button class="back-to-top" aria-label="Back to top">
+              <span class="back-to-top-label">Top</span> &uarr;
+            </button>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="executables">
+<a href="/categories/distribution/executables/">Executables</a>              <span class="group-count">4 projects</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-pyinstaller"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-1"
+        >
+          <td class="col-num">1</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/pyinstaller/pyinstaller" target="_blank" rel="noopener"
+              >pyinstaller</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Distribution</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/distribution/#executables">
+              Executables
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/distribution/"
+              >Distribution</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/python-toolchain/"
+            >
+              Python Toolchain
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Converts Python programs into standalone executables (cross-platform).</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-1">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/pyinstaller/pyinstaller"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/pyinstaller/pyinstaller</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-nuitka"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-2"
+        >
+          <td class="col-num">2</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/Nuitka/Nuitka" target="_blank" rel="noopener"
+              >Nuitka</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Distribution</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/distribution/#executables">
+              Executables
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/distribution/"
+              >Distribution</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/python-toolchain/"
+            >
+              Python Toolchain
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Compiles Python programs into high-performance standalone executables (cross-platform).</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-2">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/Nuitka/Nuitka"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/Nuitka/Nuitka</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-pex"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-3"
+        >
+          <td class="col-num">3</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/pex-tool/pex" target="_blank" rel="noopener"
+              >pex</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Distribution</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/distribution/#executables">
+              Executables
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/distribution/"
+              >Distribution</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/python-toolchain/"
+            >
+              Python Toolchain
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A tool for building self-contained Python executable environments (PEP 441 zipapps).</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-3">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/pex-tool/pex"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/pex-tool/pex</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-cx-freeze"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-4"
+        >
+          <td class="col-num">4</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/marcelotduarte/cx_Freeze" target="_blank" rel="noopener"
+              >cx-Freeze</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Distribution</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/distribution/#executables">
+              Executables
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/distribution/"
+              >Distribution</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/python-toolchain/"
+            >
+              Python Toolchain
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Converts Python scripts into standalone executables and installers for Windows, macOS, and Linux.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-4">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/marcelotduarte/cx_Freeze"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/marcelotduarte/cx_Freeze</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="obfuscation">
+<a href="/categories/distribution/obfuscation/">Obfuscation</a>              <span class="group-count">1 project</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-pyarmor"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-5"
+        >
+          <td class="col-num">5</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/dashingsoft/pyarmor" target="_blank" rel="noopener"
+              >pyarmor</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Distribution</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/distribution/#obfuscation">
+              Obfuscation
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/distribution/"
+              >Distribution</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/python-toolchain/"
+            >
+              Python Toolchain
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A tool used to obfuscate Python scripts, bind obfuscated scripts to a fixed machine or expire obfuscated scripts.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-5">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/dashingsoft/pyarmor"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/dashingsoft/pyarmor</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+
+      </tbody>
+    </table>
+  </div>
+
+  <div class="no-results" hidden data-nosnippet>
+    <p>No projects match your search.</p>
+    <p class="no-results-hint">
+      Try a broader term, or
+      <button class="no-results-clear">browse all projects</button>.
+    </p>
+  </div>
+</section>
+
+<section class="guide-band" id="guide">
+  <div class="guide-section section-shell">
+    <h2>Distribution guide</h2>
+    <div class="guide-body"><h3>PyInstaller</h3>
+<p>Start with PyInstaller for your first exe. It bundles your app with its dependencies, so users run it <a href="https://pyinstaller.org/en/stable/" target="_blank" rel="noopener">without installing Python</a>, and it handles major packages like NumPy, matplotlib, and PyQt out of the box. Run <code>pyinstaller your_program.py</code>, and the app shows up in the <code>dist</code> folder.</p>
+<h3>Nuitka</h3>
+<p>Pick Nuitka over PyInstaller when you'd rather not ship your code as bytecode. PyInstaller bundles <code>.pyc</code> files, which <a href="https://pyinstaller.org/en/stable/operating-mode.html#hiding-the-source-code" target="_blank" rel="noopener">can be decompiled</a>. Nuitka turns your Python into C code and compiles it, so the binary is harder to read back. CPU-bound pure-Python code may also run faster. The cost is a C compiler and much slower builds. Build in its standalone mode, since its default mode makes a binary that <a href="https://nuitka.net/user-documentation/user-manual.html" target="_blank" rel="noopener">still needs your Python installation</a>.</p>
+<h3>cx_Freeze</h3>
+<p>Pick cx_Freeze when what you ship is an installer: it builds <a href="https://cx-freeze.readthedocs.io/en/stable/overview.html" target="_blank" rel="noopener">an MSI on Windows, a DMG on macOS</a>, and AppImage, deb, or RPM packages on Linux. Configure it in <code>pyproject.toml</code>, then run the installer command for your platform, like <a href="https://cx-freeze.readthedocs.io/en/stable/bdist_msi.html" target="_blank" rel="noopener"><code>cxfreeze bdist_msi</code></a>.</p>
+<h3>pex</h3>
+<p>Pick pex when every machine you deploy to already runs Python, like your servers. It packs your app and its dependencies into one <code>.pex</code> file, so <a href="https://docs.pex-tool.org/whatispex.html" target="_blank" rel="noopener">deploying is just copying that file</a>. For machines without Python, its <a href="https://docs.pex-tool.org/scie.html" target="_blank" rel="noopener">scie mode</a> embeds an interpreter and builds a native executable.</p>
+<h3>Pyarmor</h3>
+<p>Add Pyarmor when you want to <a href="https://pyarmor.readthedocs.io/en/latest/tutorial/getting-started.html" target="_blank" rel="noopener">obfuscate your scripts</a>, bind them to one machine, or make them expire. Run <code>pyarmor gen foo.py</code> to obfuscate a script. It doesn't build executables itself, so it <a href="https://pyarmor.readthedocs.io/en/latest/topic/repack.html" target="_blank" rel="noopener">calls PyInstaller</a> to pack one.</p>
+<h3>Building on each platform</h3>
+<p>Build on each operating system you ship to: PyInstaller <a href="https://pyinstaller.org/en/stable/" target="_blank" rel="noopener">isn't a cross-compiler</a>, and cx_Freeze <a href="https://cx-freeze.readthedocs.io/en/stable/faq.html#freezing-for-other-platforms" target="_blank" rel="noopener">makes an executable only for the platform it runs on</a>. Get the folder build working before you switch to a single file, since problems are <a href="https://pyinstaller.org/en/stable/operating-mode.html#bundling-to-one-file" target="_blank" rel="noopener">much easier to diagnose</a> in a folder.</p>
+</div>
+  </div>
+</section>
+
+<section class="final-cta" data-nosnippet>
+  <div class="section-shell">
+    <p class="section-label">Contribute</p>
+    <h2>Know a project that belongs here?</h2>
+    <p>Tell us what it does and why it stands out.</p>
+    <div class="final-cta-actions">
+      <a
+        href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+        class="hero-action hero-action-primary"
+        target="_blank"
+        rel="noopener"
+        >Submit a project</a
+      >
+      <a
+        href="https://github.com/vinta/awesome-python"
+        class="hero-action hero-action-secondary"
+        target="_blank"
+        rel="noopener"
+        >Star the repository</a
+      >
+    </div>
+  </div>
+</section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-left">
+        <a href="/" class="footer-brand">Awesome Python</a>
+        <span class="footer-sep">/</span>
+        <a href="/sponsorship/">Sponsorship</a>
+      </div>
+      <div class="footer-links">
+        <span
+          >Made by
+          <a href="https://vinta.ws/" target="_blank" rel="noopener"
+            >Vinta</a
+          ></span
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://github.com/vinta" target="_blank" rel="noopener"
+          >GitHub</a
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://x.com/vinta" target="_blank" rel="noopener"
+          >X (Twitter)</a
+        >
+      </div>
+    </footer>
+
+    <script src="/static/main.js?v=6b343226c7aa"></script>
+  </body>
+</html>

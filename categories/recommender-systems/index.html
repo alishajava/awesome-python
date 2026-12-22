@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Python Recommender Systems - Awesome Python</title>
+    <meta name="description" content="Do your users rate items, or only click, play, and buy them? Train on ratings with Surprise and on actions with Implicit, then let Annoy find similar items." />
+    <link rel="canonical" href="https://awesome-python.com/categories/recommender-systems/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Python Recommender Systems - Awesome Python" />
+    <meta property="og:description" content="Do your users rate items, or only click, play, and buy them? Train on ratings with Surprise and on actions with Implicit, then let Annoy find similar items." />
+    <meta property="og:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta property="og:url" content="https://awesome-python.com/categories/recommender-systems/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Python Recommender Systems - Awesome Python" />
+    <meta name="twitter:description" content="Do your users rate items, or only click, play, and buy them? Train on ratings with Surprise and on actions with Implicit, then let Annoy find similar items." />
+    <meta name="twitter:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta name="theme-color" content="#1c1410" />
+    <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="/static/fonts/cormorant-garamond-600-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/static/fonts/manrope-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/static/style.css?v=5715775221a9" />
+    <script>
+      // Local previews must not report to the production property.
+      if (["localhost", "127.0.0.1"].includes(location.hostname)) {
+        window["ga-disable-G-0LMLYE0HER"] = true;
+      }
+    </script>
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-0LMLYE0HER"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-0LMLYE0HER");
+    </script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://awesome-python.com/#website", "@type": "WebSite", "inLanguage": "en", "name": "Awesome Python", "sameAs": "https://github.com/vinta/awesome-python", "url": "https://awesome-python.com/"}, {"@id": "https://awesome-python.com/categories/recommender-systems/", "@type": "CollectionPage", "description": "Do your users rate items, or only click, play, and buy them? Train on ratings with Surprise and on actions with Implicit, then let Annoy find similar items.", "inLanguage": "en", "isPartOf": {"@id": "https://awesome-python.com/#website", "@type": "WebSite"}, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "name": "annoy", "position": 1, "url": "https://github.com/spotify/annoy"}, {"@type": "ListItem", "name": "implicit", "position": 2, "url": "https://github.com/benfred/implicit"}, {"@type": "ListItem", "name": "scikit-surprise", "position": 3, "url": "https://github.com/NicolasHug/Surprise"}], "numberOfItems": 3}, "name": "Python Recommender Systems", "url": "https://awesome-python.com/categories/recommender-systems/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://awesome-python.com/", "name": "Awesome Python", "position": 1}, {"@type": "ListItem", "item": "https://awesome-python.com/categories/recommender-systems/", "name": "Recommender Systems", "position": 2}]}]}</script>
+  </head>
+  <body>
+    <a href="#content" class="skip-link">Skip to content</a>
+
+<header class="category-hero">
+  <div class="hero-noise" aria-hidden="true"></div>
+
+  <div class="category-hero-shell">
+    <nav class="hero-topbar category-topbar" aria-label="Site">
+      <a href="/" class="hero-brand-mini">Awesome Python</a>
+      <div class="hero-topbar-actions">
+        <a href="/#library-index" class="hero-topbar-link">All projects</a>
+        <a
+          href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+          class="hero-topbar-link"
+          target="_blank"
+          rel="noopener"
+          >Submit a project</a
+        >
+        <a href="/sponsorship/" class="hero-topbar-link hero-topbar-link-strong">Sponsorship</a>
+      </div>
+    </nav>
+
+    <div class="category-hero-copy">
+      <h1>Recommender Systems</h1>
+      <div class="category-intro"><p>Do your users rate items, or only click, play, and buy them? Train on ratings with Surprise and on actions with Implicit, then let Annoy find similar items.</p>
+<p>How to choose:</p>
+<ul>
+<li>Star ratings or other explicit scores: <a href="#entry-scikit-surprise">scikit-surprise</a></li>
+<li>Learning recommender algorithms, or comparing them on a small dataset: <a href="#entry-scikit-surprise">scikit-surprise</a></li>
+<li>Clicks, plays, purchases, or other implicit feedback: <a href="#entry-implicit">implicit</a></li>
+<li>Fast lookups of similar items from trained vectors: <a href="#entry-annoy">annoy</a></li>
+</ul>
+</div>
+      <nav class="jump-links" aria-label="On this page">
+        <a class="jump-link" href="#guide">Recommender Systems guide</a>
+      </nav>
+    </div>
+
+  </div>
+</header>
+    <main id="content">
+      <noscript
+        ><div class="noscript-msg" data-nosnippet>
+          Search, sorting, and row details need JavaScript. The full list is also on
+          <a href="https://github.com/vinta/awesome-python">GitHub</a>.
+        </div></noscript
+      >
+<section class="sponsor-band" aria-labelledby="sponsor-heading" data-nosnippet>
+  <div class="section-shell sponsor-shell">
+    <header class="sponsor-meta">
+      <p class="section-label" id="sponsor-heading">Sponsors</p>
+      <a class="sponsor-become" href="/sponsorship/"> Become a sponsor </a>
+    </header>
+    <ul class="sponsor-list">
+      <li class="sponsor">
+        <a
+          class="sponsor-link"
+          href="https://ipulseai.com?utm_source=awesome-python&amp;utm_medium=sponsorship&amp;utm_campaign=sponsor&amp;utm_content=website"
+          target="_blank"
+          rel="sponsored noopener"
+        >
+          <span class="sponsor-name">iPulse AI</span>
+        </a>
+        <p class="sponsor-desc">Open Agentic Investment Research Platform. Inspect deep multi-agent market forecasts and stock picks.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="results-section" id="library-index">
+  <div class="results-intro section-shell" data-nosnippet>
+    <p class="order-note">
+Listed in editorial order.      <strong>Click a column header</strong> to re-sort the whole list.
+    </p>
+    <p class="results-note">
+Press <kbd>/</kbd> to search. Tags open their category. Click a row for
+      details.
+    </p>
+  </div>
+
+  <div class="controls section-shell" data-nosnippet>
+    <h2 class="sr-only">Search and filter</h2>
+    <div class="search-wrap">
+      <svg
+        class="search-icon"
+        aria-hidden="true"
+        width="16"
+        height="16"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <circle cx="11" cy="11" r="8" />
+        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+      </svg>
+      <input
+        type="search"
+        class="search"
+        placeholder="Search 3 projects in Recommender Systems…"
+        data-short-placeholder="Search 3 projects…"
+        aria-label="Search projects"
+      />
+    </div>
+  </div>
+
+  <h2 class="sr-only">Results</h2>
+  <div
+    class="table-wrap"
+    tabindex="0"
+    role="region"
+    aria-label="Projects table"
+  >
+    <table class="table" data-default-sort="editorial">
+      <thead>
+        <tr>
+          <th class="col-num"><span class="sr-only">Row number</span></th>
+          <th class="col-name" data-sort="name">
+            <button type="button" class="sort-btn">Project Name</button>
+          </th>
+          <th class="col-downloads" data-sort="downloads">
+            <button type="button" class="sort-btn" title="PyPI downloads, last 30 days">PyPI Downloads</button>
+          </th>
+          <th class="col-stars" data-sort="stars">
+            <button type="button" class="sort-btn">GitHub Stars</button>
+          </th>
+          <th class="col-commit" data-sort="commit-time">
+            <button type="button" class="sort-btn">Last Commit</button>
+          </th>
+          <th class="col-cat">Tags</th>
+          <th class="col-arrow">
+            <button class="back-to-top" aria-label="Back to top">
+              <span class="back-to-top-label">Top</span> &uarr;
+            </button>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+                <tr
+          class="row"
+id="entry-annoy"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-1"
+        >
+          <td class="col-num">1</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/spotify/annoy" target="_blank" rel="noopener"
+              >annoy</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Recommender Systems</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag active repeats-heading"
+              href="/categories/recommender-systems/"
+              >Recommender Systems</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/ai-ml/"
+            >
+              AI &amp; ML
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Approximate Nearest Neighbors in C++/Python optimized for memory usage.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-1">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/spotify/annoy"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/spotify/annoy</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-implicit"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-2"
+        >
+          <td class="col-num">2</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/benfred/implicit" target="_blank" rel="noopener"
+              >implicit</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Recommender Systems</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag active repeats-heading"
+              href="/categories/recommender-systems/"
+              >Recommender Systems</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/ai-ml/"
+            >
+              AI &amp; ML
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A fast Python implementation of collaborative filtering for implicit datasets.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-2">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/benfred/implicit"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/benfred/implicit</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-scikit-surprise"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-3"
+        >
+          <td class="col-num">3</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/NicolasHug/Surprise" target="_blank" rel="noopener"
+              >scikit-surprise</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Recommender Systems</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag active repeats-heading"
+              href="/categories/recommender-systems/"
+              >Recommender Systems</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/ai-ml/"
+            >
+              AI &amp; ML
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A scikit for building and analyzing recommender systems.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-3">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/NicolasHug/Surprise"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/NicolasHug/Surprise</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+
+      </tbody>
+    </table>
+  </div>
+
+  <div class="no-results" hidden data-nosnippet>
+    <p>No projects match your search.</p>
+    <p class="no-results-hint">
+      Try a broader term, or
+      <button class="no-results-clear">browse all projects</button>.
+    </p>
+  </div>
+</section>
+
+<section class="guide-band" id="guide">
+  <div class="guide-section section-shell">
+    <h2>Recommender Systems guide</h2>
+    <div class="guide-body"><h3>Surprise</h3>
+<p>Pick Surprise when your users rate items, like one to five stars for a movie. It's <a href="https://surpriselib.com/" target="_blank" rel="noopener">a Python scikit for recommender systems that deal with explicit rating data</a>, with classic algorithms like SVD and k-NN built in. Tutorials and best-practice guides also point to it for learning how recommenders work and for trying algorithms on smaller datasets. That fits its first design goal: <a href="https://github.com/NicolasHug/Surprise" target="_blank" rel="noopener">perfect control over your experiments</a>. Start with <a href="https://surprise.readthedocs.io/en/stable/getting_started.html" target="_blank" rel="noopener"><code>cross_validate()</code></a>, which scores an algorithm on the built-in MovieLens data in a few lines of code.</p>
+<h3>Implicit</h3>
+<p>Pick Implicit when your data is what users did, not what they rated: clicks, plays, and purchases. It gives you <a href="https://benfred.github.io/implicit/" target="_blank" rel="noopener">fast recommendation algorithms for implicit feedback datasets</a>, and every model trains in parallel on all your CPU cores. Its input is a sparse user-by-item matrix, where each value is <a href="https://benfred.github.io/implicit/api/models/recommender_base.html" target="_blank" rel="noopener">how confident you are that the user likes the item</a>. Start with the <code>AlternatingLeastSquares</code> model, as <a href="https://benfred.github.io/implicit/#basic-usage" target="_blank" rel="noopener">the docs' basic usage</a> does.</p>
+<h3>Annoy</h3>
+<p>Add Annoy once a model has turned your users and items into vectors and you need to find the nearest ones fast. It isn't a recommender on its own: its README places it <a href="https://github.com/spotify/annoy#background" target="_blank" rel="noopener">after matrix factorization</a>, to search those vectors for similar users and items. Implicit can also <a href="https://benfred.github.io/implicit/api/ann.html" target="_blank" rel="noopener">use it to speed up recommendations</a>. Its indexes are <a href="https://github.com/spotify/annoy" target="_blank" rel="noopener">read-only files that many processes can share</a>, so you build one once and every process maps it into memory. Build an index with <code>AnnoyIndex</code>, the class <a href="https://github.com/spotify/annoy#python-code-example" target="_blank" rel="noopener">its Python example</a> starts from.</p>
+</div>
+  </div>
+</section>
+
+<section class="final-cta" data-nosnippet>
+  <div class="section-shell">
+    <p class="section-label">Contribute</p>
+    <h2>Know a project that belongs here?</h2>
+    <p>Tell us what it does and why it stands out.</p>
+    <div class="final-cta-actions">
+      <a
+        href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+        class="hero-action hero-action-primary"
+        target="_blank"
+        rel="noopener"
+        >Submit a project</a
+      >
+      <a
+        href="https://github.com/vinta/awesome-python"
+        class="hero-action hero-action-secondary"
+        target="_blank"
+        rel="noopener"
+        >Star the repository</a
+      >
+    </div>
+  </div>
+</section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-left">
+        <a href="/" class="footer-brand">Awesome Python</a>
+        <span class="footer-sep">/</span>
+        <a href="/sponsorship/">Sponsorship</a>
+      </div>
+      <div class="footer-links">
+        <span
+          >Made by
+          <a href="https://vinta.ws/" target="_blank" rel="noopener"
+            >Vinta</a
+          ></span
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://github.com/vinta" target="_blank" rel="noopener"
+          >GitHub</a
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://x.com/vinta" target="_blank" rel="noopener"
+          >X (Twitter)</a
+        >
+      </div>
+    </footer>
+
+    <script src="/static/main.js?v=6b343226c7aa"></script>
+  </body>
+</html>

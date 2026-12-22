@@ -1,0 +1,1154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Python CLI Development Libraries - Awesome Python</title>
+    <meta name="description" content="Pick Typer for a Python CLI if your code uses type hints, or Click for decorated commands. Small scripts need only the built-in argparse." />
+    <link rel="canonical" href="https://awesome-python.com/categories/cli-development/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Python CLI Development Libraries - Awesome Python" />
+    <meta property="og:description" content="Pick Typer for a Python CLI if your code uses type hints, or Click for decorated commands. Small scripts need only the built-in argparse." />
+    <meta property="og:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta property="og:url" content="https://awesome-python.com/categories/cli-development/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Python CLI Development Libraries - Awesome Python" />
+    <meta name="twitter:description" content="Pick Typer for a Python CLI if your code uses type hints, or Click for decorated commands. Small scripts need only the built-in argparse." />
+    <meta name="twitter:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta name="theme-color" content="#1c1410" />
+    <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="/static/fonts/cormorant-garamond-600-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/static/fonts/manrope-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/static/style.css?v=5715775221a9" />
+    <script>
+      // Local previews must not report to the production property.
+      if (["localhost", "127.0.0.1"].includes(location.hostname)) {
+        window["ga-disable-G-0LMLYE0HER"] = true;
+      }
+    </script>
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-0LMLYE0HER"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-0LMLYE0HER");
+    </script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://awesome-python.com/#website", "@type": "WebSite", "inLanguage": "en", "name": "Awesome Python", "sameAs": "https://github.com/vinta/awesome-python", "url": "https://awesome-python.com/"}, {"@id": "https://awesome-python.com/categories/cli-development/", "@type": "CollectionPage", "description": "Pick Typer for a Python CLI if your code uses type hints, or Click for decorated commands. Small scripts need only the built-in argparse.", "inLanguage": "en", "isPartOf": {"@id": "https://awesome-python.com/#website", "@type": "WebSite"}, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "name": "argparse", "position": 1, "url": "https://docs.python.org/3/library/argparse.html"}, {"@type": "ListItem", "name": "click", "position": 2, "url": "https://github.com/pallets/click"}, {"@type": "ListItem", "name": "typer", "position": 3, "url": "https://github.com/fastapi/typer"}, {"@type": "ListItem", "name": "cyclopts", "position": 4, "url": "https://github.com/BrianPugh/cyclopts"}, {"@type": "ListItem", "name": "rich", "position": 5, "url": "https://github.com/Textualize/rich"}, {"@type": "ListItem", "name": "tqdm", "position": 6, "url": "https://github.com/tqdm/tqdm"}, {"@type": "ListItem", "name": "colorama", "position": 7, "url": "https://github.com/tartley/colorama"}, {"@type": "ListItem", "name": "pyfiglet", "position": 8, "url": "https://github.com/pwaller/pyfiglet"}, {"@type": "ListItem", "name": "alive-progress", "position": 9, "url": "https://github.com/rsalmei/alive-progress"}, {"@type": "ListItem", "name": "textual", "position": 10, "url": "https://github.com/Textualize/textual"}, {"@type": "ListItem", "name": "prompt_toolkit", "position": 11, "url": "https://github.com/prompt-toolkit/python-prompt-toolkit"}, {"@type": "ListItem", "name": "urwid", "position": 12, "url": "https://github.com/urwid/urwid"}, {"@type": "ListItem", "name": "asciimatics", "position": 13, "url": "https://github.com/peterbrittain/asciimatics"}], "numberOfItems": 13}, "name": "Python CLI Development Libraries", "url": "https://awesome-python.com/categories/cli-development/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://awesome-python.com/", "name": "Awesome Python", "position": 1}, {"@type": "ListItem", "item": "https://awesome-python.com/categories/cli-development/", "name": "CLI Development", "position": 2}]}]}</script>
+  </head>
+  <body>
+    <a href="#content" class="skip-link">Skip to content</a>
+
+<header class="category-hero">
+  <div class="hero-noise" aria-hidden="true"></div>
+
+  <div class="category-hero-shell">
+    <nav class="hero-topbar category-topbar" aria-label="Site">
+      <a href="/" class="hero-brand-mini">Awesome Python</a>
+      <div class="hero-topbar-actions">
+        <a href="/#library-index" class="hero-topbar-link">All projects</a>
+        <a
+          href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+          class="hero-topbar-link"
+          target="_blank"
+          rel="noopener"
+          >Submit a project</a
+        >
+        <a href="/sponsorship/" class="hero-topbar-link hero-topbar-link-strong">Sponsorship</a>
+      </div>
+    </nav>
+
+    <div class="category-hero-copy">
+      <h1>CLI Development</h1>
+      <div class="category-intro"><p>Pick Typer for a Python CLI if your code uses type hints, or Click for decorated commands. Small scripts need only the built-in argparse.</p>
+<p>How to choose:</p>
+<ul>
+<li>A new CLI from functions with type hints: <a href="#entry-typer">Typer</a></li>
+<li>Decorated commands in nested groups, or an existing Click CLI: <a href="#entry-click">Click</a></li>
+<li>A small script, or no room for a dependency: <a href="#entry-argparse">argparse</a></li>
+<li>A type-hinted CLI with each parameter's help in the docstring: <a href="#entry-cyclopts">Cyclopts</a></li>
+<li>Styled output, tables, tracebacks, and log formatting: <a href="#entry-rich">Rich</a></li>
+<li>Progress bars: <a href="#entry-tqdm">tqdm</a> around loops and in notebooks, <a href="#entry-alive-progress">alive-progress</a> for animated long tasks</li>
+<li>Raw ANSI color codes that must work on Windows: <a href="#entry-colorama">Colorama</a></li>
+<li>Banner text in ASCII-art fonts: <a href="#entry-pyfiglet">pyfiglet</a></li>
+<li>A full-screen app that also runs in a browser: <a href="#entry-textual">Textual</a></li>
+<li>Interactive prompts with history and autocompletion: <a href="#entry-prompttoolkit">prompt_toolkit</a></li>
+<li>A lower-level widget set for Unix-like systems: <a href="#entry-urwid">Urwid</a></li>
+<li>Full-screen forms and ASCII animations: <a href="#entry-asciimatics">asciimatics</a></li>
+</ul>
+</div>
+      <nav class="jump-links" aria-label="On this page">
+        <a class="jump-link" href="#argument-parsing">Argument Parsing</a>
+        <a class="jump-link" href="#terminal-rendering">Terminal Rendering</a>
+        <a class="jump-link" href="#tui-frameworks">TUI Frameworks</a>
+        <a class="jump-link" href="#guide">CLI Development guide</a>
+      </nav>
+    </div>
+
+  </div>
+</header>
+    <main id="content">
+      <noscript
+        ><div class="noscript-msg" data-nosnippet>
+          Search, sorting, and row details need JavaScript. The full list is also on
+          <a href="https://github.com/vinta/awesome-python">GitHub</a>.
+        </div></noscript
+      >
+<section class="sponsor-band" aria-labelledby="sponsor-heading" data-nosnippet>
+  <div class="section-shell sponsor-shell">
+    <header class="sponsor-meta">
+      <p class="section-label" id="sponsor-heading">Sponsors</p>
+      <a class="sponsor-become" href="/sponsorship/"> Become a sponsor </a>
+    </header>
+    <ul class="sponsor-list">
+      <li class="sponsor">
+        <a
+          class="sponsor-link"
+          href="https://ipulseai.com?utm_source=awesome-python&amp;utm_medium=sponsorship&amp;utm_campaign=sponsor&amp;utm_content=website"
+          target="_blank"
+          rel="sponsored noopener"
+        >
+          <span class="sponsor-name">iPulse AI</span>
+        </a>
+        <p class="sponsor-desc">Open Agentic Investment Research Platform. Inspect deep multi-agent market forecasts and stock picks.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="results-section" id="library-index">
+  <div class="results-intro section-shell" data-nosnippet>
+    <p class="order-note">
+Listed in editorial order, grouped by use case.      <strong>Click a column header</strong> to re-sort the whole list.
+    </p>
+    <p class="results-note">
+Press <kbd>/</kbd> to search. Tags open their category. Click a row for
+      details.
+    </p>
+  </div>
+
+  <div class="controls section-shell" data-nosnippet>
+    <h2 class="sr-only">Search and filter</h2>
+    <div class="search-wrap">
+      <svg
+        class="search-icon"
+        aria-hidden="true"
+        width="16"
+        height="16"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <circle cx="11" cy="11" r="8" />
+        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+      </svg>
+      <input
+        type="search"
+        class="search"
+        placeholder="Search 13 projects in CLI Development…"
+        data-short-placeholder="Search 13 projects…"
+        aria-label="Search projects"
+      />
+    </div>
+  </div>
+
+  <h2 class="sr-only">Results</h2>
+  <div
+    class="table-wrap"
+    tabindex="0"
+    role="region"
+    aria-label="Projects table"
+  >
+    <table class="table" data-default-sort="editorial">
+      <thead>
+        <tr>
+          <th class="col-num"><span class="sr-only">Row number</span></th>
+          <th class="col-name" data-sort="name">
+            <button type="button" class="sort-btn">Project Name</button>
+          </th>
+          <th class="col-downloads" data-sort="downloads">
+            <button type="button" class="sort-btn" title="PyPI downloads, last 30 days">PyPI Downloads</button>
+          </th>
+          <th class="col-stars" data-sort="stars">
+            <button type="button" class="sort-btn">GitHub Stars</button>
+          </th>
+          <th class="col-commit" data-sort="commit-time">
+            <button type="button" class="sort-btn">Last Commit</button>
+          </th>
+          <th class="col-cat">Tags</th>
+          <th class="col-arrow">
+            <button class="back-to-top" aria-label="Back to top">
+              <span class="back-to-top-label">Top</span> &uarr;
+            </button>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="argument-parsing">
+<a href="/categories/cli-development/argument-parsing/">Argument Parsing</a>              <span class="group-count">4 projects</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-argparse"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-1"
+        >
+          <td class="col-num">1</td>
+          <td class="col-name">
+            <a class="project-link" href="https://docs.python.org/3/library/argparse.html" target="_blank" rel="noopener"
+              >argparse</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >CLI Development</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Stdlib</span>          </td>
+          <td class="col-stars">
+<span class="source-badge"
+              >Stdlib</span
+            >          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/cli-development/#argument-parsing">
+              Argument Parsing
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/cli-development/"
+              >CLI Development</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/cli-gui/"
+            >
+              CLI &amp; GUI
+            </a>
+            <a
+              class="tag tag-source"
+              href="/categories/built-in/"
+            >
+              Stdlib
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">(Python standard library) Command-line option and argument parsing.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-1">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://docs.python.org/3/library/argparse.html"
+                  target="_blank"
+                  rel="noopener"
+                  >docs.python.org/3/library/argparse.html</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-click"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-2"
+        >
+          <td class="col-num">2</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/pallets/click" target="_blank" rel="noopener"
+              >click</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >CLI Development</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/cli-development/#argument-parsing">
+              Argument Parsing
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/cli-development/"
+              >CLI Development</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/cli-gui/"
+            >
+              CLI &amp; GUI
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A package for creating beautiful command-line interfaces in a composable way.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-2">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/pallets/click"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/pallets/click</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-typer"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-3"
+        >
+          <td class="col-num">3</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/fastapi/typer" target="_blank" rel="noopener"
+              >typer</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >CLI Development</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/cli-development/#argument-parsing">
+              Argument Parsing
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/cli-development/"
+              >CLI Development</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/cli-gui/"
+            >
+              CLI &amp; GUI
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Modern CLI framework that uses Python type hints. Built on Click.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-3">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/fastapi/typer"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/fastapi/typer</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-cyclopts"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-4"
+        >
+          <td class="col-num">4</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/BrianPugh/cyclopts" target="_blank" rel="noopener"
+              >cyclopts</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >CLI Development</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/cli-development/#argument-parsing">
+              Argument Parsing
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/cli-development/"
+              >CLI Development</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/cli-gui/"
+            >
+              CLI &amp; GUI
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Build CLIs from type-hinted functions, with docstring-based help.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-4">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/BrianPugh/cyclopts"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/BrianPugh/cyclopts</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="terminal-rendering">
+<a href="/categories/cli-development/terminal-rendering/">Terminal Rendering</a>              <span class="group-count">5 projects</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-rich"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-5"
+        >
+          <td class="col-num">5</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/Textualize/rich" target="_blank" rel="noopener"
+              >rich</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >CLI Development</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/cli-development/#terminal-rendering">
+              Terminal Rendering
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/cli-development/"
+              >CLI Development</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/cli-gui/"
+            >
+              CLI &amp; GUI
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Python library for rich text and beautiful formatting in the terminal. Also provides a great <code>RichHandler</code> log handler.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-5">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/Textualize/rich"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/Textualize/rich</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-tqdm"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-6"
+        >
+          <td class="col-num">6</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/tqdm/tqdm" target="_blank" rel="noopener"
+              >tqdm</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >CLI Development</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/cli-development/#terminal-rendering">
+              Terminal Rendering
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/cli-development/"
+              >CLI Development</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/cli-gui/"
+            >
+              CLI &amp; GUI
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Fast, extensible progress bar for loops and CLI.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-6">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/tqdm/tqdm"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/tqdm/tqdm</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-colorama"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-7"
+        >
+          <td class="col-num">7</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/tartley/colorama" target="_blank" rel="noopener"
+              >colorama</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >CLI Development</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/cli-development/#terminal-rendering">
+              Terminal Rendering
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/cli-development/"
+              >CLI Development</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/cli-gui/"
+            >
+              CLI &amp; GUI
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Cross-platform colored terminal text.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-7">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/tartley/colorama"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/tartley/colorama</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-pyfiglet"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-8"
+        >
+          <td class="col-num">8</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/pwaller/pyfiglet" target="_blank" rel="noopener"
+              >pyfiglet</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >CLI Development</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/cli-development/#terminal-rendering">
+              Terminal Rendering
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/cli-development/"
+              >CLI Development</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/cli-gui/"
+            >
+              CLI &amp; GUI
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">An implementation of figlet written in Python.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-8">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/pwaller/pyfiglet"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/pwaller/pyfiglet</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-alive-progress"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-9"
+        >
+          <td class="col-num">9</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/rsalmei/alive-progress" target="_blank" rel="noopener"
+              >alive-progress</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >CLI Development</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/cli-development/#terminal-rendering">
+              Terminal Rendering
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/cli-development/"
+              >CLI Development</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/cli-gui/"
+            >
+              CLI &amp; GUI
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A new kind of progress bar, with real-time throughput, ETA and very cool animations.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-9">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/rsalmei/alive-progress"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/rsalmei/alive-progress</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="tui-frameworks">
+<a href="/categories/cli-development/tui-frameworks/">TUI Frameworks</a>              <span class="group-count">4 projects</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-textual"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-10"
+        >
+          <td class="col-num">10</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/Textualize/textual" target="_blank" rel="noopener"
+              >textual</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >CLI Development</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/cli-development/#tui-frameworks">
+              TUI Frameworks
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/cli-development/"
+              >CLI Development</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/cli-gui/"
+            >
+              CLI &amp; GUI
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A framework for building interactive user interfaces that run in the terminal and the browser.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-10">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/Textualize/textual"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/Textualize/textual</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-prompttoolkit"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-11"
+        >
+          <td class="col-num">11</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/prompt-toolkit/python-prompt-toolkit" target="_blank" rel="noopener"
+              >prompt_toolkit</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >CLI Development</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/cli-development/#tui-frameworks">
+              TUI Frameworks
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/cli-development/"
+              >CLI Development</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/cli-gui/"
+            >
+              CLI &amp; GUI
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A library for building powerful interactive command lines.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-11">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/prompt-toolkit/python-prompt-toolkit"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/prompt-toolkit/python-prompt-toolkit</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-urwid"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-12"
+        >
+          <td class="col-num">12</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/urwid/urwid" target="_blank" rel="noopener"
+              >urwid</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >CLI Development</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/cli-development/#tui-frameworks">
+              TUI Frameworks
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/cli-development/"
+              >CLI Development</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/cli-gui/"
+            >
+              CLI &amp; GUI
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A library for creating terminal GUI applications with strong support for widgets, events, rich colors, etc.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-12">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/urwid/urwid"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/urwid/urwid</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-asciimatics"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-13"
+        >
+          <td class="col-num">13</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/peterbrittain/asciimatics" target="_blank" rel="noopener"
+              >asciimatics</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >CLI Development</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/cli-development/#tui-frameworks">
+              TUI Frameworks
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/cli-development/"
+              >CLI Development</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/cli-gui/"
+            >
+              CLI &amp; GUI
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A package to create full-screen text UIs (from interactive forms to ASCII animations).</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-13">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/peterbrittain/asciimatics"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/peterbrittain/asciimatics</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+
+      </tbody>
+    </table>
+  </div>
+
+  <div class="no-results" hidden data-nosnippet>
+    <p>No projects match your search.</p>
+    <p class="no-results-hint">
+      Try a broader term, or
+      <button class="no-results-clear">browse all projects</button>.
+    </p>
+  </div>
+</section>
+
+<section class="guide-band" id="guide">
+  <div class="guide-section section-shell">
+    <h2>CLI Development guide</h2>
+    <div class="guide-body"><h3>Typer</h3>
+<p>Pick Typer for a new CLI when your code already uses type hints. Typer <a href="https://typer.tiangolo.com/alternatives/#click" target="_blank" rel="noopener">builds on Click's features</a> but reads arguments and options from your function's typed parameters. Click declares each option in a decorator instead, so you repeat its name next to the variable. Pass a single function to <code>typer.run()</code>, or for several commands, <a href="https://typer.tiangolo.com/" target="_blank" rel="noopener">create a <code>typer.Typer()</code> app and register each with <code>@app.command()</code></a>. The function's docstring <a href="https://typer.tiangolo.com/tutorial/first-steps/" target="_blank" rel="noopener">becomes its help text</a>.</p>
+<h3>Click</h3>
+<p>Pick Click when you'd rather declare commands with decorators and compose them into nested groups, or when you're extending a CLI already built on it. Its core is <a href="https://click.palletsprojects.com/en/latest/" target="_blank" rel="noopener">arbitrary nesting of commands</a>, with help pages generated for you and subcommands loaded lazily at runtime. <a href="https://click.palletsprojects.com/en/latest/quickstart/" target="_blank" rel="noopener">Commands are declared through decorators</a>: <code>@click.command()</code> and <code>@click.option()</code> on a function, and <code>@click.group()</code> for a parent that other commands attach to.</p>
+<h3>argparse</h3>
+<p>Use argparse for a small script, or wherever you can't add a dependency, since it ships with Python. The Python docs call it <a href="https://docs.python.org/3/library/optparse.html#choosing-an-argument-parser" target="_blank" rel="noopener">the recommended choice</a> for command-line apps when you have no more specific design constraints. Create an <code>ArgumentParser</code>, declare each input with <code>add_argument()</code>, and <code>parse_args()</code> returns them, with <a href="https://docs.python.org/3/library/argparse.html" target="_blank" rel="noopener">help and usage messages generated automatically</a>.</p>
+<h3>Cyclopts</h3>
+<p>Pick Cyclopts for a CLI built from type-hinted functions when you want to document each parameter in the docstring. It <a href="https://cyclopts.readthedocs.io/en/latest/" target="_blank" rel="noopener">generates help pages from docstrings</a>, down to each entry in the docstring's Parameters section, which shows up next to that option. Pass a function to <code>cyclopts.run()</code>, or for more control, create an <code>App</code>, register commands with <code>@app.command</code>, and use <code>@app.default</code> for what runs when no command is given.</p>
+<h3>Rich</h3>
+<p>Pick Rich for styled output: <a href="https://rich.readthedocs.io/en/latest/introduction.html" target="_blank" rel="noopener">color and style, tables, Markdown, and syntax-highlighted code</a>. The quickest start is <code>from rich import print</code>, a drop-in replacement for the built-in. Add <a href="https://rich.readthedocs.io/en/latest/logging.html" target="_blank" rel="noopener"><code>RichHandler</code></a> to logging to colorize your log output. <a href="https://rich.readthedocs.io/en/latest/traceback.html" target="_blank" rel="noopener">Install Rich as the traceback handler</a> to render uncaught exceptions with highlighting.</p>
+<h3>tqdm</h3>
+<p>Pick tqdm to put a progress bar on a loop: <a href="https://tqdm.github.io/" target="_blank" rel="noopener">wrap any iterable with <code>tqdm(iterable)</code></a>, and you're done. It works in any console and in Jupyter notebooks, which suits data processing and ML loops.</p>
+<h3>alive-progress</h3>
+<p>Pick alive-progress for long-running tasks where you want the bar animated. Its spinner <a href="https://github.com/rsalmei/alive-progress" target="_blank" rel="noopener">reacts to your actual processing speed</a>. It also shows throughput and an ETA, and ends with a final receipt. Wrap your loop in <code>with alive_bar(total) as bar:</code> and call <code>bar()</code> per item.</p>
+<h3>Colorama</h3>
+<p>Keep Colorama for code that writes raw ANSI escape codes and must run on Windows: it <a href="https://github.com/tartley/colorama" target="_blank" rel="noopener">makes those sequences work under MS Windows</a> and does nothing on other platforms. If that's all you need, call <code>just_fix_windows_console()</code>. For styling, its own docs point you to a fuller library like Rich, with Colorama only converting the codes. Rich <a href="https://rich.readthedocs.io/en/latest/introduction.html" target="_blank" rel="noopener">supports Windows terminals</a> on its own.</p>
+<h3>pyfiglet</h3>
+<p>Use pyfiglet for banner text. It's <a href="https://github.com/pwaller/pyfiglet" target="_blank" rel="noopener">a full port of FIGlet</a> to pure Python, so it renders text in ASCII-art fonts without running an external program. <code>pyfiglet.figlet_format(&quot;text&quot;, font=&quot;slant&quot;)</code> returns the rendered string.</p>
+<h3>Textual</h3>
+<p>Pick Textual for a full-screen app with widgets that <a href="https://textual.textualize.io/" target="_blank" rel="noopener">runs in the terminal or a web browser</a>, and over SSH. It's built by the makers of Rich. Subclass <code>App</code>, build the interface from widgets in <a href="https://textual.textualize.io/tutorial/" target="_blank" rel="noopener"><code>compose()</code></a>, and call <code>run()</code>. To put it in a browser, <a href="https://textual.textualize.io/guide/devtools/#serve" target="_blank" rel="noopener"><code>textual serve</code></a> turns your terminal app into a web application.</p>
+<h3>prompt_toolkit</h3>
+<p>Pick prompt_toolkit when your CLI asks for input. It's <a href="https://python-prompt-toolkit.readthedocs.io/en/latest/" target="_blank" rel="noopener">a pure Python replacement for GNU readline</a>, with syntax highlighting as you type, autocompletion, fish-style suggestions, and Emacs and Vi key bindings. Start with <code>prompt()</code>, which works <a href="https://python-prompt-toolkit.readthedocs.io/en/latest/pages/getting_started.html" target="_blank" rel="noopener">just like <code>input()</code></a>. For repeated input, use <a href="https://python-prompt-toolkit.readthedocs.io/en/latest/pages/asking_for_input.html" target="_blank" rel="noopener">a <code>PromptSession</code></a>, which keeps a history for the session. It also builds <a href="https://python-prompt-toolkit.readthedocs.io/en/latest/pages/full_screen_apps.html" target="_blank" rel="noopener">full-screen applications</a> from a layout and a set of key bindings.</p>
+<h3>Urwid</h3>
+<p>Pick Urwid to assemble a terminal UI from lower-level parts. It handles the tedious parts of using curses directly, and its docs call it <a href="https://urwid.org/manual/overview.html" target="_blank" rel="noopener">a console widget construction set</a> rather than a finished UI library. It's LGPL, unlike the other TUI frameworks listed, and <a href="https://urwid.org/" target="_blank" rel="noopener">fully supports Unix-like systems</a>, with limited support on Windows. The tutorial's first app puts a <code>Text</code> widget in a <code>Filler</code> and runs it with <a href="https://urwid.org/tutorial/index.html" target="_blank" rel="noopener"><code>urwid.MainLoop(...).run()</code></a>.</p>
+<h3>asciimatics</h3>
+<p>Pick asciimatics for full-screen forms or ASCII animation effects, like sprites, particle systems, and banners. To animate, <a href="https://asciimatics.readthedocs.io/en/latest/intro.html" target="_blank" rel="noopener">create a <code>Screen</code>, put together a <code>Scene</code> from <code>Effect</code> objects, and have the <code>Screen</code> play it</a>. Forms use <a href="https://asciimatics.readthedocs.io/en/latest/widgets.html" target="_blank" rel="noopener">widgets with strong parallels to web input forms</a>, arranged in a <code>Layout</code> inside a <code>Frame</code>.</p>
+<h3>Installing your CLI as a command</h3>
+<p>Whichever parser you pick, ship your CLI as an installable package with an entry point, so users run it by name instead of <code>python hello.py</code>. Click's docs <a href="https://click.palletsprojects.com/en/latest/entry-points/" target="_blank" rel="noopener">recommend it</a>, and Typer's <a href="https://typer.tiangolo.com/tutorial/package/" target="_blank" rel="noopener">packaging tutorial</a> declares the command under <code>[project.scripts]</code> in <code>pyproject.toml</code>.</p>
+</div>
+  </div>
+</section>
+
+<section class="final-cta" data-nosnippet>
+  <div class="section-shell">
+    <p class="section-label">Contribute</p>
+    <h2>Know a project that belongs here?</h2>
+    <p>Tell us what it does and why it stands out.</p>
+    <div class="final-cta-actions">
+      <a
+        href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+        class="hero-action hero-action-primary"
+        target="_blank"
+        rel="noopener"
+        >Submit a project</a
+      >
+      <a
+        href="https://github.com/vinta/awesome-python"
+        class="hero-action hero-action-secondary"
+        target="_blank"
+        rel="noopener"
+        >Star the repository</a
+      >
+    </div>
+  </div>
+</section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-left">
+        <a href="/" class="footer-brand">Awesome Python</a>
+        <span class="footer-sep">/</span>
+        <a href="/sponsorship/">Sponsorship</a>
+      </div>
+      <div class="footer-links">
+        <span
+          >Made by
+          <a href="https://vinta.ws/" target="_blank" rel="noopener"
+            >Vinta</a
+          ></span
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://github.com/vinta" target="_blank" rel="noopener"
+          >GitHub</a
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://x.com/vinta" target="_blank" rel="noopener"
+          >X (Twitter)</a
+        >
+      </div>
+    </footer>
+
+    <script src="/static/main.js?v=6b343226c7aa"></script>
+  </body>
+</html>

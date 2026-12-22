@@ -1,0 +1,2110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Python Language Libraries - Awesome Python</title>
+    <meta name="description" content="Libraries close to the language itself: Python implementations, better built-in classes, functional programming, async and concurrency, and dates and times." />
+    <link rel="canonical" href="https://awesome-python.com/categories/python-language/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Python Language Libraries - Awesome Python" />
+    <meta property="og:description" content="Libraries close to the language itself: Python implementations, better built-in classes, functional programming, async and concurrency, and dates and times." />
+    <meta property="og:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta property="og:url" content="https://awesome-python.com/categories/python-language/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Python Language Libraries - Awesome Python" />
+    <meta name="twitter:description" content="Libraries close to the language itself: Python implementations, better built-in classes, functional programming, async and concurrency, and dates and times." />
+    <meta name="twitter:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta name="theme-color" content="#1c1410" />
+    <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="/static/fonts/cormorant-garamond-600-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/static/fonts/manrope-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/static/style.css?v=5715775221a9" />
+    <script>
+      // Local previews must not report to the production property.
+      if (["localhost", "127.0.0.1"].includes(location.hostname)) {
+        window["ga-disable-G-0LMLYE0HER"] = true;
+      }
+    </script>
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-0LMLYE0HER"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-0LMLYE0HER");
+    </script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://awesome-python.com/#website", "@type": "WebSite", "inLanguage": "en", "name": "Awesome Python", "sameAs": "https://github.com/vinta/awesome-python", "url": "https://awesome-python.com/"}, {"@id": "https://awesome-python.com/categories/python-language/", "@type": "CollectionPage", "description": "Libraries close to the language itself: Python implementations, better built-in classes, functional programming, async and concurrency, and dates and times.", "inLanguage": "en", "isPartOf": {"@id": "https://awesome-python.com/#website", "@type": "WebSite"}, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "name": "cpython", "position": 1, "url": "https://github.com/python/cpython"}, {"@type": "ListItem", "name": "micropython", "position": 2, "url": "https://github.com/micropython/micropython"}, {"@type": "ListItem", "name": "pypy", "position": 3, "url": "https://github.com/pypy/pypy"}, {"@type": "ListItem", "name": "Cython", "position": 4, "url": "https://github.com/cython/cython"}, {"@type": "ListItem", "name": "pyodide", "position": 5, "url": "https://github.com/pyodide/pyodide"}, {"@type": "ListItem", "name": "dataclasses", "position": 6, "url": "https://docs.python.org/3/library/dataclasses.html"}, {"@type": "ListItem", "name": "attrs", "position": 7, "url": "https://github.com/python-attrs/attrs"}, {"@type": "ListItem", "name": "python-box", "position": 8, "url": "https://github.com/cdgriffith/Box"}, {"@type": "ListItem", "name": "bidict", "position": 9, "url": "https://github.com/jab/bidict"}, {"@type": "ListItem", "name": "uuid-utils", "position": 10, "url": "https://github.com/aminalaee/uuid-utils"}, {"@type": "ListItem", "name": "functools", "position": 11, "url": "https://docs.python.org/3/library/functools.html"}, {"@type": "ListItem", "name": "more-itertools", "position": 12, "url": "https://github.com/more-itertools/more-itertools"}, {"@type": "ListItem", "name": "toolz", "position": 13, "url": "https://github.com/pytoolz/toolz"}, {"@type": "ListItem", "name": "funcy", "position": 14, "url": "https://github.com/Suor/funcy"}, {"@type": "ListItem", "name": "returns", "position": 15, "url": "https://github.com/dry-python/returns"}, {"@type": "ListItem", "name": "asyncio", "position": 16, "url": "https://docs.python.org/3/library/asyncio.html"}, {"@type": "ListItem", "name": "anyio", "position": 17, "url": "https://github.com/agronholm/anyio"}, {"@type": "ListItem", "name": "uvloop", "position": 18, "url": "https://github.com/MagicStack/uvloop"}, {"@type": "ListItem", "name": "trio", "position": 19, "url": "https://github.com/python-trio/trio"}, {"@type": "ListItem", "name": "gevent", "position": 20, "url": "https://github.com/gevent/gevent"}, {"@type": "ListItem", "name": "Twisted", "position": 21, "url": "https://github.com/twisted/twisted"}, {"@type": "ListItem", "name": "concurrent.futures", "position": 22, "url": "https://docs.python.org/3/library/concurrent.futures.html"}, {"@type": "ListItem", "name": "multiprocessing", "position": 23, "url": "https://docs.python.org/3/library/multiprocessing.html"}, {"@type": "ListItem", "name": "zoneinfo", "position": 24, "url": "https://docs.python.org/3/library/zoneinfo.html"}, {"@type": "ListItem", "name": "python-dateutil", "position": 25, "url": "https://github.com/dateutil/dateutil"}, {"@type": "ListItem", "name": "dateparser", "position": 26, "url": "https://github.com/scrapinghub/dateparser"}, {"@type": "ListItem", "name": "pendulum", "position": 27, "url": "https://github.com/python-pendulum/pendulum"}, {"@type": "ListItem", "name": "whenever", "position": 28, "url": "https://github.com/ariebovenberg/whenever"}], "numberOfItems": 28}, "name": "Python Language Libraries", "url": "https://awesome-python.com/categories/python-language/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://awesome-python.com/", "name": "Awesome Python", "position": 1}, {"@type": "ListItem", "item": "https://awesome-python.com/categories/python-language/", "name": "Python Language", "position": 2}]}]}</script>
+  </head>
+  <body>
+    <a href="#content" class="skip-link">Skip to content</a>
+
+<header class="category-hero">
+  <div class="hero-noise" aria-hidden="true"></div>
+
+  <div class="category-hero-shell">
+    <nav class="hero-topbar category-topbar" aria-label="Site">
+      <a href="/" class="hero-brand-mini">Awesome Python</a>
+      <div class="hero-topbar-actions">
+        <a href="/#library-index" class="hero-topbar-link">All projects</a>
+        <a
+          href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+          class="hero-topbar-link"
+          target="_blank"
+          rel="noopener"
+          >Submit a project</a
+        >
+        <a href="/sponsorship/" class="hero-topbar-link hero-topbar-link-strong">Sponsorship</a>
+      </div>
+    </nav>
+
+    <div class="category-hero-copy">
+      <h1>Python Language</h1>
+      <div class="category-intro"><p>Libraries close to the language itself: Python implementations, better built-in classes, functional programming, async and concurrency, and dates and times.</p>
+</div>
+    </div>
+
+    <nav class="hero-category-nav" aria-labelledby="hero-category-heading">
+      <details class="hero-category-details" open>
+        <summary class="hero-category-meta">
+          <h2 id="hero-category-heading">Browse by category</h2>
+        </summary>
+        <ul class="hero-category-links">
+          <li>
+            <a class="hero-category-link" href="/categories/implementations/"
+              >Implementations</a
+            >
+          </li>
+          <li>
+            <a class="hero-category-link" href="/categories/built-in-classes-enhancement/"
+              >Built-in Classes Enhancement</a
+            >
+          </li>
+          <li>
+            <a class="hero-category-link" href="/categories/functional-programming/"
+              >Functional Programming</a
+            >
+          </li>
+          <li>
+            <a class="hero-category-link" href="/categories/asynchronous-programming/"
+              >Asynchronous Programming</a
+            >
+          </li>
+          <li>
+            <a class="hero-category-link" href="/categories/date-and-time/"
+              >Date and Time</a
+            >
+          </li>
+        </ul>
+      </details>
+      <script>
+        // Collapse before first paint on phones, where the open list pushes the table about 1.5 screens down
+        if (matchMedia("(max-width: 680px)").matches) {
+          document.currentScript.previousElementSibling.open = false;
+        }
+      </script>
+    </nav>
+  </div>
+</header>
+    <main id="content">
+      <noscript
+        ><div class="noscript-msg" data-nosnippet>
+          Search, sorting, and row details need JavaScript. The full list is also on
+          <a href="https://github.com/vinta/awesome-python">GitHub</a>.
+        </div></noscript
+      >
+<section class="sponsor-band" aria-labelledby="sponsor-heading" data-nosnippet>
+  <div class="section-shell sponsor-shell">
+    <header class="sponsor-meta">
+      <p class="section-label" id="sponsor-heading">Sponsors</p>
+      <a class="sponsor-become" href="/sponsorship/"> Become a sponsor </a>
+    </header>
+    <ul class="sponsor-list">
+      <li class="sponsor">
+        <a
+          class="sponsor-link"
+          href="https://ipulseai.com?utm_source=awesome-python&amp;utm_medium=sponsorship&amp;utm_campaign=sponsor&amp;utm_content=website"
+          target="_blank"
+          rel="sponsored noopener"
+        >
+          <span class="sponsor-name">iPulse AI</span>
+        </a>
+        <p class="sponsor-desc">Open Agentic Investment Research Platform. Inspect deep multi-agent market forecasts and stock picks.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="results-section" id="library-index">
+  <div class="results-intro section-shell" data-nosnippet>
+    <p class="order-note">
+Listed by section, in editorial order.      <strong>Click a column header</strong> to re-sort the whole list.
+    </p>
+    <p class="results-note">
+Press <kbd>/</kbd> to search. Tags open their category. Click a row for
+      details.
+    </p>
+  </div>
+
+  <div class="controls section-shell" data-nosnippet>
+    <h2 class="sr-only">Search and filter</h2>
+    <div class="search-wrap">
+      <svg
+        class="search-icon"
+        aria-hidden="true"
+        width="16"
+        height="16"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <circle cx="11" cy="11" r="8" />
+        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+      </svg>
+      <input
+        type="search"
+        class="search"
+        placeholder="Search 28 projects in Python Language…"
+        data-short-placeholder="Search 28 projects…"
+        aria-label="Search projects"
+      />
+    </div>
+  </div>
+
+  <h2 class="sr-only">Results</h2>
+  <div
+    class="table-wrap"
+    tabindex="0"
+    role="region"
+    aria-label="Projects table"
+  >
+    <table class="table" data-default-sort="editorial">
+      <thead>
+        <tr>
+          <th class="col-num"><span class="sr-only">Row number</span></th>
+          <th class="col-name" data-sort="name">
+            <button type="button" class="sort-btn">Project Name</button>
+          </th>
+          <th class="col-downloads" data-sort="downloads">
+            <button type="button" class="sort-btn" title="PyPI downloads, last 30 days">PyPI Downloads</button>
+          </th>
+          <th class="col-stars" data-sort="stars">
+            <button type="button" class="sort-btn">GitHub Stars</button>
+          </th>
+          <th class="col-commit" data-sort="commit-time">
+            <button type="button" class="sort-btn">Last Commit</button>
+          </th>
+          <th class="col-cat">Tags</th>
+          <th class="col-arrow">
+            <button class="back-to-top" aria-label="Back to top">
+              <span class="back-to-top-label">Top</span> &uarr;
+            </button>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="implementations">
+<a href="/categories/implementations/">Implementations</a>              <span class="group-count">5 projects</span>
+            </h2>
+            <div class="group-lead"><p>CPython is the default Python implementation. Switch to PyPy for long-running pure-Python code, MicroPython for microcontrollers, or Pyodide for the browser.</p>
+</div>
+          </th>
+        </tr>
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-1"
+        >
+          <td class="col-num">1</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/python/cpython" target="_blank" rel="noopener"
+              >cpython</a
+            >
+            <span class="mobile-cat"
+              >Python Language</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/implementations/"
+              >Implementations</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/python-language/"
+            >
+              Python Language
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Default, most widely used implementation of the Python programming language written in C.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-1">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/python/cpython"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/python/cpython</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-2"
+        >
+          <td class="col-num">2</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/micropython/micropython" target="_blank" rel="noopener"
+              >micropython</a
+            >
+            <span class="mobile-cat"
+              >Python Language</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/implementations/"
+              >Implementations</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/python-language/"
+            >
+              Python Language
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A lean and efficient Python implementation for microcontrollers and constrained systems.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-2">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/micropython/micropython"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/micropython/micropython</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-3"
+        >
+          <td class="col-num">3</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/pypy/pypy" target="_blank" rel="noopener"
+              >pypy</a
+            >
+            <span class="mobile-cat"
+              >Python Language</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/implementations/"
+              >Implementations</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/python-language/"
+            >
+              Python Language
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A very fast and compliant implementation of the Python language.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-3">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/pypy/pypy"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/pypy/pypy</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-4"
+        >
+          <td class="col-num">4</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/cython/cython" target="_blank" rel="noopener"
+              >Cython</a
+            >
+            <span class="mobile-cat"
+              >Python Language</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/implementations/"
+              >Implementations</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/python-language/"
+            >
+              Python Language
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Optimizing static compiler for Python.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-4">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/cython/cython"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/cython/cython</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-5"
+        >
+          <td class="col-num">5</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/pyodide/pyodide" target="_blank" rel="noopener"
+              >pyodide</a
+            >
+            <span class="mobile-cat"
+              >Python Language</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/implementations/"
+              >Implementations</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/python-language/"
+            >
+              Python Language
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Python distribution for the browser and Node.js based on WebAssembly.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-5">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/pyodide/pyodide"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/pyodide/pyodide</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="built-in-classes-enhancement">
+<a href="/categories/built-in-classes-enhancement/">Built-in Classes Enhancement</a>              <span class="group-count">5 projects</span>
+            </h2>
+            <div class="group-lead"><p>Python's built-in dataclasses write a class's boilerplate methods for you. When fields need validators or converters, attrs is the dataclass alternative to use.</p>
+</div>
+          </th>
+        </tr>
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-6"
+        >
+          <td class="col-num">6</td>
+          <td class="col-name">
+            <a class="project-link" href="https://docs.python.org/3/library/dataclasses.html" target="_blank" rel="noopener"
+              >dataclasses</a
+            >
+            <span class="mobile-cat"
+              >Built-in Classes Enhancement</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Stdlib</span>          </td>
+          <td class="col-stars">
+<span class="source-badge"
+              >Stdlib</span
+            >          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/built-in-classes-enhancement/#class-boilerplate">
+              Class Boilerplate
+            </a>
+            <a
+              class="tag"
+              href="/categories/built-in-classes-enhancement/"
+              >Built-in Classes Enhancement</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/python-language/"
+            >
+              Python Language
+            </a>
+            <a
+              class="tag tag-source"
+              href="/categories/built-in/"
+            >
+              Stdlib
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">(Python standard library) Adds generated special methods such as <code>__init__()</code> and <code>__repr__()</code> to your classes.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-6">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://docs.python.org/3/library/dataclasses.html"
+                  target="_blank"
+                  rel="noopener"
+                  >docs.python.org/3/library/dataclasses.html</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-7"
+        >
+          <td class="col-num">7</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/python-attrs/attrs" target="_blank" rel="noopener"
+              >attrs</a
+            >
+            <span class="mobile-cat"
+              >Built-in Classes Enhancement</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/built-in-classes-enhancement/#class-boilerplate">
+              Class Boilerplate
+            </a>
+            <a
+              class="tag"
+              href="/categories/built-in-classes-enhancement/"
+              >Built-in Classes Enhancement</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/python-language/"
+            >
+              Python Language
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Writes <code>__init__</code>, <code>__eq__</code>, <code>__repr__</code>, and other boilerplate methods for your classes.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-7">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/python-attrs/attrs"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/python-attrs/attrs</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-8"
+        >
+          <td class="col-num">8</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/cdgriffith/Box" target="_blank" rel="noopener"
+              >python-box</a
+            >
+            <span class="mobile-cat"
+              >Built-in Classes Enhancement</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/built-in-classes-enhancement/#mappings">
+              Mappings
+            </a>
+            <a
+              class="tag"
+              href="/categories/built-in-classes-enhancement/"
+              >Built-in Classes Enhancement</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/python-language/"
+            >
+              Python Language
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Python dictionaries with advanced dot-notation access.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-8">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/cdgriffith/Box"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/cdgriffith/Box</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-9"
+        >
+          <td class="col-num">9</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/jab/bidict" target="_blank" rel="noopener"
+              >bidict</a
+            >
+            <span class="mobile-cat"
+              >Built-in Classes Enhancement</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/built-in-classes-enhancement/#mappings">
+              Mappings
+            </a>
+            <a
+              class="tag"
+              href="/categories/built-in-classes-enhancement/"
+              >Built-in Classes Enhancement</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/python-language/"
+            >
+              Python Language
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Efficient, Pythonic bidirectional map data structures.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-9">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/jab/bidict"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/jab/bidict</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-10"
+        >
+          <td class="col-num">10</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/aminalaee/uuid-utils" target="_blank" rel="noopener"
+              >uuid-utils</a
+            >
+            <span class="mobile-cat"
+              >Built-in Classes Enhancement</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/built-in-classes-enhancement/#uuid">
+              UUID
+            </a>
+            <a
+              class="tag"
+              href="/categories/built-in-classes-enhancement/"
+              >Built-in Classes Enhancement</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/python-language/"
+            >
+              Python Language
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A fast, Rust-backed drop-in replacement for Python&#39;s built-in <code>uuid</code> module.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-10">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/aminalaee/uuid-utils"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/aminalaee/uuid-utils</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="functional-programming">
+<a href="/categories/functional-programming/">Functional Programming</a>              <span class="group-count">5 projects</span>
+            </h2>
+            <div class="group-lead"><p>Past the built-in functools, pick more-itertools for iterator tools, toolz for curried pipelines, funcy for decorators like retry, and returns for typed errors.</p>
+</div>
+          </th>
+        </tr>
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-11"
+        >
+          <td class="col-num">11</td>
+          <td class="col-name">
+            <a class="project-link" href="https://docs.python.org/3/library/functools.html" target="_blank" rel="noopener"
+              >functools</a
+            >
+            <span class="mobile-cat"
+              >Python Language</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Stdlib</span>          </td>
+          <td class="col-stars">
+<span class="source-badge"
+              >Stdlib</span
+            >          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/functional-programming/"
+              >Functional Programming</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/python-language/"
+            >
+              Python Language
+            </a>
+            <a
+              class="tag tag-source"
+              href="/categories/built-in/"
+            >
+              Stdlib
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">(Python standard library) Higher-order functions and operations on callable objects.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-11">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://docs.python.org/3/library/functools.html"
+                  target="_blank"
+                  rel="noopener"
+                  >docs.python.org/3/library/functools.html</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-12"
+        >
+          <td class="col-num">12</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/more-itertools/more-itertools" target="_blank" rel="noopener"
+              >more-itertools</a
+            >
+            <span class="mobile-cat"
+              >Python Language</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/functional-programming/"
+              >Functional Programming</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/python-language/"
+            >
+              Python Language
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">More routines for operating on iterables, beyond <code>itertools</code>.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-12">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/more-itertools/more-itertools"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/more-itertools/more-itertools</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-13"
+        >
+          <td class="col-num">13</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/pytoolz/toolz" target="_blank" rel="noopener"
+              >toolz</a
+            >
+            <span class="mobile-cat"
+              >Python Language</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/functional-programming/"
+              >Functional Programming</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/python-language/"
+            >
+              Python Language
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A collection of functional utilities for iterators, functions, and dictionaries. Also available as <a href="https://github.com/pytoolz/cytoolz" target="_blank" rel="noopener">cytoolz</a> for Cython-accelerated performance.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-13">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/pytoolz/toolz"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/pytoolz/toolz</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-14"
+        >
+          <td class="col-num">14</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/Suor/funcy" target="_blank" rel="noopener"
+              >funcy</a
+            >
+            <span class="mobile-cat"
+              >Python Language</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/functional-programming/"
+              >Functional Programming</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/python-language/"
+            >
+              Python Language
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Fancy and practical functional tools.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-14">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/Suor/funcy"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/Suor/funcy</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-15"
+        >
+          <td class="col-num">15</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/dry-python/returns" target="_blank" rel="noopener"
+              >returns</a
+            >
+            <span class="mobile-cat"
+              >Python Language</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/functional-programming/"
+              >Functional Programming</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/python-language/"
+            >
+              Python Language
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A set of type-safe monads, transformers, and composition utilities.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-15">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/dry-python/returns"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/dry-python/returns</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="asynchronous-programming">
+<a href="/categories/asynchronous-programming/">Asynchronous Programming</a>              <span class="group-count">8 projects</span>
+            </h2>
+            <div class="group-lead"><p>Use asyncio for I/O-bound work. concurrent.futures runs CPU-bound work in processes, and libraries with no async support in threads.</p>
+</div>
+          </th>
+        </tr>
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-16"
+        >
+          <td class="col-num">16</td>
+          <td class="col-name">
+            <a class="project-link" href="https://docs.python.org/3/library/asyncio.html" target="_blank" rel="noopener"
+              >asyncio</a
+            >
+            <span class="mobile-cat"
+              >Asynchronous Programming</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Stdlib</span>          </td>
+          <td class="col-stars">
+<span class="source-badge"
+              >Stdlib</span
+            >          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/asynchronous-programming/#async-io">
+              Async I/O
+            </a>
+            <a
+              class="tag"
+              href="/categories/asynchronous-programming/"
+              >Asynchronous Programming</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/python-language/"
+            >
+              Python Language
+            </a>
+            <a
+              class="tag tag-source"
+              href="/categories/built-in/"
+            >
+              Stdlib
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">(Python standard library) Asynchronous I/O, event loop, coroutines and tasks.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-16">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-also-see">
+                Also see: <a
+                  href="https://github.com/timofurrer/awesome-asyncio"
+                  target="_blank"
+                  rel="noopener"
+                  >awesome-asyncio</a
+                >              </div>
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://docs.python.org/3/library/asyncio.html"
+                  target="_blank"
+                  rel="noopener"
+                  >docs.python.org/3/library/asyncio.html</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-17"
+        >
+          <td class="col-num">17</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/agronholm/anyio" target="_blank" rel="noopener"
+              >anyio</a
+            >
+            <span class="mobile-cat"
+              >Asynchronous Programming</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/asynchronous-programming/#async-io">
+              Async I/O
+            </a>
+            <a
+              class="tag"
+              href="/categories/asynchronous-programming/"
+              >Asynchronous Programming</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/python-language/"
+            >
+              Python Language
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A high-level async concurrency and networking framework that works on top of asyncio or trio.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-17">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/agronholm/anyio"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/agronholm/anyio</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-18"
+        >
+          <td class="col-num">18</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/MagicStack/uvloop" target="_blank" rel="noopener"
+              >uvloop</a
+            >
+            <span class="mobile-cat"
+              >Asynchronous Programming</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/asynchronous-programming/#async-io">
+              Async I/O
+            </a>
+            <a
+              class="tag"
+              href="/categories/asynchronous-programming/"
+              >Asynchronous Programming</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/python-language/"
+            >
+              Python Language
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Ultra-fast asyncio event loop.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-18">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/MagicStack/uvloop"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/MagicStack/uvloop</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-19"
+        >
+          <td class="col-num">19</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/python-trio/trio" target="_blank" rel="noopener"
+              >trio</a
+            >
+            <span class="mobile-cat"
+              >Asynchronous Programming</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/asynchronous-programming/#async-io">
+              Async I/O
+            </a>
+            <a
+              class="tag"
+              href="/categories/asynchronous-programming/"
+              >Asynchronous Programming</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/python-language/"
+            >
+              Python Language
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A friendly library for async concurrency and I/O.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-19">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/python-trio/trio"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/python-trio/trio</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-20"
+        >
+          <td class="col-num">20</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/gevent/gevent" target="_blank" rel="noopener"
+              >gevent</a
+            >
+            <span class="mobile-cat"
+              >Asynchronous Programming</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/asynchronous-programming/#async-io">
+              Async I/O
+            </a>
+            <a
+              class="tag"
+              href="/categories/asynchronous-programming/"
+              >Asynchronous Programming</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/python-language/"
+            >
+              Python Language
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A coroutine-based Python networking library that uses <a href="https://github.com/python-greenlet/greenlet" target="_blank" rel="noopener">greenlet</a>.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-20">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/gevent/gevent"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/gevent/gevent</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-21"
+        >
+          <td class="col-num">21</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/twisted/twisted" target="_blank" rel="noopener"
+              >Twisted</a
+            >
+            <span class="mobile-cat"
+              >Asynchronous Programming</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/asynchronous-programming/#async-io">
+              Async I/O
+            </a>
+            <a
+              class="tag"
+              href="/categories/asynchronous-programming/"
+              >Asynchronous Programming</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/python-language/"
+            >
+              Python Language
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">An event-driven networking engine.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-21">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/twisted/twisted"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/twisted/twisted</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-22"
+        >
+          <td class="col-num">22</td>
+          <td class="col-name">
+            <a class="project-link" href="https://docs.python.org/3/library/concurrent.futures.html" target="_blank" rel="noopener"
+              >concurrent.futures</a
+            >
+            <span class="mobile-cat"
+              >Asynchronous Programming</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Stdlib</span>          </td>
+          <td class="col-stars">
+<span class="source-badge"
+              >Stdlib</span
+            >          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/asynchronous-programming/#parallelism">
+              Parallelism
+            </a>
+            <a
+              class="tag"
+              href="/categories/asynchronous-programming/"
+              >Asynchronous Programming</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/python-language/"
+            >
+              Python Language
+            </a>
+            <a
+              class="tag tag-source"
+              href="/categories/built-in/"
+            >
+              Stdlib
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">(Python standard library) High-level asynchronous execution of callables.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-22">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://docs.python.org/3/library/concurrent.futures.html"
+                  target="_blank"
+                  rel="noopener"
+                  >docs.python.org/3/library/concurrent.futures.html</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-23"
+        >
+          <td class="col-num">23</td>
+          <td class="col-name">
+            <a class="project-link" href="https://docs.python.org/3/library/multiprocessing.html" target="_blank" rel="noopener"
+              >multiprocessing</a
+            >
+            <span class="mobile-cat"
+              >Asynchronous Programming</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Stdlib</span>          </td>
+          <td class="col-stars">
+<span class="source-badge"
+              >Stdlib</span
+            >          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/asynchronous-programming/#parallelism">
+              Parallelism
+            </a>
+            <a
+              class="tag"
+              href="/categories/asynchronous-programming/"
+              >Asynchronous Programming</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/python-language/"
+            >
+              Python Language
+            </a>
+            <a
+              class="tag tag-source"
+              href="/categories/built-in/"
+            >
+              Stdlib
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">(Python standard library) Process-based parallelism.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-23">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://docs.python.org/3/library/multiprocessing.html"
+                  target="_blank"
+                  rel="noopener"
+                  >docs.python.org/3/library/multiprocessing.html</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="date-and-time">
+<a href="/categories/date-and-time/">Date and Time</a>              <span class="group-count">5 projects</span>
+            </h2>
+            <div class="group-lead"><p>Keep Python's datetime, and add zoneinfo for time zones and dateutil to parse date strings. For DST-safe types that replace datetime, use whenever.</p>
+</div>
+          </th>
+        </tr>
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-24"
+        >
+          <td class="col-num">24</td>
+          <td class="col-name">
+            <a class="project-link" href="https://docs.python.org/3/library/zoneinfo.html" target="_blank" rel="noopener"
+              >zoneinfo</a
+            >
+            <span class="mobile-cat"
+              >Python Language</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Stdlib</span>          </td>
+          <td class="col-stars">
+<span class="source-badge"
+              >Stdlib</span
+            >          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/date-and-time/"
+              >Date and Time</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/python-language/"
+            >
+              Python Language
+            </a>
+            <a
+              class="tag tag-source"
+              href="/categories/built-in/"
+            >
+              Stdlib
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">(Python standard library) IANA time zone support. Brings the <a href="https://en.wikipedia.org/wiki/Tz_database" target="_blank" rel="noopener">tz database</a> into Python.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-24">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://docs.python.org/3/library/zoneinfo.html"
+                  target="_blank"
+                  rel="noopener"
+                  >docs.python.org/3/library/zoneinfo.html</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-25"
+        >
+          <td class="col-num">25</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/dateutil/dateutil" target="_blank" rel="noopener"
+              >python-dateutil</a
+            >
+            <span class="mobile-cat"
+              >Python Language</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/date-and-time/"
+              >Date and Time</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/python-language/"
+            >
+              Python Language
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Extensions to the standard Python <a href="https://docs.python.org/3/library/datetime.html" target="_blank" rel="noopener">datetime</a> module.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-25">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/dateutil/dateutil"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/dateutil/dateutil</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-26"
+        >
+          <td class="col-num">26</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/scrapinghub/dateparser" target="_blank" rel="noopener"
+              >dateparser</a
+            >
+            <span class="mobile-cat"
+              >Python Language</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/date-and-time/"
+              >Date and Time</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/python-language/"
+            >
+              Python Language
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A Python parser for human-readable dates in over 200 language locales.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-26">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/scrapinghub/dateparser"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/scrapinghub/dateparser</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-27"
+        >
+          <td class="col-num">27</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/python-pendulum/pendulum" target="_blank" rel="noopener"
+              >pendulum</a
+            >
+            <span class="mobile-cat"
+              >Python Language</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/date-and-time/"
+              >Date and Time</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/python-language/"
+            >
+              Python Language
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Python datetimes made easy.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-27">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/python-pendulum/pendulum"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/python-pendulum/pendulum</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-28"
+        >
+          <td class="col-num">28</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/ariebovenberg/whenever" target="_blank" rel="noopener"
+              >whenever</a
+            >
+            <span class="mobile-cat"
+              >Python Language</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/date-and-time/"
+              >Date and Time</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/python-language/"
+            >
+              Python Language
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A modern datetime library, type-safe and DST-safe, in Rust or pure Python.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-28">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/ariebovenberg/whenever"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/ariebovenberg/whenever</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+
+      </tbody>
+    </table>
+  </div>
+
+  <div class="no-results" hidden data-nosnippet>
+    <p>No projects match your search.</p>
+    <p class="no-results-hint">
+      Try a broader term, or
+      <button class="no-results-clear">browse all projects</button>.
+    </p>
+  </div>
+</section>
+
+
+<section class="final-cta" data-nosnippet>
+  <div class="section-shell">
+    <p class="section-label">Contribute</p>
+    <h2>Know a project that belongs here?</h2>
+    <p>Tell us what it does and why it stands out.</p>
+    <div class="final-cta-actions">
+      <a
+        href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+        class="hero-action hero-action-primary"
+        target="_blank"
+        rel="noopener"
+        >Submit a project</a
+      >
+      <a
+        href="https://github.com/vinta/awesome-python"
+        class="hero-action hero-action-secondary"
+        target="_blank"
+        rel="noopener"
+        >Star the repository</a
+      >
+    </div>
+  </div>
+</section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-left">
+        <a href="/" class="footer-brand">Awesome Python</a>
+        <span class="footer-sep">/</span>
+        <a href="/sponsorship/">Sponsorship</a>
+      </div>
+      <div class="footer-links">
+        <span
+          >Made by
+          <a href="https://vinta.ws/" target="_blank" rel="noopener"
+            >Vinta</a
+          ></span
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://github.com/vinta" target="_blank" rel="noopener"
+          >GitHub</a
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://x.com/vinta" target="_blank" rel="noopener"
+          >X (Twitter)</a
+        >
+      </div>
+    </footer>
+
+    <script src="/static/main.js?v=6b343226c7aa"></script>
+  </body>
+</html>

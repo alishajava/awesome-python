@@ -1,0 +1,1358 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Python DevOps Tools - Awesome Python</title>
+    <meta name="description" content="Configure servers with Ansible&#39;s YAML playbooks, or with pyinfra if you&#39;d rather write Python. Fabric just runs your deploy commands over SSH." />
+    <link rel="canonical" href="https://awesome-python.com/categories/devops-tools/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Python DevOps Tools - Awesome Python" />
+    <meta property="og:description" content="Configure servers with Ansible&#39;s YAML playbooks, or with pyinfra if you&#39;d rather write Python. Fabric just runs your deploy commands over SSH." />
+    <meta property="og:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta property="og:url" content="https://awesome-python.com/categories/devops-tools/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Python DevOps Tools - Awesome Python" />
+    <meta name="twitter:description" content="Configure servers with Ansible&#39;s YAML playbooks, or with pyinfra if you&#39;d rather write Python. Fabric just runs your deploy commands over SSH." />
+    <meta name="twitter:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta name="theme-color" content="#1c1410" />
+    <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="/static/fonts/cormorant-garamond-600-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/static/fonts/manrope-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/static/style.css?v=5715775221a9" />
+    <script>
+      // Local previews must not report to the production property.
+      if (["localhost", "127.0.0.1"].includes(location.hostname)) {
+        window["ga-disable-G-0LMLYE0HER"] = true;
+      }
+    </script>
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-0LMLYE0HER"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-0LMLYE0HER");
+    </script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://awesome-python.com/#website", "@type": "WebSite", "inLanguage": "en", "name": "Awesome Python", "sameAs": "https://github.com/vinta/awesome-python", "url": "https://awesome-python.com/"}, {"@id": "https://awesome-python.com/categories/devops-tools/", "@type": "CollectionPage", "description": "Configure servers with Ansible\u0027s YAML playbooks, or with pyinfra if you\u0027d rather write Python. Fabric just runs your deploy commands over SSH.", "inLanguage": "en", "isPartOf": {"@id": "https://awesome-python.com/#website", "@type": "WebSite"}, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "name": "boto3", "position": 1, "url": "https://github.com/boto/boto3"}, {"@type": "ListItem", "name": "awscli", "position": 2, "url": "https://github.com/aws/aws-cli"}, {"@type": "ListItem", "name": "azure-sdk-for-python", "position": 3, "url": "https://github.com/Azure/azure-sdk-for-python"}, {"@type": "ListItem", "name": "google-cloud-python", "position": 4, "url": "https://github.com/googleapis/google-cloud-python"}, {"@type": "ListItem", "name": "ansible", "position": 5, "url": "https://github.com/ansible/ansible"}, {"@type": "ListItem", "name": "cloud-init", "position": 6, "url": "https://github.com/canonical/cloud-init"}, {"@type": "ListItem", "name": "pyinfra", "position": 7, "url": "https://github.com/pyinfra-dev/pyinfra"}, {"@type": "ListItem", "name": "salt", "position": 8, "url": "https://github.com/saltstack/salt"}, {"@type": "ListItem", "name": "fabric", "position": 9, "url": "https://github.com/fabric/fabric"}, {"@type": "ListItem", "name": "chalice", "position": 10, "url": "https://github.com/aws/chalice"}, {"@type": "ListItem", "name": "psutil", "position": 11, "url": "https://github.com/giampaolo/psutil"}, {"@type": "ListItem", "name": "sentry-sdk", "position": 12, "url": "https://github.com/getsentry/sentry-python"}, {"@type": "ListItem", "name": "supervisor", "position": 13, "url": "https://github.com/Supervisor/supervisor"}, {"@type": "ListItem", "name": "flower", "position": 14, "url": "https://github.com/mher/flower"}, {"@type": "ListItem", "name": "sh", "position": 15, "url": "https://github.com/amoffat/sh"}, {"@type": "ListItem", "name": "borgbackup", "position": 16, "url": "https://github.com/borgbackup/borg"}], "numberOfItems": 16}, "name": "Python DevOps Tools", "url": "https://awesome-python.com/categories/devops-tools/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://awesome-python.com/", "name": "Awesome Python", "position": 1}, {"@type": "ListItem", "item": "https://awesome-python.com/categories/devops-tools/", "name": "DevOps Tools", "position": 2}]}]}</script>
+  </head>
+  <body>
+    <a href="#content" class="skip-link">Skip to content</a>
+
+<header class="category-hero">
+  <div class="hero-noise" aria-hidden="true"></div>
+
+  <div class="category-hero-shell">
+    <nav class="hero-topbar category-topbar" aria-label="Site">
+      <a href="/" class="hero-brand-mini">Awesome Python</a>
+      <div class="hero-topbar-actions">
+        <a href="/#library-index" class="hero-topbar-link">All projects</a>
+        <a
+          href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+          class="hero-topbar-link"
+          target="_blank"
+          rel="noopener"
+          >Submit a project</a
+        >
+        <a href="/sponsorship/" class="hero-topbar-link hero-topbar-link-strong">Sponsorship</a>
+      </div>
+    </nav>
+
+    <div class="category-hero-copy">
+      <h1>DevOps Tools</h1>
+      <div class="category-intro"><p>Configure servers with Ansible's YAML playbooks, or with pyinfra if you'd rather write Python. Fabric just runs your deploy commands over SSH.</p>
+<p>How to choose:</p>
+<ul>
+<li>Server setup in YAML, with ready-made modules for many devices: <a href="#entry-ansible">ansible</a></li>
+<li>Server setup written in Python, on hosts with only a shell: <a href="#entry-pyinfra">pyinfra</a></li>
+<li>Deploy steps and one-off commands over SSH, as Python functions: <a href="#entry-fabric">fabric</a></li>
+<li>Your cloud from Python code: <a href="#entry-boto3">boto3</a>, <a href="#entry-azure-sdk-for-python">azure-sdk-for-python</a>, or <a href="#entry-google-cloud-python">google-cloud-python</a></li>
+<li>AWS from the terminal and shell scripts: <a href="#entry-awscli">awscli</a></li>
+<li>A new cloud instance, set up on its first boot: <a href="#entry-cloud-init">cloud-init</a></li>
+<li>Servers that respond to events on their own: <a href="#entry-salt">salt</a></li>
+<li>A serverless app on AWS Lambda: <a href="#entry-chalice">chalice</a></li>
+<li>Process and system stats on any major OS: <a href="#entry-psutil">psutil</a></li>
+<li>Errors and crashes from production, reported to Sentry: <a href="#entry-sentry-sdk">sentry-sdk</a></li>
+<li>Unix processes kept running, or commands called as functions: <a href="#entry-supervisor">supervisor</a>, <a href="#entry-sh">sh</a></li>
+<li>Celery workers and tasks, watched in a browser: <a href="#entry-flower">flower</a></li>
+<li>Encrypted, deduplicated backups, local or over SSH: <a href="#entry-borgbackup">borgbackup</a></li>
+</ul>
+</div>
+      <nav class="jump-links" aria-label="On this page">
+        <a class="jump-link" href="#cloud-providers">Cloud Providers</a>
+        <a class="jump-link" href="#configuration-management">Configuration Management</a>
+        <a class="jump-link" href="#deployment">Deployment</a>
+        <a class="jump-link" href="#monitoring-and-processes">Monitoring and Processes</a>
+        <a class="jump-link" href="#backup">Backup</a>
+        <a class="jump-link" href="#guide">DevOps Tools guide</a>
+      </nav>
+    </div>
+
+  </div>
+</header>
+    <main id="content">
+      <noscript
+        ><div class="noscript-msg" data-nosnippet>
+          Search, sorting, and row details need JavaScript. The full list is also on
+          <a href="https://github.com/vinta/awesome-python">GitHub</a>.
+        </div></noscript
+      >
+<section class="sponsor-band" aria-labelledby="sponsor-heading" data-nosnippet>
+  <div class="section-shell sponsor-shell">
+    <header class="sponsor-meta">
+      <p class="section-label" id="sponsor-heading">Sponsors</p>
+      <a class="sponsor-become" href="/sponsorship/"> Become a sponsor </a>
+    </header>
+    <ul class="sponsor-list">
+      <li class="sponsor">
+        <a
+          class="sponsor-link"
+          href="https://ipulseai.com?utm_source=awesome-python&amp;utm_medium=sponsorship&amp;utm_campaign=sponsor&amp;utm_content=website"
+          target="_blank"
+          rel="sponsored noopener"
+        >
+          <span class="sponsor-name">iPulse AI</span>
+        </a>
+        <p class="sponsor-desc">Open Agentic Investment Research Platform. Inspect deep multi-agent market forecasts and stock picks.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="results-section" id="library-index">
+  <div class="results-intro section-shell" data-nosnippet>
+    <p class="order-note">
+Listed in editorial order, grouped by use case.      <strong>Click a column header</strong> to re-sort the whole list.
+    </p>
+    <p class="results-note">
+Press <kbd>/</kbd> to search. Tags open their category. Click a row for
+      details.
+    </p>
+  </div>
+
+  <div class="controls section-shell" data-nosnippet>
+    <h2 class="sr-only">Search and filter</h2>
+    <div class="search-wrap">
+      <svg
+        class="search-icon"
+        aria-hidden="true"
+        width="16"
+        height="16"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <circle cx="11" cy="11" r="8" />
+        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+      </svg>
+      <input
+        type="search"
+        class="search"
+        placeholder="Search 16 projects in DevOps Tools…"
+        data-short-placeholder="Search 16 projects…"
+        aria-label="Search projects"
+      />
+    </div>
+  </div>
+
+  <h2 class="sr-only">Results</h2>
+  <div
+    class="table-wrap"
+    tabindex="0"
+    role="region"
+    aria-label="Projects table"
+  >
+    <table class="table" data-default-sort="editorial">
+      <thead>
+        <tr>
+          <th class="col-num"><span class="sr-only">Row number</span></th>
+          <th class="col-name" data-sort="name">
+            <button type="button" class="sort-btn">Project Name</button>
+          </th>
+          <th class="col-downloads" data-sort="downloads">
+            <button type="button" class="sort-btn" title="PyPI downloads, last 30 days">PyPI Downloads</button>
+          </th>
+          <th class="col-stars" data-sort="stars">
+            <button type="button" class="sort-btn">GitHub Stars</button>
+          </th>
+          <th class="col-commit" data-sort="commit-time">
+            <button type="button" class="sort-btn">Last Commit</button>
+          </th>
+          <th class="col-cat">Tags</th>
+          <th class="col-arrow">
+            <button class="back-to-top" aria-label="Back to top">
+              <span class="back-to-top-label">Top</span> &uarr;
+            </button>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="cloud-providers">
+<a href="/categories/devops-tools/cloud-providers/">Cloud Providers</a>              <span class="group-count">4 projects</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-boto3"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-1"
+        >
+          <td class="col-num">1</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/boto/boto3" target="_blank" rel="noopener"
+              >boto3</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >DevOps Tools</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/devops-tools/#cloud-providers">
+              Cloud Providers
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/devops-tools/"
+              >DevOps Tools</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Python interface to Amazon Web Services.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-1">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/boto/boto3"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/boto/boto3</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-awscli"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-2"
+        >
+          <td class="col-num">2</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/aws/aws-cli" target="_blank" rel="noopener"
+              >awscli</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >DevOps Tools</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/devops-tools/#cloud-providers">
+              Cloud Providers
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/devops-tools/"
+              >DevOps Tools</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Universal Command Line Interface for Amazon Web Services; the PyPI package is v1, in maintenance mode, while v2 ships as AWS&#39;s bundled installer.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-2">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/aws/aws-cli"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/aws/aws-cli</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-azure-sdk-for-python"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-3"
+        >
+          <td class="col-num">3</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/Azure/azure-sdk-for-python" target="_blank" rel="noopener"
+              >azure-sdk-for-python</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >DevOps Tools</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Multiple on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/devops-tools/#cloud-providers">
+              Cloud Providers
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/devops-tools/"
+              >DevOps Tools</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Microsoft Azure SDK for Python, published as per-service packages.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-3">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/Azure/azure-sdk-for-python"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/Azure/azure-sdk-for-python</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-google-cloud-python"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-4"
+        >
+          <td class="col-num">4</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/googleapis/google-cloud-python" target="_blank" rel="noopener"
+              >google-cloud-python</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >DevOps Tools</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Multiple on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/devops-tools/#cloud-providers">
+              Cloud Providers
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/devops-tools/"
+              >DevOps Tools</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Google Cloud client libraries for Python, published as per-service packages.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-4">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/googleapis/google-cloud-python"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/googleapis/google-cloud-python</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="configuration-management">
+<a href="/categories/devops-tools/configuration-management/">Configuration Management</a>              <span class="group-count">4 projects</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-ansible"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-5"
+        >
+          <td class="col-num">5</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/ansible/ansible" target="_blank" rel="noopener"
+              >ansible</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >DevOps Tools</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/devops-tools/#configuration-management">
+              Configuration Management
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/devops-tools/"
+              >DevOps Tools</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A radically simple IT automation platform.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-5">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/ansible/ansible"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/ansible/ansible</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-cloud-init"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-6"
+        >
+          <td class="col-num">6</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/canonical/cloud-init" target="_blank" rel="noopener"
+              >cloud-init</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >DevOps Tools</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/devops-tools/#configuration-management">
+              Configuration Management
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/devops-tools/"
+              >DevOps Tools</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A multi-distribution package that handles early initialization of a cloud instance.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-6">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/canonical/cloud-init"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/canonical/cloud-init</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-pyinfra"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-7"
+        >
+          <td class="col-num">7</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/pyinfra-dev/pyinfra" target="_blank" rel="noopener"
+              >pyinfra</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >DevOps Tools</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/devops-tools/#configuration-management">
+              Configuration Management
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/devops-tools/"
+              >DevOps Tools</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Turns Python code into shell commands and runs them on your servers.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-7">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/pyinfra-dev/pyinfra"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/pyinfra-dev/pyinfra</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-salt"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-8"
+        >
+          <td class="col-num">8</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/saltstack/salt" target="_blank" rel="noopener"
+              >salt</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >DevOps Tools</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/devops-tools/#configuration-management">
+              Configuration Management
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/devops-tools/"
+              >DevOps Tools</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Infrastructure automation and management system.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-8">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/saltstack/salt"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/saltstack/salt</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="deployment">
+<a href="/categories/devops-tools/deployment/">Deployment</a>              <span class="group-count">2 projects</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-fabric"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-9"
+        >
+          <td class="col-num">9</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/fabric/fabric" target="_blank" rel="noopener"
+              >fabric</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >DevOps Tools</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/devops-tools/#deployment">
+              Deployment
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/devops-tools/"
+              >DevOps Tools</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A simple, Pythonic tool for remote execution and deployment.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-9">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/fabric/fabric"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/fabric/fabric</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-chalice"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-10"
+        >
+          <td class="col-num">10</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/aws/chalice" target="_blank" rel="noopener"
+              >chalice</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >DevOps Tools</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/devops-tools/#deployment">
+              Deployment
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/devops-tools/"
+              >DevOps Tools</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A Python serverless microframework for AWS.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-10">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/aws/chalice"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/aws/chalice</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="monitoring-and-processes">
+<a href="/categories/devops-tools/monitoring-and-processes/">Monitoring and Processes</a>              <span class="group-count">5 projects</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-psutil"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-11"
+        >
+          <td class="col-num">11</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/giampaolo/psutil" target="_blank" rel="noopener"
+              >psutil</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >DevOps Tools</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/devops-tools/#monitoring-and-processes">
+              Monitoring and Processes
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/devops-tools/"
+              >DevOps Tools</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A cross-platform process and system utilities module.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-11">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/giampaolo/psutil"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/giampaolo/psutil</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-sentry-sdk"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-12"
+        >
+          <td class="col-num">12</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/getsentry/sentry-python" target="_blank" rel="noopener"
+              >sentry-sdk</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >DevOps Tools</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/devops-tools/#monitoring-and-processes">
+              Monitoring and Processes
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/devops-tools/"
+              >DevOps Tools</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Sentry SDK for Python.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-12">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/getsentry/sentry-python"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/getsentry/sentry-python</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-supervisor"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-13"
+        >
+          <td class="col-num">13</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/Supervisor/supervisor" target="_blank" rel="noopener"
+              >supervisor</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >DevOps Tools</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/devops-tools/#monitoring-and-processes">
+              Monitoring and Processes
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/devops-tools/"
+              >DevOps Tools</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Supervisor process control system for UNIX.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-13">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/Supervisor/supervisor"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/Supervisor/supervisor</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-flower"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-14"
+        >
+          <td class="col-num">14</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/mher/flower" target="_blank" rel="noopener"
+              >flower</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >DevOps Tools</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/devops-tools/#monitoring-and-processes">
+              Monitoring and Processes
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/devops-tools/"
+              >DevOps Tools</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A real-time monitor and web admin for Celery task queues.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-14">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/mher/flower"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/mher/flower</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-sh"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-15"
+        >
+          <td class="col-num">15</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/amoffat/sh" target="_blank" rel="noopener"
+              >sh</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >DevOps Tools</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/devops-tools/#monitoring-and-processes">
+              Monitoring and Processes
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/devops-tools/"
+              >DevOps Tools</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A full-fledged subprocess replacement for Python.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-15">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/amoffat/sh"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/amoffat/sh</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="backup">
+<a href="/categories/devops-tools/backup/">Backup</a>              <span class="group-count">1 project</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-borgbackup"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-16"
+        >
+          <td class="col-num">16</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/borgbackup/borg" target="_blank" rel="noopener"
+              >borgbackup</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >DevOps Tools</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/devops-tools/#backup">
+              Backup
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/devops-tools/"
+              >DevOps Tools</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A deduplicating archiver with compression and encryption.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-16">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/borgbackup/borg"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/borgbackup/borg</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+
+      </tbody>
+    </table>
+  </div>
+
+  <div class="no-results" hidden data-nosnippet>
+    <p>No projects match your search.</p>
+    <p class="no-results-hint">
+      Try a broader term, or
+      <button class="no-results-clear">browse all projects</button>.
+    </p>
+  </div>
+</section>
+
+<section class="guide-band" id="guide">
+  <div class="guide-section section-shell">
+    <h2>DevOps Tools guide</h2>
+    <div class="guide-body"><h3>Ansible</h3>
+<p>Pick Ansible to configure servers when you'd rather describe the result in YAML than program it, and want ready-made modules to do it. You <a href="https://docs.ansible.com/projects/ansible/latest/getting_started/introduction.html" target="_blank" rel="noopener">declare the desired state</a> of your machines in a playbook, and when a machine is already in that state, a rerun changes nothing. Ansible connects over SSH with your existing credentials, so there's no agent to install, and the machines it manages <a href="https://docs.ansible.com/projects/ansible/latest/installation_guide/intro_installation.html" target="_blank" rel="noopener">need Python but not Ansible</a>. Its getting-started guide has you install it and <a href="https://docs.ansible.com/projects/ansible/latest/getting_started/get_started_ansible.html" target="_blank" rel="noopener">create a project folder</a> for your inventory and playbooks, which keeps them easy to put under version control.</p>
+<h3>pyinfra</h3>
+<p>Pick pyinfra over Ansible when you'd rather write your server setup as Python code than as YAML. It <a href="https://github.com/pyinfra-dev/pyinfra" target="_blank" rel="noopener">turns Python code into shell commands</a> and runs them over SSH. Target hosts <a href="https://docs.pyinfra.com/en/latest/getting-started.html" target="_blank" rel="noopener">need nothing but the SSH daemon</a>, while Ansible's managed nodes also need Python. Most deploys use its declarative operations, which check what's already on the host and <a href="https://docs.pyinfra.com/en/latest/using-operations.html" target="_blank" rel="noopener">emit only the commands needed</a>, so a rerun changes nothing. A deploy is an <code>inventory.py</code> listing your hosts and a <code>deploy.py</code> of operations, run with <code>pyinfra inventory.py deploy.py</code>.</p>
+<h3>Fabric</h3>
+<p>Pick Fabric to script deploy steps and one-off commands over SSH as plain Python functions. It's a library that <a href="https://www.fabfile.org/" target="_blank" rel="noopener">executes shell commands remotely over SSH</a> and returns each result as a Python object. Fabric runs exactly the commands you write, where Ansible and pyinfra describe the state a server should end up in and are safe to rerun. Start with a <code>Connection</code> to one host, then <a href="https://docs.fabfile.org/en/latest/getting-started.html" target="_blank" rel="noopener">use a <code>Group</code></a> to run the same command on several. The <code>fab</code> command calls your functions as tasks, like <code>fab deploy</code>.</p>
+<h3>Boto3</h3>
+<p>Use Boto3 to call AWS from Python code, and the AWS CLI from the terminal. Boto3 has low-level clients and higher-level resources; start with clients, whose methods map close to 1:1 to service APIs and <a href="https://docs.aws.amazon.com/boto3/latest/guide/clients.html" target="_blank" rel="noopener">support every service operation</a>. Create one with <code>boto3.client()</code> and the name of the service you call.</p>
+<h3>AWS CLI</h3>
+<p>Use the AWS CLI to work with AWS from your terminal. It gives you direct access to the public APIs of AWS services. You can explore what a service does and <a href="https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-welcome.html" target="_blank" rel="noopener">develop shell scripts</a> to manage your resources.</p>
+<h3>Azure SDK for Python</h3>
+<p>Use the Azure SDK for Python to work with Azure from Python. It's not one big package: each service has <a href="https://github.com/Azure/azure-sdk-for-python" target="_blank" rel="noopener">its own set of libraries</a>, and you install only the ones you use. Packages named <code>azure-mgmt-*</code> <a href="https://learn.microsoft.com/en-us/azure/developer/python/sdk/azure-sdk-overview" target="_blank" rel="noopener">create and configure Azure resources</a>, and client libraries named just <code>azure-*</code> <a href="https://learn.microsoft.com/en-us/azure/developer/python/sdk/azure-sdk-install" target="_blank" rel="noopener">connect your app code</a> to resources that already exist. Sign in through the Azure Identity library, since Microsoft <a href="https://learn.microsoft.com/en-us/azure/developer/python/sdk/authentication/overview" target="_blank" rel="noopener">recommends token-based authentication</a> over connection strings or keys. Its <code>DefaultAzureCredential</code> is <a href="https://github.com/Azure/azure-sdk-for-python/blob/main/sdk/identity/azure-identity/README.md" target="_blank" rel="noopener">generally the quickest way</a> to authenticate.</p>
+<h3>Cloud Client Libraries for Python</h3>
+<p>Use Google's Cloud Client Libraries for Python, <a href="https://docs.cloud.google.com/python/docs/reference" target="_blank" rel="noopener">the recommended way</a> to call Google Cloud APIs from code. Each API has its own package, so for Cloud Storage you'd <a href="https://docs.cloud.google.com/python/docs/setup" target="_blank" rel="noopener">install <code>google-cloud-storage</code></a>. Authenticate through Application Default Credentials. On your own machine, <code>gcloud auth application-default login</code> creates them, and your code <a href="https://docs.cloud.google.com/docs/authentication/application-default-credentials" target="_blank" rel="noopener">runs in development or production</a> without changing how it authenticates.</p>
+<h3>cloud-init</h3>
+<p>Use cloud-init to set up a new cloud instance on its first boot. It runs on the instance itself, finds out which cloud it's on, and <a href="https://docs.cloud-init.io/en/latest/explanation/introduction.html" target="_blank" rel="noopener">applies the configuration you supply</a> as user-data when the instance is created. Write it as cloud-config: <a href="https://docs.cloud-init.io/en/latest/explanation/format/cloud-config.html" target="_blank" rel="noopener">YAML whose keys describe the desired instance state</a>, starting with a <code>#cloud-config</code> line. For more complex configuration, cloud-init works with tools like Ansible, and its Ansible module <a href="https://docs.cloud-init.io/en/latest/reference/modules.html" target="_blank" rel="noopener">installs Ansible during boot</a> and runs your playbook repository with ansible-pull.</p>
+<h3>Salt</h3>
+<p>Pick Salt for servers that should react to events on their own: its README describes <a href="https://github.com/saltstack/salt" target="_blank" rel="noopener">self-healing systems</a> that respond to outages and other important events. Its standard setup is a Salt master managing minions, each running the salt-minion service, with an event system between them. Salt SSH and proxy minions can <a href="https://docs.saltproject.io/salt/user-guide/en/latest/topics/overview.html" target="_blank" rel="noopener">manage machines without an agent</a>. Still, Salt's install guide <a href="https://docs.saltproject.io/salt/install-guide/en/latest/topics/overview.html" target="_blank" rel="noopener">recommends the standard installation</a> for most organizations, especially if you're just starting out. Its state files are YAML by default.</p>
+<h3>Chalice</h3>
+<p>Pick Chalice to build a serverless Python app on AWS Lambda. You write routes with <a href="https://aws.github.io/chalice/" target="_blank" rel="noopener">decorators</a>, and Chalice generates your app's policies by scanning your source code. <code>chalice new-project</code> <a href="https://aws.github.io/chalice/quickstart.html" target="_blank" rel="noopener">creates a sample app</a>, and <code>chalice deploy</code> puts it on Lambda behind API Gateway.</p>
+<h3>psutil</h3>
+<p>Use psutil to read CPU, memory, disk, network, and process information from Python on Linux, Windows, macOS, and the BSDs. It's <a href="https://psutil.io/" target="_blank" rel="noopener">useful mainly for</a> system monitoring, profiling, limiting process resources, and managing running processes. Its docs call it <a href="https://psutil.io/alternatives/" target="_blank" rel="noopener">fragile</a> to run <code>ps</code> or <code>top</code> through subprocess and parse their output, since output formats differ across OS versions and locales. psutil reads the same data directly.</p>
+<h3>Sentry Python SDK</h3>
+<p>Use the Sentry Python SDK to report your app's errors and crashes to Sentry. With a Sentry account and project set up, error monitoring <a href="https://docs.sentry.io/platforms/python/" target="_blank" rel="noopener">starts as soon as you call <code>sentry_sdk.init()</code></a>. Call it as early as possible, in your app's entry point.</p>
+<h3>Supervisor</h3>
+<p>Use Supervisor to keep a project's processes running. It <a href="https://supervisord.org/introduction.html" target="_blank" rel="noopener">works on just about everything except Windows</a>. Its supervisord process starts your programs as subprocesses and can restart them when they crash. You set it all up in one INI-style config file. It's <a href="https://supervisord.org/" target="_blank" rel="noopener">not meant to replace init</a> as process ID 1. It controls one project's processes and starts at boot like any other program.</p>
+<h3>sh</h3>
+<p>Pick sh to call programs from Python as if they were functions, in place of subprocess calls: after <code>from sh import git</code>, <code>git(&quot;status&quot;)</code> runs <code>git status</code>. It finds each program by <a href="https://sh.readthedocs.io/en/latest/" target="_blank" rel="noopener">resolving your <code>$PATH</code></a>, much like your shell does. sh only works on Unix-like systems, and Windows isn't supported.</p>
+<h3>Flower</h3>
+<p>Use Flower to watch your Celery workers and tasks in a browser. It's <a href="https://flower.readthedocs.io/en/latest/" target="_blank" rel="noopener">a web app for monitoring and managing Celery clusters</a>, with real-time status of each worker and task, and Celery's docs call it <a href="https://docs.celeryq.dev/en/stable/userguide/monitoring.html" target="_blank" rel="noopener">the recommended monitor</a>. <a href="https://flower.readthedocs.io/en/latest/install.html" target="_blank" rel="noopener">Run it as a Celery subcommand</a> pointed at your app, like <code>celery -A tasks.app flower</code>.</p>
+<h3>BorgBackup</h3>
+<p>Pick BorgBackup for backups to a local disk or to any host you can reach over SSH. It's <a href="https://borgbackup.readthedocs.io/en/stable/" target="_blank" rel="noopener">a deduplicating backup program</a> with optional compression and authenticated encryption. Since only changes are stored, it suits daily backups, and the encryption makes it suitable for targets you don't fully trust. Start by initializing an encrypted repository, as <a href="https://borgbackup.readthedocs.io/en/stable/quickstart.html" target="_blank" rel="noopener">its quickstart</a> shows, and keep a backup of the key: without it, the repository's data is totally inaccessible.</p>
+<h3>Sharing AWS credentials</h3>
+<p>Boto3, the AWS CLI, and Chalice read the same AWS credentials, so a machine <a href="https://aws.github.io/chalice/quickstart.html" target="_blank" rel="noopener">set up for Boto3 or the AWS CLI</a> is ready for Chalice too. Run <code>aws configure</code> to <a href="https://docs.aws.amazon.com/boto3/latest/guide/quickstart.html" target="_blank" rel="noopener">write your credentials file</a>, and keep credentials out of your source code, as <a href="https://docs.aws.amazon.com/boto3/latest/guide/credentials.html" target="_blank" rel="noopener">Boto3's docs advise</a>.</p>
+</div>
+  </div>
+</section>
+
+<section class="final-cta" data-nosnippet>
+  <div class="section-shell">
+    <p class="section-label">Contribute</p>
+    <h2>Know a project that belongs here?</h2>
+    <p>Tell us what it does and why it stands out.</p>
+    <div class="final-cta-actions">
+      <a
+        href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+        class="hero-action hero-action-primary"
+        target="_blank"
+        rel="noopener"
+        >Submit a project</a
+      >
+      <a
+        href="https://github.com/vinta/awesome-python"
+        class="hero-action hero-action-secondary"
+        target="_blank"
+        rel="noopener"
+        >Star the repository</a
+      >
+    </div>
+  </div>
+</section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-left">
+        <a href="/" class="footer-brand">Awesome Python</a>
+        <span class="footer-sep">/</span>
+        <a href="/sponsorship/">Sponsorship</a>
+      </div>
+      <div class="footer-links">
+        <span
+          >Made by
+          <a href="https://vinta.ws/" target="_blank" rel="noopener"
+            >Vinta</a
+          ></span
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://github.com/vinta" target="_blank" rel="noopener"
+          >GitHub</a
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://x.com/vinta" target="_blank" rel="noopener"
+          >X (Twitter)</a
+        >
+      </div>
+    </footer>
+
+    <script src="/static/main.js?v=6b343226c7aa"></script>
+  </body>
+</html>

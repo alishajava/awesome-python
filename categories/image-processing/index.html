@@ -1,0 +1,815 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Python Image Processing Libraries - Awesome Python</title>
+    <meta name="description" content="Pillow makes thumbnails, crops, and format conversions, and scikit-image analyzes images for science. pyvips streams large images instead of loading them whole." />
+    <link rel="canonical" href="https://awesome-python.com/categories/image-processing/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Python Image Processing Libraries - Awesome Python" />
+    <meta property="og:description" content="Pillow makes thumbnails, crops, and format conversions, and scikit-image analyzes images for science. pyvips streams large images instead of loading them whole." />
+    <meta property="og:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta property="og:url" content="https://awesome-python.com/categories/image-processing/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Python Image Processing Libraries - Awesome Python" />
+    <meta name="twitter:description" content="Pillow makes thumbnails, crops, and format conversions, and scikit-image analyzes images for science. pyvips streams large images instead of loading them whole." />
+    <meta name="twitter:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta name="theme-color" content="#1c1410" />
+    <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="/static/fonts/cormorant-garamond-600-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/static/fonts/manrope-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/static/style.css?v=5715775221a9" />
+    <script>
+      // Local previews must not report to the production property.
+      if (["localhost", "127.0.0.1"].includes(location.hostname)) {
+        window["ga-disable-G-0LMLYE0HER"] = true;
+      }
+    </script>
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-0LMLYE0HER"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-0LMLYE0HER");
+    </script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://awesome-python.com/#website", "@type": "WebSite", "inLanguage": "en", "name": "Awesome Python", "sameAs": "https://github.com/vinta/awesome-python", "url": "https://awesome-python.com/"}, {"@id": "https://awesome-python.com/categories/image-processing/", "@type": "CollectionPage", "description": "Pillow makes thumbnails, crops, and format conversions, and scikit-image analyzes images for science. pyvips streams large images instead of loading them whole.", "inLanguage": "en", "isPartOf": {"@id": "https://awesome-python.com/#website", "@type": "WebSite"}, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "name": "pillow", "position": 1, "url": "https://github.com/python-pillow/Pillow"}, {"@type": "ListItem", "name": "scikit-image", "position": 2, "url": "https://github.com/scikit-image/scikit-image"}, {"@type": "ListItem", "name": "rembg", "position": 3, "url": "https://github.com/danielgatis/rembg"}, {"@type": "ListItem", "name": "wand", "position": 4, "url": "https://github.com/emcconville/wand"}, {"@type": "ListItem", "name": "pyvips", "position": 5, "url": "https://github.com/libvips/pyvips"}, {"@type": "ListItem", "name": "qrcode", "position": 6, "url": "https://github.com/lincolnloop/python-qrcode"}, {"@type": "ListItem", "name": "python-barcode", "position": 7, "url": "https://github.com/WhyNotHugo/python-barcode"}, {"@type": "ListItem", "name": "thumbor", "position": 8, "url": "https://github.com/thumbor/thumbor"}], "numberOfItems": 8}, "name": "Python Image Processing Libraries", "url": "https://awesome-python.com/categories/image-processing/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://awesome-python.com/", "name": "Awesome Python", "position": 1}, {"@type": "ListItem", "item": "https://awesome-python.com/categories/image-processing/", "name": "Image Processing", "position": 2}]}]}</script>
+  </head>
+  <body>
+    <a href="#content" class="skip-link">Skip to content</a>
+
+<header class="category-hero">
+  <div class="hero-noise" aria-hidden="true"></div>
+
+  <div class="category-hero-shell">
+    <nav class="hero-topbar category-topbar" aria-label="Site">
+      <a href="/" class="hero-brand-mini">Awesome Python</a>
+      <div class="hero-topbar-actions">
+        <a href="/#library-index" class="hero-topbar-link">All projects</a>
+        <a
+          href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+          class="hero-topbar-link"
+          target="_blank"
+          rel="noopener"
+          >Submit a project</a
+        >
+        <a href="/sponsorship/" class="hero-topbar-link hero-topbar-link-strong">Sponsorship</a>
+      </div>
+    </nav>
+
+    <div class="category-hero-copy">
+      <h1>Image Processing</h1>
+      <div class="category-intro"><p>Pillow makes thumbnails, crops, and format conversions, and scikit-image analyzes images for science. pyvips streams large images instead of loading them whole.</p>
+<p>How to choose:</p>
+<ul>
+<li>Thumbnails, crops, and format conversion: <a href="#entry-pillow">Pillow</a></li>
+<li>Scientific image analysis on NumPy arrays: <a href="#entry-scikit-image">scikit-image</a></li>
+<li>Large images or batch jobs short on memory: <a href="#entry-pyvips">pyvips</a></li>
+<li>Removing photo backgrounds: <a href="#entry-rembg">rembg</a></li>
+<li>ImageMagick from Python: <a href="#entry-wand">Wand</a></li>
+<li>QR codes: <a href="#entry-qrcode">qrcode</a></li>
+<li>Linear barcodes like EAN-13 and Code 128: <a href="#entry-python-barcode">python-barcode</a></li>
+<li>Resizing and cropping on request over HTTP: <a href="#entry-thumbor">thumbor</a></li>
+</ul>
+</div>
+      <nav class="jump-links" aria-label="On this page">
+        <a class="jump-link" href="#general">General</a>
+        <a class="jump-link" href="#barcodes-and-qr-codes">Barcodes and QR Codes</a>
+        <a class="jump-link" href="#image-serving">Image Serving</a>
+        <a class="jump-link" href="#guide">Image Processing guide</a>
+      </nav>
+    </div>
+
+  </div>
+</header>
+    <main id="content">
+      <noscript
+        ><div class="noscript-msg" data-nosnippet>
+          Search, sorting, and row details need JavaScript. The full list is also on
+          <a href="https://github.com/vinta/awesome-python">GitHub</a>.
+        </div></noscript
+      >
+<section class="sponsor-band" aria-labelledby="sponsor-heading" data-nosnippet>
+  <div class="section-shell sponsor-shell">
+    <header class="sponsor-meta">
+      <p class="section-label" id="sponsor-heading">Sponsors</p>
+      <a class="sponsor-become" href="/sponsorship/"> Become a sponsor </a>
+    </header>
+    <ul class="sponsor-list">
+      <li class="sponsor">
+        <a
+          class="sponsor-link"
+          href="https://ipulseai.com?utm_source=awesome-python&amp;utm_medium=sponsorship&amp;utm_campaign=sponsor&amp;utm_content=website"
+          target="_blank"
+          rel="sponsored noopener"
+        >
+          <span class="sponsor-name">iPulse AI</span>
+        </a>
+        <p class="sponsor-desc">Open Agentic Investment Research Platform. Inspect deep multi-agent market forecasts and stock picks.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="results-section" id="library-index">
+  <div class="results-intro section-shell" data-nosnippet>
+    <p class="order-note">
+Listed in editorial order, grouped by use case.      <strong>Click a column header</strong> to re-sort the whole list.
+    </p>
+    <p class="results-note">
+Press <kbd>/</kbd> to search. Tags open their category. Click a row for
+      details.
+    </p>
+  </div>
+
+  <div class="controls section-shell" data-nosnippet>
+    <h2 class="sr-only">Search and filter</h2>
+    <div class="search-wrap">
+      <svg
+        class="search-icon"
+        aria-hidden="true"
+        width="16"
+        height="16"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <circle cx="11" cy="11" r="8" />
+        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+      </svg>
+      <input
+        type="search"
+        class="search"
+        placeholder="Search 8 projects in Image Processing…"
+        data-short-placeholder="Search 8 projects…"
+        aria-label="Search projects"
+      />
+    </div>
+  </div>
+
+  <h2 class="sr-only">Results</h2>
+  <div
+    class="table-wrap"
+    tabindex="0"
+    role="region"
+    aria-label="Projects table"
+  >
+    <table class="table" data-default-sort="editorial">
+      <thead>
+        <tr>
+          <th class="col-num"><span class="sr-only">Row number</span></th>
+          <th class="col-name" data-sort="name">
+            <button type="button" class="sort-btn">Project Name</button>
+          </th>
+          <th class="col-downloads" data-sort="downloads">
+            <button type="button" class="sort-btn" title="PyPI downloads, last 30 days">PyPI Downloads</button>
+          </th>
+          <th class="col-stars" data-sort="stars">
+            <button type="button" class="sort-btn">GitHub Stars</button>
+          </th>
+          <th class="col-commit" data-sort="commit-time">
+            <button type="button" class="sort-btn">Last Commit</button>
+          </th>
+          <th class="col-cat">Tags</th>
+          <th class="col-arrow">
+            <button class="back-to-top" aria-label="Back to top">
+              <span class="back-to-top-label">Top</span> &uarr;
+            </button>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="general">
+<a href="/categories/image-processing/general/">General</a>              <span class="group-count">5 projects</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-pillow"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-1"
+        >
+          <td class="col-num">1</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/python-pillow/Pillow" target="_blank" rel="noopener"
+              >pillow</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Image Processing</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/image-processing/#general">
+              General
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/image-processing/"
+              >Image Processing</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/media/"
+            >
+              Media
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Pillow is the friendly <a href="https://pillow.readthedocs.io/en/stable/about.html" target="_blank" rel="noopener">PIL</a> fork.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-1">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/python-pillow/Pillow"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/python-pillow/Pillow</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-scikit-image"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-2"
+        >
+          <td class="col-num">2</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/scikit-image/scikit-image" target="_blank" rel="noopener"
+              >scikit-image</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Image Processing</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/image-processing/#general">
+              General
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/image-processing/"
+              >Image Processing</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/media/"
+            >
+              Media
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A Python library for (scientific) image processing.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-2">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/scikit-image/scikit-image"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/scikit-image/scikit-image</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-rembg"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-3"
+        >
+          <td class="col-num">3</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/danielgatis/rembg" target="_blank" rel="noopener"
+              >rembg</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Image Processing</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/image-processing/#general">
+              General
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/image-processing/"
+              >Image Processing</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/media/"
+            >
+              Media
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A tool to remove image backgrounds.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-3">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/danielgatis/rembg"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/danielgatis/rembg</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-wand"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-4"
+        >
+          <td class="col-num">4</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/emcconville/wand" target="_blank" rel="noopener"
+              >wand</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Image Processing</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/image-processing/#general">
+              General
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/image-processing/"
+              >Image Processing</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/media/"
+            >
+              Media
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Python bindings for <a href="https://imagemagick.org/magick-wand/" target="_blank" rel="noopener">MagickWand</a>, C API for ImageMagick.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-4">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/emcconville/wand"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/emcconville/wand</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-pyvips"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-5"
+        >
+          <td class="col-num">5</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/libvips/pyvips" target="_blank" rel="noopener"
+              >pyvips</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Image Processing</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/image-processing/#general">
+              General
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/image-processing/"
+              >Image Processing</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/media/"
+            >
+              Media
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A binding for libvips, a fast image processing library with low memory needs.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-5">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/libvips/pyvips"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/libvips/pyvips</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="barcodes-and-qr-codes">
+<a href="/categories/image-processing/barcodes-and-qr-codes/">Barcodes and QR Codes</a>              <span class="group-count">2 projects</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-qrcode"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-6"
+        >
+          <td class="col-num">6</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/lincolnloop/python-qrcode" target="_blank" rel="noopener"
+              >qrcode</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Image Processing</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/image-processing/#barcodes-and-qr-codes">
+              Barcodes and QR Codes
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/image-processing/"
+              >Image Processing</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/media/"
+            >
+              Media
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A pure Python QR Code generator.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-6">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/lincolnloop/python-qrcode"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/lincolnloop/python-qrcode</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-python-barcode"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-7"
+        >
+          <td class="col-num">7</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/WhyNotHugo/python-barcode" target="_blank" rel="noopener"
+              >python-barcode</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Image Processing</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/image-processing/#barcodes-and-qr-codes">
+              Barcodes and QR Codes
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/image-processing/"
+              >Image Processing</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/media/"
+            >
+              Media
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Create barcodes in Python with no extra dependencies.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-7">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/WhyNotHugo/python-barcode"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/WhyNotHugo/python-barcode</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="image-serving">
+<a href="/categories/image-processing/image-serving/">Image Serving</a>              <span class="group-count">1 project</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-thumbor"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-8"
+        >
+          <td class="col-num">8</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/thumbor/thumbor" target="_blank" rel="noopener"
+              >thumbor</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Image Processing</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/image-processing/#image-serving">
+              Image Serving
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/image-processing/"
+              >Image Processing</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/media/"
+            >
+              Media
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A smart imaging service. It enables on-demand crop, resizing and flipping of images.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-8">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/thumbor/thumbor"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/thumbor/thumbor</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+
+      </tbody>
+    </table>
+  </div>
+
+  <div class="no-results" hidden data-nosnippet>
+    <p>No projects match your search.</p>
+    <p class="no-results-hint">
+      Try a broader term, or
+      <button class="no-results-clear">browse all projects</button>.
+    </p>
+  </div>
+</section>
+
+<section class="guide-band" id="guide">
+  <div class="guide-section section-shell">
+    <h2>Image Processing guide</h2>
+    <div class="guide-body"><h3>Pillow</h3>
+<p>Start with Pillow for everyday work. Its docs pitch it for batch jobs that <a href="https://pillow.readthedocs.io/en/stable/handbook/overview.html" target="_blank" rel="noopener">create thumbnails and convert between file formats</a>. Move to scikit-image when you need to analyze what an image shows, or to pyvips when images get big enough that memory runs short. Shrink images with <a href="https://pillow.readthedocs.io/en/stable/reference/Image.html#PIL.Image.Image.thumbnail" target="_blank" rel="noopener"><code>thumbnail()</code></a>, which keeps the aspect ratio for you.</p>
+<h3>scikit-image</h3>
+<p>Pick scikit-image when you analyze images for research rather than edit them. The project <a href="https://scikit-image.org/docs/stable/about/values.html" target="_blank" rel="noopener">serves scientific applications over consumer image editing</a>, and works on plain NumPy arrays instead of fancy image objects. Convert between data types with <code>img_as_float()</code> and its siblings, <a href="https://scikit-image.org/docs/stable/user_guide/data_types.html" target="_blank" rel="noopener">never <code>astype()</code></a>, which breaks the value ranges its functions expect.</p>
+<h3>pyvips</h3>
+<p>Pick pyvips when images are large or a batch job runs short of memory. You build a pipeline of operations, and pyvips streams the image through it <a href="https://github.com/libvips/pyvips" target="_blank" rel="noopener">a section at a time</a>, so it doesn't need to keep the whole image in memory. For thumbnails, call <code>pyvips.Image.thumbnail()</code> on the file, which <a href="https://www.libvips.org/API/current/developer-checklist.html#if-you-can-use-vips_thumbnail-not-vips_resize" target="_blank" rel="noopener">loads and resizes in one step</a>.</p>
+<h3>rembg</h3>
+<p>rembg is the one listed tool that removes image backgrounds, and it runs as a command-line tool, a Python library, or an HTTP server. For a batch, <a href="https://github.com/danielgatis/rembg#usage-as-a-library" target="_blank" rel="noopener">create one session with <code>new_session()</code></a> and pass it to every <code>remove()</code> call. Each model's weights carry <a href="https://github.com/danielgatis/rembg#models" target="_blank" rel="noopener">their own license, apart from rembg's</a>, so check it before commercial use.</p>
+<h3>Wand</h3>
+<p>Pick Wand when you want ImageMagick's features from Python through a <a href="https://docs.wand-py.org/en/latest/#why-just-another-binding" target="_blank" rel="noopener">Pythonic, modern interface</a>. Wand only binds to ImageMagick, so <a href="https://docs.wand-py.org/en/latest/guide/install.html" target="_blank" rel="noopener">install ImageMagick on the system</a> as well.</p>
+<h3>qrcode and python-barcode</h3>
+<p>qrcode makes QR codes and python-barcode makes linear barcodes like EAN-13 and Code 128, so pick by the symbol you need. In qrcode, <code>qrcode.make()</code> covers the quick case, and the <a href="https://github.com/lincolnloop/python-qrcode" target="_blank" rel="noopener"><code>QRCode</code> class</a> sets size, border, and error correction. python-barcode's docs <a href="https://python-barcode.readthedocs.io/en/latest/getting-started.html" target="_blank" rel="noopener">recommend SVG</a> unless your target can't show it, since vectors scale better.</p>
+<h3>thumbor</h3>
+<p>Run thumbor when your site needs images resized and cropped on request from a URL, not generated ahead of time. Its <a href="https://thumbor.readthedocs.io/en/latest/" target="_blank" rel="noopener">smart detection</a> finds faces and other important points for better crops. Before going live, <a href="https://thumbor.readthedocs.io/en/latest/security.html" target="_blank" rel="noopener">sign URLs with <code>SECURITY_KEY</code></a> so nobody can tamper with them, and <a href="https://thumbor.readthedocs.io/en/latest/configuration.html#allow-unsafe-url" target="_blank" rel="noopener">turn off <code>ALLOW_UNSAFE_URL</code></a>, which its docs warn opens thumbor to DDoS attacks.</p>
+<h3>Handling uploaded images</h3>
+<p>Treat every uploaded image as untrusted: Pillow's security guide names parsing untrusted image data as Pillow's main attack surface, and puts <a href="https://pillow.readthedocs.io/en/stable/handbook/security.html#recommendations" target="_blank" rel="noopener">sandboxed worker processes</a> first in its recommendations. Wand's docs say to <a href="https://docs.wand-py.org/en/latest/guide/security.html" target="_blank" rel="noopener">never run it inside an HTTP service</a>, only in a background worker. With pyvips, <a href="https://www.libvips.org/API/current/developer-checklist.html#only-enable-the-load-libraries-you-need" target="_blank" rel="noopener">set <code>VIPS_BLOCK_UNTRUSTED</code></a> and stick to the loaders libvips has tested for security.</p>
+</div>
+  </div>
+</section>
+
+<section class="final-cta" data-nosnippet>
+  <div class="section-shell">
+    <p class="section-label">Contribute</p>
+    <h2>Know a project that belongs here?</h2>
+    <p>Tell us what it does and why it stands out.</p>
+    <div class="final-cta-actions">
+      <a
+        href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+        class="hero-action hero-action-primary"
+        target="_blank"
+        rel="noopener"
+        >Submit a project</a
+      >
+      <a
+        href="https://github.com/vinta/awesome-python"
+        class="hero-action hero-action-secondary"
+        target="_blank"
+        rel="noopener"
+        >Star the repository</a
+      >
+    </div>
+  </div>
+</section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-left">
+        <a href="/" class="footer-brand">Awesome Python</a>
+        <span class="footer-sep">/</span>
+        <a href="/sponsorship/">Sponsorship</a>
+      </div>
+      <div class="footer-links">
+        <span
+          >Made by
+          <a href="https://vinta.ws/" target="_blank" rel="noopener"
+            >Vinta</a
+          ></span
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://github.com/vinta" target="_blank" rel="noopener"
+          >GitHub</a
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://x.com/vinta" target="_blank" rel="noopener"
+          >X (Twitter)</a
+        >
+      </div>
+    </footer>
+
+    <script src="/static/main.js?v=6b343226c7aa"></script>
+  </body>
+</html>

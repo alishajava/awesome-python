@@ -1,0 +1,3018 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Python DevOps Libraries - Awesome Python</title>
+    <meta name="description" content="Run Python in production: cloud SDKs and server automation, distributed computing, task queues, messaging, job schedulers, logging, and network automation." />
+    <link rel="canonical" href="https://awesome-python.com/categories/devops/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Python DevOps Libraries - Awesome Python" />
+    <meta property="og:description" content="Run Python in production: cloud SDKs and server automation, distributed computing, task queues, messaging, job schedulers, logging, and network automation." />
+    <meta property="og:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta property="og:url" content="https://awesome-python.com/categories/devops/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Python DevOps Libraries - Awesome Python" />
+    <meta name="twitter:description" content="Run Python in production: cloud SDKs and server automation, distributed computing, task queues, messaging, job schedulers, logging, and network automation." />
+    <meta name="twitter:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta name="theme-color" content="#1c1410" />
+    <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="/static/fonts/cormorant-garamond-600-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/static/fonts/manrope-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/static/style.css?v=5715775221a9" />
+    <script>
+      // Local previews must not report to the production property.
+      if (["localhost", "127.0.0.1"].includes(location.hostname)) {
+        window["ga-disable-G-0LMLYE0HER"] = true;
+      }
+    </script>
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-0LMLYE0HER"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-0LMLYE0HER");
+    </script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://awesome-python.com/#website", "@type": "WebSite", "inLanguage": "en", "name": "Awesome Python", "sameAs": "https://github.com/vinta/awesome-python", "url": "https://awesome-python.com/"}, {"@id": "https://awesome-python.com/categories/devops/", "@type": "CollectionPage", "description": "Run Python in production: cloud SDKs and server automation, distributed computing, task queues, messaging, job schedulers, logging, and network automation.", "inLanguage": "en", "isPartOf": {"@id": "https://awesome-python.com/#website", "@type": "WebSite"}, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "name": "boto3", "position": 1, "url": "https://github.com/boto/boto3"}, {"@type": "ListItem", "name": "awscli", "position": 2, "url": "https://github.com/aws/aws-cli"}, {"@type": "ListItem", "name": "azure-sdk-for-python", "position": 3, "url": "https://github.com/Azure/azure-sdk-for-python"}, {"@type": "ListItem", "name": "google-cloud-python", "position": 4, "url": "https://github.com/googleapis/google-cloud-python"}, {"@type": "ListItem", "name": "ansible", "position": 5, "url": "https://github.com/ansible/ansible"}, {"@type": "ListItem", "name": "cloud-init", "position": 6, "url": "https://github.com/canonical/cloud-init"}, {"@type": "ListItem", "name": "pyinfra", "position": 7, "url": "https://github.com/pyinfra-dev/pyinfra"}, {"@type": "ListItem", "name": "salt", "position": 8, "url": "https://github.com/saltstack/salt"}, {"@type": "ListItem", "name": "fabric", "position": 9, "url": "https://github.com/fabric/fabric"}, {"@type": "ListItem", "name": "chalice", "position": 10, "url": "https://github.com/aws/chalice"}, {"@type": "ListItem", "name": "psutil", "position": 11, "url": "https://github.com/giampaolo/psutil"}, {"@type": "ListItem", "name": "sentry-sdk", "position": 12, "url": "https://github.com/getsentry/sentry-python"}, {"@type": "ListItem", "name": "supervisor", "position": 13, "url": "https://github.com/Supervisor/supervisor"}, {"@type": "ListItem", "name": "flower", "position": 14, "url": "https://github.com/mher/flower"}, {"@type": "ListItem", "name": "sh", "position": 15, "url": "https://github.com/amoffat/sh"}, {"@type": "ListItem", "name": "borgbackup", "position": 16, "url": "https://github.com/borgbackup/borg"}, {"@type": "ListItem", "name": "pyspark", "position": 17, "url": "https://github.com/apache/spark"}, {"@type": "ListItem", "name": "dask", "position": 18, "url": "https://github.com/dask/dask"}, {"@type": "ListItem", "name": "ray", "position": 19, "url": "https://github.com/ray-project/ray"}, {"@type": "ListItem", "name": "joblib", "position": 20, "url": "https://github.com/joblib/joblib"}, {"@type": "ListItem", "name": "mpi4py", "position": 21, "url": "https://github.com/mpi4py/mpi4py"}, {"@type": "ListItem", "name": "celery", "position": 22, "url": "https://github.com/celery/celery"}, {"@type": "ListItem", "name": "rq", "position": 23, "url": "https://github.com/rq/rq"}, {"@type": "ListItem", "name": "dramatiq", "position": 24, "url": "https://github.com/Bogdanp/dramatiq"}, {"@type": "ListItem", "name": "huey", "position": 25, "url": "https://github.com/coleifer/huey"}, {"@type": "ListItem", "name": "taskiq", "position": 26, "url": "https://github.com/taskiq-python/taskiq"}, {"@type": "ListItem", "name": "confluent-kafka", "position": 27, "url": "https://github.com/confluentinc/confluent-kafka-python"}, {"@type": "ListItem", "name": "pika", "position": 28, "url": "https://github.com/pika/pika"}, {"@type": "ListItem", "name": "paho-mqtt", "position": 29, "url": "https://github.com/eclipse-paho/paho.mqtt.python"}, {"@type": "ListItem", "name": "faststream", "position": 30, "url": "https://github.com/ag2ai/faststream"}, {"@type": "ListItem", "name": "apscheduler", "position": 31, "url": "https://github.com/agronholm/apscheduler"}, {"@type": "ListItem", "name": "schedule", "position": 32, "url": "https://github.com/dbader/schedule"}, {"@type": "ListItem", "name": "temporalio", "position": 33, "url": "https://github.com/temporalio/sdk-python"}, {"@type": "ListItem", "name": "dagster", "position": 34, "url": "https://github.com/dagster-io/dagster"}, {"@type": "ListItem", "name": "apache-airflow", "position": 35, "url": "https://github.com/apache/airflow"}, {"@type": "ListItem", "name": "prefect", "position": 36, "url": "https://github.com/PrefectHQ/prefect"}, {"@type": "ListItem", "name": "logging", "position": 37, "url": "https://docs.python.org/3/library/logging.html"}, {"@type": "ListItem", "name": "structlog", "position": 38, "url": "https://github.com/hynek/structlog"}, {"@type": "ListItem", "name": "loguru", "position": 39, "url": "https://github.com/Delgan/loguru"}, {"@type": "ListItem", "name": "logfire", "position": 40, "url": "https://github.com/pydantic/logfire"}, {"@type": "ListItem", "name": "scapy", "position": 41, "url": "https://github.com/secdev/scapy"}, {"@type": "ListItem", "name": "netmiko", "position": 42, "url": "https://github.com/ktbyers/netmiko"}, {"@type": "ListItem", "name": "napalm", "position": 43, "url": "https://github.com/napalm-automation/napalm"}], "numberOfItems": 43}, "name": "Python DevOps Libraries", "url": "https://awesome-python.com/categories/devops/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://awesome-python.com/", "name": "Awesome Python", "position": 1}, {"@type": "ListItem", "item": "https://awesome-python.com/categories/devops/", "name": "DevOps", "position": 2}]}]}</script>
+  </head>
+  <body>
+    <a href="#content" class="skip-link">Skip to content</a>
+
+<header class="category-hero">
+  <div class="hero-noise" aria-hidden="true"></div>
+
+  <div class="category-hero-shell">
+    <nav class="hero-topbar category-topbar" aria-label="Site">
+      <a href="/" class="hero-brand-mini">Awesome Python</a>
+      <div class="hero-topbar-actions">
+        <a href="/#library-index" class="hero-topbar-link">All projects</a>
+        <a
+          href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+          class="hero-topbar-link"
+          target="_blank"
+          rel="noopener"
+          >Submit a project</a
+        >
+        <a href="/sponsorship/" class="hero-topbar-link hero-topbar-link-strong">Sponsorship</a>
+      </div>
+    </nav>
+
+    <div class="category-hero-copy">
+      <h1>DevOps</h1>
+      <div class="category-intro"><p>Run Python in production: cloud SDKs and server automation, distributed computing, task queues, messaging, job schedulers, logging, and network automation.</p>
+</div>
+    </div>
+
+    <nav class="hero-category-nav" aria-labelledby="hero-category-heading">
+      <details class="hero-category-details" open>
+        <summary class="hero-category-meta">
+          <h2 id="hero-category-heading">Browse by category</h2>
+        </summary>
+        <ul class="hero-category-links">
+          <li>
+            <a class="hero-category-link" href="/categories/devops-tools/"
+              >DevOps Tools</a
+            >
+          </li>
+          <li>
+            <a class="hero-category-link" href="/categories/distributed-computing/"
+              >Distributed Computing</a
+            >
+          </li>
+          <li>
+            <a class="hero-category-link" href="/categories/task-queues/"
+              >Task Queues</a
+            >
+          </li>
+          <li>
+            <a class="hero-category-link" href="/categories/messaging/"
+              >Messaging</a
+            >
+          </li>
+          <li>
+            <a class="hero-category-link" href="/categories/job-schedulers/"
+              >Job Schedulers</a
+            >
+          </li>
+          <li>
+            <a class="hero-category-link" href="/categories/logging/"
+              >Logging</a
+            >
+          </li>
+          <li>
+            <a class="hero-category-link" href="/categories/network-virtualization/"
+              >Network Virtualization</a
+            >
+          </li>
+        </ul>
+      </details>
+      <script>
+        // Collapse before first paint on phones, where the open list pushes the table about 1.5 screens down
+        if (matchMedia("(max-width: 680px)").matches) {
+          document.currentScript.previousElementSibling.open = false;
+        }
+      </script>
+    </nav>
+  </div>
+</header>
+    <main id="content">
+      <noscript
+        ><div class="noscript-msg" data-nosnippet>
+          Search, sorting, and row details need JavaScript. The full list is also on
+          <a href="https://github.com/vinta/awesome-python">GitHub</a>.
+        </div></noscript
+      >
+<section class="sponsor-band" aria-labelledby="sponsor-heading" data-nosnippet>
+  <div class="section-shell sponsor-shell">
+    <header class="sponsor-meta">
+      <p class="section-label" id="sponsor-heading">Sponsors</p>
+      <a class="sponsor-become" href="/sponsorship/"> Become a sponsor </a>
+    </header>
+    <ul class="sponsor-list">
+      <li class="sponsor">
+        <a
+          class="sponsor-link"
+          href="https://ipulseai.com?utm_source=awesome-python&amp;utm_medium=sponsorship&amp;utm_campaign=sponsor&amp;utm_content=website"
+          target="_blank"
+          rel="sponsored noopener"
+        >
+          <span class="sponsor-name">iPulse AI</span>
+        </a>
+        <p class="sponsor-desc">Open Agentic Investment Research Platform. Inspect deep multi-agent market forecasts and stock picks.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="results-section" id="library-index">
+  <div class="results-intro section-shell" data-nosnippet>
+    <p class="order-note">
+Listed by section, in editorial order.      <strong>Click a column header</strong> to re-sort the whole list.
+    </p>
+    <p class="results-note">
+Press <kbd>/</kbd> to search. Tags open their category. Click a row for
+      details.
+    </p>
+  </div>
+
+  <div class="controls section-shell" data-nosnippet>
+    <h2 class="sr-only">Search and filter</h2>
+    <div class="search-wrap">
+      <svg
+        class="search-icon"
+        aria-hidden="true"
+        width="16"
+        height="16"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <circle cx="11" cy="11" r="8" />
+        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+      </svg>
+      <input
+        type="search"
+        class="search"
+        placeholder="Search 43 projects in DevOps…"
+        data-short-placeholder="Search 43 projects…"
+        aria-label="Search projects"
+      />
+    </div>
+  </div>
+
+  <h2 class="sr-only">Results</h2>
+  <div
+    class="table-wrap"
+    tabindex="0"
+    role="region"
+    aria-label="Projects table"
+  >
+    <table class="table" data-default-sort="editorial">
+      <thead>
+        <tr>
+          <th class="col-num"><span class="sr-only">Row number</span></th>
+          <th class="col-name" data-sort="name">
+            <button type="button" class="sort-btn">Project Name</button>
+          </th>
+          <th class="col-downloads" data-sort="downloads">
+            <button type="button" class="sort-btn" title="PyPI downloads, last 30 days">PyPI Downloads</button>
+          </th>
+          <th class="col-stars" data-sort="stars">
+            <button type="button" class="sort-btn">GitHub Stars</button>
+          </th>
+          <th class="col-commit" data-sort="commit-time">
+            <button type="button" class="sort-btn">Last Commit</button>
+          </th>
+          <th class="col-cat">Tags</th>
+          <th class="col-arrow">
+            <button class="back-to-top" aria-label="Back to top">
+              <span class="back-to-top-label">Top</span> &uarr;
+            </button>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="devops-tools">
+<a href="/categories/devops-tools/">DevOps Tools</a>              <span class="group-count">16 projects</span>
+            </h2>
+            <div class="group-lead"><p>Configure servers with Ansible's YAML playbooks, or with pyinfra if you'd rather write Python. Fabric just runs your deploy commands over SSH.</p>
+</div>
+          </th>
+        </tr>
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-1"
+        >
+          <td class="col-num">1</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/boto/boto3" target="_blank" rel="noopener"
+              >boto3</a
+            >
+            <span class="mobile-cat"
+              >DevOps Tools</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/devops-tools/#cloud-providers">
+              Cloud Providers
+            </a>
+            <a
+              class="tag"
+              href="/categories/devops-tools/"
+              >DevOps Tools</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Python interface to Amazon Web Services.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-1">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/boto/boto3"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/boto/boto3</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-2"
+        >
+          <td class="col-num">2</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/aws/aws-cli" target="_blank" rel="noopener"
+              >awscli</a
+            >
+            <span class="mobile-cat"
+              >DevOps Tools</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/devops-tools/#cloud-providers">
+              Cloud Providers
+            </a>
+            <a
+              class="tag"
+              href="/categories/devops-tools/"
+              >DevOps Tools</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Universal Command Line Interface for Amazon Web Services; the PyPI package is v1, in maintenance mode, while v2 ships as AWS&#39;s bundled installer.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-2">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/aws/aws-cli"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/aws/aws-cli</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-3"
+        >
+          <td class="col-num">3</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/Azure/azure-sdk-for-python" target="_blank" rel="noopener"
+              >azure-sdk-for-python</a
+            >
+            <span class="mobile-cat"
+              >DevOps Tools</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Multiple on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/devops-tools/#cloud-providers">
+              Cloud Providers
+            </a>
+            <a
+              class="tag"
+              href="/categories/devops-tools/"
+              >DevOps Tools</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Microsoft Azure SDK for Python, published as per-service packages.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-3">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/Azure/azure-sdk-for-python"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/Azure/azure-sdk-for-python</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-4"
+        >
+          <td class="col-num">4</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/googleapis/google-cloud-python" target="_blank" rel="noopener"
+              >google-cloud-python</a
+            >
+            <span class="mobile-cat"
+              >DevOps Tools</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Multiple on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/devops-tools/#cloud-providers">
+              Cloud Providers
+            </a>
+            <a
+              class="tag"
+              href="/categories/devops-tools/"
+              >DevOps Tools</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Google Cloud client libraries for Python, published as per-service packages.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-4">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/googleapis/google-cloud-python"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/googleapis/google-cloud-python</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-5"
+        >
+          <td class="col-num">5</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/ansible/ansible" target="_blank" rel="noopener"
+              >ansible</a
+            >
+            <span class="mobile-cat"
+              >DevOps Tools</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/devops-tools/#configuration-management">
+              Configuration Management
+            </a>
+            <a
+              class="tag"
+              href="/categories/devops-tools/"
+              >DevOps Tools</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A radically simple IT automation platform.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-5">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/ansible/ansible"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/ansible/ansible</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-6"
+        >
+          <td class="col-num">6</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/canonical/cloud-init" target="_blank" rel="noopener"
+              >cloud-init</a
+            >
+            <span class="mobile-cat"
+              >DevOps Tools</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/devops-tools/#configuration-management">
+              Configuration Management
+            </a>
+            <a
+              class="tag"
+              href="/categories/devops-tools/"
+              >DevOps Tools</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A multi-distribution package that handles early initialization of a cloud instance.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-6">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/canonical/cloud-init"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/canonical/cloud-init</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-7"
+        >
+          <td class="col-num">7</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/pyinfra-dev/pyinfra" target="_blank" rel="noopener"
+              >pyinfra</a
+            >
+            <span class="mobile-cat"
+              >DevOps Tools</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/devops-tools/#configuration-management">
+              Configuration Management
+            </a>
+            <a
+              class="tag"
+              href="/categories/devops-tools/"
+              >DevOps Tools</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Turns Python code into shell commands and runs them on your servers.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-7">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/pyinfra-dev/pyinfra"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/pyinfra-dev/pyinfra</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-8"
+        >
+          <td class="col-num">8</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/saltstack/salt" target="_blank" rel="noopener"
+              >salt</a
+            >
+            <span class="mobile-cat"
+              >DevOps Tools</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/devops-tools/#configuration-management">
+              Configuration Management
+            </a>
+            <a
+              class="tag"
+              href="/categories/devops-tools/"
+              >DevOps Tools</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Infrastructure automation and management system.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-8">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/saltstack/salt"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/saltstack/salt</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-9"
+        >
+          <td class="col-num">9</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/fabric/fabric" target="_blank" rel="noopener"
+              >fabric</a
+            >
+            <span class="mobile-cat"
+              >DevOps Tools</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/devops-tools/#deployment">
+              Deployment
+            </a>
+            <a
+              class="tag"
+              href="/categories/devops-tools/"
+              >DevOps Tools</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A simple, Pythonic tool for remote execution and deployment.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-9">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/fabric/fabric"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/fabric/fabric</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-10"
+        >
+          <td class="col-num">10</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/aws/chalice" target="_blank" rel="noopener"
+              >chalice</a
+            >
+            <span class="mobile-cat"
+              >DevOps Tools</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/devops-tools/#deployment">
+              Deployment
+            </a>
+            <a
+              class="tag"
+              href="/categories/devops-tools/"
+              >DevOps Tools</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A Python serverless microframework for AWS.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-10">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/aws/chalice"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/aws/chalice</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-11"
+        >
+          <td class="col-num">11</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/giampaolo/psutil" target="_blank" rel="noopener"
+              >psutil</a
+            >
+            <span class="mobile-cat"
+              >DevOps Tools</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/devops-tools/#monitoring-and-processes">
+              Monitoring and Processes
+            </a>
+            <a
+              class="tag"
+              href="/categories/devops-tools/"
+              >DevOps Tools</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A cross-platform process and system utilities module.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-11">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/giampaolo/psutil"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/giampaolo/psutil</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-12"
+        >
+          <td class="col-num">12</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/getsentry/sentry-python" target="_blank" rel="noopener"
+              >sentry-sdk</a
+            >
+            <span class="mobile-cat"
+              >DevOps Tools</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/devops-tools/#monitoring-and-processes">
+              Monitoring and Processes
+            </a>
+            <a
+              class="tag"
+              href="/categories/devops-tools/"
+              >DevOps Tools</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Sentry SDK for Python.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-12">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/getsentry/sentry-python"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/getsentry/sentry-python</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-13"
+        >
+          <td class="col-num">13</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/Supervisor/supervisor" target="_blank" rel="noopener"
+              >supervisor</a
+            >
+            <span class="mobile-cat"
+              >DevOps Tools</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/devops-tools/#monitoring-and-processes">
+              Monitoring and Processes
+            </a>
+            <a
+              class="tag"
+              href="/categories/devops-tools/"
+              >DevOps Tools</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Supervisor process control system for UNIX.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-13">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/Supervisor/supervisor"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/Supervisor/supervisor</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-14"
+        >
+          <td class="col-num">14</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/mher/flower" target="_blank" rel="noopener"
+              >flower</a
+            >
+            <span class="mobile-cat"
+              >DevOps Tools</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/devops-tools/#monitoring-and-processes">
+              Monitoring and Processes
+            </a>
+            <a
+              class="tag"
+              href="/categories/devops-tools/"
+              >DevOps Tools</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A real-time monitor and web admin for Celery task queues.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-14">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/mher/flower"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/mher/flower</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-15"
+        >
+          <td class="col-num">15</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/amoffat/sh" target="_blank" rel="noopener"
+              >sh</a
+            >
+            <span class="mobile-cat"
+              >DevOps Tools</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/devops-tools/#monitoring-and-processes">
+              Monitoring and Processes
+            </a>
+            <a
+              class="tag"
+              href="/categories/devops-tools/"
+              >DevOps Tools</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A full-fledged subprocess replacement for Python.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-15">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/amoffat/sh"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/amoffat/sh</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-16"
+        >
+          <td class="col-num">16</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/borgbackup/borg" target="_blank" rel="noopener"
+              >borgbackup</a
+            >
+            <span class="mobile-cat"
+              >DevOps Tools</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/devops-tools/#backup">
+              Backup
+            </a>
+            <a
+              class="tag"
+              href="/categories/devops-tools/"
+              >DevOps Tools</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A deduplicating archiver with compression and encryption.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-16">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/borgbackup/borg"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/borgbackup/borg</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="distributed-computing">
+<a href="/categories/distributed-computing/">Distributed Computing</a>              <span class="group-count">5 projects</span>
+            </h2>
+            <div class="group-lead"><p>Run SQL and ETL jobs on PySpark, and scale pandas or NumPy code with Dask. Ray scales ML training and serving, and Python apps built from tasks and actors.</p>
+</div>
+          </th>
+        </tr>
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-17"
+        >
+          <td class="col-num">17</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/apache/spark" target="_blank" rel="noopener"
+              >pyspark</a
+            >
+            <span class="mobile-cat"
+              >DevOps</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/distributed-computing/"
+              >Distributed Computing</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text"><a href="https://spark.apache.org/" target="_blank" rel="noopener">Apache Spark</a> Python API.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-17">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/apache/spark"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/apache/spark</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-18"
+        >
+          <td class="col-num">18</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/dask/dask" target="_blank" rel="noopener"
+              >dask</a
+            >
+            <span class="mobile-cat"
+              >DevOps</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/distributed-computing/"
+              >Distributed Computing</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A flexible parallel computing library for analytic computing.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-18">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/dask/dask"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/dask/dask</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-19"
+        >
+          <td class="col-num">19</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/ray-project/ray" target="_blank" rel="noopener"
+              >ray</a
+            >
+            <span class="mobile-cat"
+              >DevOps</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/distributed-computing/"
+              >Distributed Computing</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A unified framework for scaling AI and Python applications.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-19">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/ray-project/ray"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/ray-project/ray</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-20"
+        >
+          <td class="col-num">20</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/joblib/joblib" target="_blank" rel="noopener"
+              >joblib</a
+            >
+            <span class="mobile-cat"
+              >DevOps</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/distributed-computing/"
+              >Distributed Computing</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Parallel computing and disk-based caching for Python functions.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-20">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/joblib/joblib"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/joblib/joblib</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-21"
+        >
+          <td class="col-num">21</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/mpi4py/mpi4py" target="_blank" rel="noopener"
+              >mpi4py</a
+            >
+            <span class="mobile-cat"
+              >DevOps</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/distributed-computing/"
+              >Distributed Computing</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Python bindings for MPI.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-21">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/mpi4py/mpi4py"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/mpi4py/mpi4py</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="task-queues">
+<a href="/categories/task-queues/">Task Queues</a>              <span class="group-count">5 projects</span>
+            </h2>
+            <div class="group-lead"><p>Pick Celery for a Python task queue with batteries included, RQ for less to learn when you already run Redis, and Taskiq when your code is built on asyncio.</p>
+</div>
+          </th>
+        </tr>
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-22"
+        >
+          <td class="col-num">22</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/celery/celery" target="_blank" rel="noopener"
+              >celery</a
+            >
+            <span class="mobile-cat"
+              >DevOps</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/task-queues/"
+              >Task Queues</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">An asynchronous task queue/job queue based on distributed message passing.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-22">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/celery/celery"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/celery/celery</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-23"
+        >
+          <td class="col-num">23</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/rq/rq" target="_blank" rel="noopener"
+              >rq</a
+            >
+            <span class="mobile-cat"
+              >DevOps</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/task-queues/"
+              >Task Queues</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Simple job queues for Python.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-23">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/rq/rq"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/rq/rq</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-24"
+        >
+          <td class="col-num">24</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/Bogdanp/dramatiq" target="_blank" rel="noopener"
+              >dramatiq</a
+            >
+            <span class="mobile-cat"
+              >DevOps</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/task-queues/"
+              >Task Queues</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A fast and reliable background task processing library for Python 3.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-24">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/Bogdanp/dramatiq"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/Bogdanp/dramatiq</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-25"
+        >
+          <td class="col-num">25</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/coleifer/huey" target="_blank" rel="noopener"
+              >huey</a
+            >
+            <span class="mobile-cat"
+              >DevOps</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/task-queues/"
+              >Task Queues</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A little task queue with multi-process, multi-thread, or greenlet workers.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-25">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/coleifer/huey"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/coleifer/huey</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-26"
+        >
+          <td class="col-num">26</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/taskiq-python/taskiq" target="_blank" rel="noopener"
+              >taskiq</a
+            >
+            <span class="mobile-cat"
+              >DevOps</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/task-queues/"
+              >Task Queues</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Distributed task queue with native asyncio support and pluggable brokers.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-26">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/taskiq-python/taskiq"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/taskiq-python/taskiq</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="messaging">
+<a href="/categories/messaging/">Messaging</a>              <span class="group-count">4 projects</span>
+            </h2>
+            <div class="group-lead"><p>Your broker sets the Python messaging library: confluent-kafka for Kafka, Pika for RabbitMQ, paho-mqtt for MQTT. FastStream builds asyncio services on all 3.</p>
+</div>
+          </th>
+        </tr>
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-27"
+        >
+          <td class="col-num">27</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/confluentinc/confluent-kafka-python" target="_blank" rel="noopener"
+              >confluent-kafka</a
+            >
+            <span class="mobile-cat"
+              >DevOps</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/messaging/"
+              >Messaging</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Confluent&#39;s Python client for Apache Kafka, built on librdkafka.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-27">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/confluentinc/confluent-kafka-python"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/confluentinc/confluent-kafka-python</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-28"
+        >
+          <td class="col-num">28</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/pika/pika" target="_blank" rel="noopener"
+              >pika</a
+            >
+            <span class="mobile-cat"
+              >DevOps</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/messaging/"
+              >Messaging</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Pure-Python RabbitMQ/AMQP 0-9-1 client library.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-28">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/pika/pika"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/pika/pika</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-29"
+        >
+          <td class="col-num">29</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/eclipse-paho/paho.mqtt.python" target="_blank" rel="noopener"
+              >paho-mqtt</a
+            >
+            <span class="mobile-cat"
+              >DevOps</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/messaging/"
+              >Messaging</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">The Eclipse Paho MQTT client for Python.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-29">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/eclipse-paho/paho.mqtt.python"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/eclipse-paho/paho.mqtt.python</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-30"
+        >
+          <td class="col-num">30</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/ag2ai/faststream" target="_blank" rel="noopener"
+              >faststream</a
+            >
+            <span class="mobile-cat"
+              >DevOps</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/messaging/"
+              >Messaging</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A framework for building async services over Kafka, RabbitMQ, NATS, MQTT, and Redis.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-30">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/ag2ai/faststream"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/ag2ai/faststream</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="job-schedulers">
+<a href="/categories/job-schedulers/">Job Schedulers</a>              <span class="group-count">6 projects</span>
+            </h2>
+            <div class="group-lead"><p>For a Python scheduler in your app, APScheduler runs cron rules and can keep jobs across restarts. Small scripts use schedule; workflows need an orchestrator.</p>
+</div>
+          </th>
+        </tr>
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-31"
+        >
+          <td class="col-num">31</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/agronholm/apscheduler" target="_blank" rel="noopener"
+              >apscheduler</a
+            >
+            <span class="mobile-cat"
+              >Job Schedulers</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/job-schedulers/#task-scheduling">
+              Task Scheduling
+            </a>
+            <a
+              class="tag"
+              href="/categories/job-schedulers/"
+              >Job Schedulers</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A light but powerful in-process task scheduler that lets you schedule functions.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-31">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/agronholm/apscheduler"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/agronholm/apscheduler</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-32"
+        >
+          <td class="col-num">32</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/dbader/schedule" target="_blank" rel="noopener"
+              >schedule</a
+            >
+            <span class="mobile-cat"
+              >Job Schedulers</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/job-schedulers/#task-scheduling">
+              Task Scheduling
+            </a>
+            <a
+              class="tag"
+              href="/categories/job-schedulers/"
+              >Job Schedulers</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Python job scheduling for humans.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-32">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/dbader/schedule"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/dbader/schedule</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-33"
+        >
+          <td class="col-num">33</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/temporalio/sdk-python" target="_blank" rel="noopener"
+              >temporalio</a
+            >
+            <span class="mobile-cat"
+              >Job Schedulers</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/job-schedulers/#workflow-orchestration">
+              Workflow Orchestration
+            </a>
+            <a
+              class="tag"
+              href="/categories/job-schedulers/"
+              >Job Schedulers</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Temporal SDK for durable, fault-tolerant workflows that survive crashes and retries.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-33">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/temporalio/sdk-python"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/temporalio/sdk-python</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-34"
+        >
+          <td class="col-num">34</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/dagster-io/dagster" target="_blank" rel="noopener"
+              >dagster</a
+            >
+            <span class="mobile-cat"
+              >Job Schedulers</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/job-schedulers/#workflow-orchestration">
+              Workflow Orchestration
+            </a>
+            <a
+              class="tag"
+              href="/categories/job-schedulers/"
+              >Job Schedulers</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">An orchestration platform for the development, production, and observation of data assets.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-34">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/dagster-io/dagster"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/dagster-io/dagster</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-35"
+        >
+          <td class="col-num">35</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/apache/airflow" target="_blank" rel="noopener"
+              >apache-airflow</a
+            >
+            <span class="mobile-cat"
+              >Job Schedulers</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/job-schedulers/#workflow-orchestration">
+              Workflow Orchestration
+            </a>
+            <a
+              class="tag"
+              href="/categories/job-schedulers/"
+              >Job Schedulers</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Airflow is a platform to programmatically author, schedule and monitor workflows.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-35">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/apache/airflow"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/apache/airflow</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-36"
+        >
+          <td class="col-num">36</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/PrefectHQ/prefect" target="_blank" rel="noopener"
+              >prefect</a
+            >
+            <span class="mobile-cat"
+              >Job Schedulers</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/job-schedulers/#workflow-orchestration">
+              Workflow Orchestration
+            </a>
+            <a
+              class="tag"
+              href="/categories/job-schedulers/"
+              >Job Schedulers</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A modern workflow orchestration framework that makes it easy to build, schedule and monitor robust data pipelines.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-36">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/PrefectHQ/prefect"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/PrefectHQ/prefect</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="logging">
+<a href="/categories/logging/">Logging</a>              <span class="group-count">4 projects</span>
+            </h2>
+            <div class="group-lead"><p>Start with the standard library's logging, which ships with Python. Pick structlog for key-value logs as JSON, or Loguru for one ready-made logger.</p>
+</div>
+          </th>
+        </tr>
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-37"
+        >
+          <td class="col-num">37</td>
+          <td class="col-name">
+            <a class="project-link" href="https://docs.python.org/3/library/logging.html" target="_blank" rel="noopener"
+              >logging</a
+            >
+            <span class="mobile-cat"
+              >DevOps</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Stdlib</span>          </td>
+          <td class="col-stars">
+<span class="source-badge"
+              >Stdlib</span
+            >          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/logging/"
+              >Logging</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+            <a
+              class="tag tag-source"
+              href="/categories/built-in/"
+            >
+              Stdlib
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">(Python standard library) Logging facility for Python.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-37">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://docs.python.org/3/library/logging.html"
+                  target="_blank"
+                  rel="noopener"
+                  >docs.python.org/3/library/logging.html</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-38"
+        >
+          <td class="col-num">38</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/hynek/structlog" target="_blank" rel="noopener"
+              >structlog</a
+            >
+            <span class="mobile-cat"
+              >DevOps</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/logging/"
+              >Logging</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Structured logging made easy.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-38">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/hynek/structlog"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/hynek/structlog</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-39"
+        >
+          <td class="col-num">39</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/Delgan/loguru" target="_blank" rel="noopener"
+              >loguru</a
+            >
+            <span class="mobile-cat"
+              >DevOps</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/logging/"
+              >Logging</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A library that aims to bring enjoyable logging to Python.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-39">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/Delgan/loguru"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/Delgan/loguru</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-40"
+        >
+          <td class="col-num">40</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/pydantic/logfire" target="_blank" rel="noopener"
+              >logfire</a
+            >
+            <span class="mobile-cat"
+              >DevOps</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/logging/"
+              >Logging</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">The observability platform for Python, from the makers of Pydantic.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-40">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/pydantic/logfire"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/pydantic/logfire</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="network-virtualization">
+<a href="/categories/network-virtualization/">Network Virtualization</a>              <span class="group-count">3 projects</span>
+            </h2>
+            <div class="group-lead"><p>For Python network automation, Netmiko sends CLI commands over SSH to many vendors' devices, and NAPALM gives several platforms one API. Scapy crafts raw packets.</p>
+</div>
+          </th>
+        </tr>
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-41"
+        >
+          <td class="col-num">41</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/secdev/scapy" target="_blank" rel="noopener"
+              >scapy</a
+            >
+            <span class="mobile-cat"
+              >DevOps</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/network-virtualization/"
+              >Network Virtualization</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A brilliant packet manipulation library.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-41">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/secdev/scapy"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/secdev/scapy</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-42"
+        >
+          <td class="col-num">42</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/ktbyers/netmiko" target="_blank" rel="noopener"
+              >netmiko</a
+            >
+            <span class="mobile-cat"
+              >DevOps</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/network-virtualization/"
+              >Network Virtualization</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Multi-vendor library to simplify CLI connections to network devices.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-42">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/ktbyers/netmiko"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/ktbyers/netmiko</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-43"
+        >
+          <td class="col-num">43</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/napalm-automation/napalm" target="_blank" rel="noopener"
+              >napalm</a
+            >
+            <span class="mobile-cat"
+              >DevOps</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/network-virtualization/"
+              >Network Virtualization</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/devops/"
+            >
+              DevOps
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Cross-vendor API to manipulate network devices.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-43">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/napalm-automation/napalm"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/napalm-automation/napalm</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+
+      </tbody>
+    </table>
+  </div>
+
+  <div class="no-results" hidden data-nosnippet>
+    <p>No projects match your search.</p>
+    <p class="no-results-hint">
+      Try a broader term, or
+      <button class="no-results-clear">browse all projects</button>.
+    </p>
+  </div>
+</section>
+
+
+<section class="final-cta" data-nosnippet>
+  <div class="section-shell">
+    <p class="section-label">Contribute</p>
+    <h2>Know a project that belongs here?</h2>
+    <p>Tell us what it does and why it stands out.</p>
+    <div class="final-cta-actions">
+      <a
+        href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+        class="hero-action hero-action-primary"
+        target="_blank"
+        rel="noopener"
+        >Submit a project</a
+      >
+      <a
+        href="https://github.com/vinta/awesome-python"
+        class="hero-action hero-action-secondary"
+        target="_blank"
+        rel="noopener"
+        >Star the repository</a
+      >
+    </div>
+  </div>
+</section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-left">
+        <a href="/" class="footer-brand">Awesome Python</a>
+        <span class="footer-sep">/</span>
+        <a href="/sponsorship/">Sponsorship</a>
+      </div>
+      <div class="footer-links">
+        <span
+          >Made by
+          <a href="https://vinta.ws/" target="_blank" rel="noopener"
+            >Vinta</a
+          ></span
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://github.com/vinta" target="_blank" rel="noopener"
+          >GitHub</a
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://x.com/vinta" target="_blank" rel="noopener"
+          >X (Twitter)</a
+        >
+      </div>
+    </footer>
+
+    <script src="/static/main.js?v=6b343226c7aa"></script>
+  </body>
+</html>

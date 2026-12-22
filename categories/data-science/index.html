@@ -1,0 +1,3471 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Python Data &amp; Science Libraries - Awesome Python</title>
+    <meta name="description" content="Work with data in Python: DataFrames, ETL pipelines, validation, and visualization, plus geospatial, scientific, and quantum computing." />
+    <link rel="canonical" href="https://awesome-python.com/categories/data-science/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Python Data &amp; Science Libraries - Awesome Python" />
+    <meta property="og:description" content="Work with data in Python: DataFrames, ETL pipelines, validation, and visualization, plus geospatial, scientific, and quantum computing." />
+    <meta property="og:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta property="og:url" content="https://awesome-python.com/categories/data-science/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Python Data &amp; Science Libraries - Awesome Python" />
+    <meta name="twitter:description" content="Work with data in Python: DataFrames, ETL pipelines, validation, and visualization, plus geospatial, scientific, and quantum computing." />
+    <meta name="twitter:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta name="theme-color" content="#1c1410" />
+    <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="/static/fonts/cormorant-garamond-600-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/static/fonts/manrope-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/static/style.css?v=5715775221a9" />
+    <script>
+      // Local previews must not report to the production property.
+      if (["localhost", "127.0.0.1"].includes(location.hostname)) {
+        window["ga-disable-G-0LMLYE0HER"] = true;
+      }
+    </script>
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-0LMLYE0HER"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-0LMLYE0HER");
+    </script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://awesome-python.com/#website", "@type": "WebSite", "inLanguage": "en", "name": "Awesome Python", "sameAs": "https://github.com/vinta/awesome-python", "url": "https://awesome-python.com/"}, {"@id": "https://awesome-python.com/categories/data-science/", "@type": "CollectionPage", "description": "Work with data in Python: DataFrames, ETL pipelines, validation, and visualization, plus geospatial, scientific, and quantum computing.", "inLanguage": "en", "isPartOf": {"@id": "https://awesome-python.com/#website", "@type": "WebSite"}, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "name": "pandas", "position": 1, "url": "https://github.com/pandas-dev/pandas"}, {"@type": "ListItem", "name": "polars", "position": 2, "url": "https://github.com/pola-rs/polars"}, {"@type": "ListItem", "name": "ibis-framework", "position": 3, "url": "https://github.com/ibis-project/ibis"}, {"@type": "ListItem", "name": "awswrangler", "position": 4, "url": "https://github.com/aws/aws-sdk-pandas"}, {"@type": "ListItem", "name": "dlt", "position": 5, "url": "https://github.com/dlt-hub/dlt"}, {"@type": "ListItem", "name": "yfinance", "position": 6, "url": "https://github.com/ranaroussi/yfinance"}, {"@type": "ListItem", "name": "akshare", "position": 7, "url": "https://github.com/akfamily/akshare"}, {"@type": "ListItem", "name": "edgartools", "position": 8, "url": "https://github.com/dgunning/edgartools"}, {"@type": "ListItem", "name": "openbb", "position": 9, "url": "https://github.com/openbq-org/OpenBB"}, {"@type": "ListItem", "name": "pydantic", "position": 10, "url": "https://github.com/pydantic/pydantic"}, {"@type": "ListItem", "name": "jsonschema", "position": 11, "url": "https://github.com/python-jsonschema/jsonschema"}, {"@type": "ListItem", "name": "great-expectations", "position": 12, "url": "https://github.com/fivetran/great_expectations"}, {"@type": "ListItem", "name": "pandera", "position": 13, "url": "https://github.com/unionai-oss/pandera"}, {"@type": "ListItem", "name": "matplotlib", "position": 14, "url": "https://github.com/matplotlib/matplotlib"}, {"@type": "ListItem", "name": "plotly", "position": 15, "url": "https://github.com/plotly/plotly.py"}, {"@type": "ListItem", "name": "seaborn", "position": 16, "url": "https://github.com/mwaskom/seaborn"}, {"@type": "ListItem", "name": "altair", "position": 17, "url": "https://github.com/vega/altair"}, {"@type": "ListItem", "name": "bokeh", "position": 18, "url": "https://github.com/bokeh/bokeh"}, {"@type": "ListItem", "name": "graphviz", "position": 19, "url": "https://github.com/xflr6/graphviz"}, {"@type": "ListItem", "name": "cartopy", "position": 20, "url": "https://github.com/SciTools/cartopy"}, {"@type": "ListItem", "name": "graphify", "position": 21, "url": "https://github.com/Graphify-Labs/graphify"}, {"@type": "ListItem", "name": "streamlit", "position": 22, "url": "https://github.com/streamlit/streamlit"}, {"@type": "ListItem", "name": "dash", "position": 23, "url": "https://github.com/plotly/dash"}, {"@type": "ListItem", "name": "gradio", "position": 24, "url": "https://github.com/gradio-app/gradio"}, {"@type": "ListItem", "name": "geopandas", "position": 25, "url": "https://github.com/geopandas/geopandas"}, {"@type": "ListItem", "name": "geopy", "position": 26, "url": "https://github.com/geopy/geopy"}, {"@type": "ListItem", "name": "geojson", "position": 27, "url": "https://github.com/jazzband/geojson"}, {"@type": "ListItem", "name": "geodjango", "position": 28, "url": "https://github.com/django/django"}, {"@type": "ListItem", "name": "numpy", "position": 29, "url": "https://github.com/numpy/numpy"}, {"@type": "ListItem", "name": "scipy", "position": 30, "url": "https://github.com/scipy/scipy"}, {"@type": "ListItem", "name": "numba", "position": 31, "url": "https://github.com/numba/numba"}, {"@type": "ListItem", "name": "sympy", "position": 32, "url": "https://github.com/sympy/sympy"}, {"@type": "ListItem", "name": "statsmodels", "position": 33, "url": "https://github.com/statsmodels/statsmodels"}, {"@type": "ListItem", "name": "pgmpy", "position": 34, "url": "https://github.com/pgmpy/pgmpy"}, {"@type": "ListItem", "name": "rdkit", "position": 35, "url": "https://github.com/rdkit/rdkit"}, {"@type": "ListItem", "name": "biopython", "position": 36, "url": "https://github.com/biopython/biopython"}, {"@type": "ListItem", "name": "pint", "position": 37, "url": "https://github.com/hgrecco/pint"}, {"@type": "ListItem", "name": "astropy", "position": 38, "url": "https://github.com/astropy/astropy"}, {"@type": "ListItem", "name": "obspy", "position": 39, "url": "https://github.com/obspy/obspy"}, {"@type": "ListItem", "name": "pymc", "position": 40, "url": "https://github.com/pymc-devs/pymc"}, {"@type": "ListItem", "name": "simpy", "position": 41, "url": "https://gitlab.com/team-simpy/simpy"}, {"@type": "ListItem", "name": "mesa", "position": 42, "url": "https://github.com/mesa/mesa"}, {"@type": "ListItem", "name": "networkx", "position": 43, "url": "https://github.com/networkx/networkx"}, {"@type": "ListItem", "name": "shapely", "position": 44, "url": "https://github.com/shapely/shapely"}, {"@type": "ListItem", "name": "colour-science", "position": 45, "url": "https://github.com/colour-science/colour"}, {"@type": "ListItem", "name": "manim", "position": 46, "url": "https://github.com/ManimCommunity/manim"}, {"@type": "ListItem", "name": "qiskit", "position": 47, "url": "https://github.com/Qiskit/qiskit"}, {"@type": "ListItem", "name": "qutip", "position": 48, "url": "https://github.com/qutip/qutip"}, {"@type": "ListItem", "name": "pennylane", "position": 49, "url": "https://github.com/PennyLaneAI/pennylane"}, {"@type": "ListItem", "name": "cirq", "position": 50, "url": "https://github.com/quantumlib/Cirq"}], "numberOfItems": 50}, "name": "Python Data \u0026 Science Libraries", "url": "https://awesome-python.com/categories/data-science/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://awesome-python.com/", "name": "Awesome Python", "position": 1}, {"@type": "ListItem", "item": "https://awesome-python.com/categories/data-science/", "name": "Data \u0026 Science", "position": 2}]}]}</script>
+  </head>
+  <body>
+    <a href="#content" class="skip-link">Skip to content</a>
+
+<header class="category-hero">
+  <div class="hero-noise" aria-hidden="true"></div>
+
+  <div class="category-hero-shell">
+    <nav class="hero-topbar category-topbar" aria-label="Site">
+      <a href="/" class="hero-brand-mini">Awesome Python</a>
+      <div class="hero-topbar-actions">
+        <a href="/#library-index" class="hero-topbar-link">All projects</a>
+        <a
+          href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+          class="hero-topbar-link"
+          target="_blank"
+          rel="noopener"
+          >Submit a project</a
+        >
+        <a href="/sponsorship/" class="hero-topbar-link hero-topbar-link-strong">Sponsorship</a>
+      </div>
+    </nav>
+
+    <div class="category-hero-copy">
+      <h1>Data &amp; Science</h1>
+      <div class="category-intro"><p>Work with data in Python: DataFrames, ETL pipelines, validation, and visualization, plus geospatial, scientific, and quantum computing.</p>
+</div>
+    </div>
+
+    <nav class="hero-category-nav" aria-labelledby="hero-category-heading">
+      <details class="hero-category-details" open>
+        <summary class="hero-category-meta">
+          <h2 id="hero-category-heading">Browse by category</h2>
+        </summary>
+        <ul class="hero-category-links">
+          <li>
+            <a class="hero-category-link" href="/categories/data-analysis/"
+              >Data Analysis</a
+            >
+          </li>
+          <li>
+            <a class="hero-category-link" href="/categories/data-ingestion-etl/"
+              >Data Ingestion / ETL</a
+            >
+          </li>
+          <li>
+            <a class="hero-category-link" href="/categories/data-validation/"
+              >Data Validation</a
+            >
+          </li>
+          <li>
+            <a class="hero-category-link" href="/categories/data-visualization/"
+              >Data Visualization</a
+            >
+          </li>
+          <li>
+            <a class="hero-category-link" href="/categories/geolocation/"
+              >Geolocation</a
+            >
+          </li>
+          <li>
+            <a class="hero-category-link" href="/categories/science/"
+              >Science</a
+            >
+          </li>
+          <li>
+            <a class="hero-category-link" href="/categories/quantum-computing/"
+              >Quantum Computing</a
+            >
+          </li>
+        </ul>
+      </details>
+      <script>
+        // Collapse before first paint on phones, where the open list pushes the table about 1.5 screens down
+        if (matchMedia("(max-width: 680px)").matches) {
+          document.currentScript.previousElementSibling.open = false;
+        }
+      </script>
+    </nav>
+  </div>
+</header>
+    <main id="content">
+      <noscript
+        ><div class="noscript-msg" data-nosnippet>
+          Search, sorting, and row details need JavaScript. The full list is also on
+          <a href="https://github.com/vinta/awesome-python">GitHub</a>.
+        </div></noscript
+      >
+<section class="sponsor-band" aria-labelledby="sponsor-heading" data-nosnippet>
+  <div class="section-shell sponsor-shell">
+    <header class="sponsor-meta">
+      <p class="section-label" id="sponsor-heading">Sponsors</p>
+      <a class="sponsor-become" href="/sponsorship/"> Become a sponsor </a>
+    </header>
+    <ul class="sponsor-list">
+      <li class="sponsor">
+        <a
+          class="sponsor-link"
+          href="https://ipulseai.com?utm_source=awesome-python&amp;utm_medium=sponsorship&amp;utm_campaign=sponsor&amp;utm_content=website"
+          target="_blank"
+          rel="sponsored noopener"
+        >
+          <span class="sponsor-name">iPulse AI</span>
+        </a>
+        <p class="sponsor-desc">Open Agentic Investment Research Platform. Inspect deep multi-agent market forecasts and stock picks.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="results-section" id="library-index">
+  <div class="results-intro section-shell" data-nosnippet>
+    <p class="order-note">
+Listed by section, in editorial order.      <strong>Click a column header</strong> to re-sort the whole list.
+    </p>
+    <p class="results-note">
+Press <kbd>/</kbd> to search. Tags open their category. Click a row for
+      details.
+    </p>
+  </div>
+
+  <div class="controls section-shell" data-nosnippet>
+    <h2 class="sr-only">Search and filter</h2>
+    <div class="search-wrap">
+      <svg
+        class="search-icon"
+        aria-hidden="true"
+        width="16"
+        height="16"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <circle cx="11" cy="11" r="8" />
+        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+      </svg>
+      <input
+        type="search"
+        class="search"
+        placeholder="Search 50 projects in Data &amp; Science…"
+        data-short-placeholder="Search 50 projects…"
+        aria-label="Search projects"
+      />
+    </div>
+  </div>
+
+  <h2 class="sr-only">Results</h2>
+  <div
+    class="table-wrap"
+    tabindex="0"
+    role="region"
+    aria-label="Projects table"
+  >
+    <table class="table" data-default-sort="editorial">
+      <thead>
+        <tr>
+          <th class="col-num"><span class="sr-only">Row number</span></th>
+          <th class="col-name" data-sort="name">
+            <button type="button" class="sort-btn">Project Name</button>
+          </th>
+          <th class="col-downloads" data-sort="downloads">
+            <button type="button" class="sort-btn" title="PyPI downloads, last 30 days">PyPI Downloads</button>
+          </th>
+          <th class="col-stars" data-sort="stars">
+            <button type="button" class="sort-btn">GitHub Stars</button>
+          </th>
+          <th class="col-commit" data-sort="commit-time">
+            <button type="button" class="sort-btn">Last Commit</button>
+          </th>
+          <th class="col-cat">Tags</th>
+          <th class="col-arrow">
+            <button class="back-to-top" aria-label="Back to top">
+              <span class="back-to-top-label">Top</span> &uarr;
+            </button>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="data-analysis">
+<a href="/categories/data-analysis/">Data Analysis</a>              <span class="group-count">3 projects</span>
+            </h2>
+            <div class="group-lead"><p>Start with pandas, the Python data analysis library for exploring tables in memory. Move pipelines over large files to Polars, and let Ibis query your SQL database.</p>
+</div>
+          </th>
+        </tr>
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-1"
+        >
+          <td class="col-num">1</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/pandas-dev/pandas" target="_blank" rel="noopener"
+              >pandas</a
+            >
+            <span class="mobile-cat"
+              >Data &amp; Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/data-analysis/"
+              >Data Analysis</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A library providing high-performance, easy-to-use data structures and data analysis tools.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-1">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/pandas-dev/pandas"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/pandas-dev/pandas</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-2"
+        >
+          <td class="col-num">2</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/pola-rs/polars" target="_blank" rel="noopener"
+              >polars</a
+            >
+            <span class="mobile-cat"
+              >Data &amp; Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/data-analysis/"
+              >Data Analysis</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A fast DataFrame library implemented in Rust with a Python API.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-2">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/pola-rs/polars"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/pola-rs/polars</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-3"
+        >
+          <td class="col-num">3</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/ibis-project/ibis" target="_blank" rel="noopener"
+              >ibis-framework</a
+            >
+            <span class="mobile-cat"
+              >Data &amp; Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/data-analysis/"
+              >Data Analysis</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A portable Python dataframe library with a single API for 20+ backends.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-3">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/ibis-project/ibis"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/ibis-project/ibis</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="data-ingestion-etl">
+<a href="/categories/data-ingestion-etl/">Data Ingestion / ETL</a>              <span class="group-count">6 projects</span>
+            </h2>
+            <div class="group-lead"><p>AWS SDK for pandas reads and writes DataFrames on AWS services. To load APIs, databases, and files into a warehouse, pip install dlt as your Python ETL library.</p>
+</div>
+          </th>
+        </tr>
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-4"
+        >
+          <td class="col-num">4</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/aws/aws-sdk-pandas" target="_blank" rel="noopener"
+              >awswrangler</a
+            >
+            <span class="mobile-cat"
+              >Data Ingestion / ETL</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/data-ingestion-etl/#general">
+              General
+            </a>
+            <a
+              class="tag"
+              href="/categories/data-ingestion-etl/"
+              >Data Ingestion / ETL</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Pandas integration with AWS services like Athena, Glue, Redshift, S3, and DynamoDB.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-4">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/aws/aws-sdk-pandas"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/aws/aws-sdk-pandas</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-5"
+        >
+          <td class="col-num">5</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/dlt-hub/dlt" target="_blank" rel="noopener"
+              >dlt</a
+            >
+            <span class="mobile-cat"
+              >Data Ingestion / ETL</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/data-ingestion-etl/#general">
+              General
+            </a>
+            <a
+              class="tag"
+              href="/categories/data-ingestion-etl/"
+              >Data Ingestion / ETL</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A Python library for building data pipelines with automatic schema inference, incremental loading, and support for multiple sources and destinations.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-5">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/dlt-hub/dlt"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/dlt-hub/dlt</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-6"
+        >
+          <td class="col-num">6</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/ranaroussi/yfinance" target="_blank" rel="noopener"
+              >yfinance</a
+            >
+            <span class="mobile-cat"
+              >Data Ingestion / ETL</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/data-ingestion-etl/#financial-data">
+              Financial Data
+            </a>
+            <a
+              class="tag"
+              href="/categories/data-ingestion-etl/"
+              >Data Ingestion / ETL</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Easy Pythonic way to download market and financial data from Yahoo Finance.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-6">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/ranaroussi/yfinance"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/ranaroussi/yfinance</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-7"
+        >
+          <td class="col-num">7</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/akfamily/akshare" target="_blank" rel="noopener"
+              >akshare</a
+            >
+            <span class="mobile-cat"
+              >Data Ingestion / ETL</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/data-ingestion-etl/#financial-data">
+              Financial Data
+            </a>
+            <a
+              class="tag"
+              href="/categories/data-ingestion-etl/"
+              >Data Ingestion / ETL</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A financial data interface library, with data provided for academic research only.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-7">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/akfamily/akshare"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/akfamily/akshare</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-8"
+        >
+          <td class="col-num">8</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/dgunning/edgartools" target="_blank" rel="noopener"
+              >edgartools</a
+            >
+            <span class="mobile-cat"
+              >Data Ingestion / ETL</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/data-ingestion-etl/#financial-data">
+              Financial Data
+            </a>
+            <a
+              class="tag"
+              href="/categories/data-ingestion-etl/"
+              >Data Ingestion / ETL</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Downloads SEC EDGAR filings and XBRL financial statements as structured data.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-8">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/dgunning/edgartools"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/dgunning/edgartools</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-9"
+        >
+          <td class="col-num">9</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/openbq-org/OpenBB" target="_blank" rel="noopener"
+              >openbb</a
+            >
+            <span class="mobile-cat"
+              >Data Ingestion / ETL</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/data-ingestion-etl/#financial-data">
+              Financial Data
+            </a>
+            <a
+              class="tag"
+              href="/categories/data-ingestion-etl/"
+              >Data Ingestion / ETL</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A financial data platform for analysts, quants and AI agents.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-9">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/openbq-org/OpenBB"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/openbq-org/OpenBB</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="data-validation">
+<a href="/categories/data-validation/">Data Validation</a>              <span class="group-count">4 projects</span>
+            </h2>
+            <div class="group-lead"><p>Pydantic checks API payloads and other records against your type hints, jsonschema against a JSON Schema. Whole datasets go to Pandera or Great Expectations.</p>
+</div>
+          </th>
+        </tr>
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-10"
+        >
+          <td class="col-num">10</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/pydantic/pydantic" target="_blank" rel="noopener"
+              >pydantic</a
+            >
+            <span class="mobile-cat"
+              >Data &amp; Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/data-validation/"
+              >Data Validation</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Data validation using Python type hints.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-10">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/pydantic/pydantic"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/pydantic/pydantic</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-11"
+        >
+          <td class="col-num">11</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/python-jsonschema/jsonschema" target="_blank" rel="noopener"
+              >jsonschema</a
+            >
+            <span class="mobile-cat"
+              >Data &amp; Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/data-validation/"
+              >Data Validation</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">An implementation of <a href="https://json-schema.org/" target="_blank" rel="noopener">JSON Schema</a> for Python.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-11">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/python-jsonschema/jsonschema"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/python-jsonschema/jsonschema</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-12"
+        >
+          <td class="col-num">12</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/fivetran/great_expectations" target="_blank" rel="noopener"
+              >great-expectations</a
+            >
+            <span class="mobile-cat"
+              >Data &amp; Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/data-validation/"
+              >Data Validation</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A data quality framework for validating and documenting data with declarative expectations.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-12">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/fivetran/great_expectations"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/fivetran/great_expectations</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-13"
+        >
+          <td class="col-num">13</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/unionai-oss/pandera" target="_blank" rel="noopener"
+              >pandera</a
+            >
+            <span class="mobile-cat"
+              >Data &amp; Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/data-validation/"
+              >Data Validation</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A data validation library for dataframes, with support for pandas, polars, PySpark, and more.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-13">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/unionai-oss/pandera"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/unionai-oss/pandera</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="data-visualization">
+<a href="/categories/data-visualization/">Data Visualization</a>              <span class="group-count">11 projects</span>
+            </h2>
+            <div class="group-lead"><p>Among Python data visualization libraries, Matplotlib draws figures you publish or print, and Plotly interactive charts. Streamlit turns a script into a dashboard.</p>
+</div>
+          </th>
+        </tr>
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-14"
+        >
+          <td class="col-num">14</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/matplotlib/matplotlib" target="_blank" rel="noopener"
+              >matplotlib</a
+            >
+            <span class="mobile-cat"
+              >Data Visualization</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/data-visualization/#plotting">
+              Plotting
+            </a>
+            <a
+              class="tag"
+              href="/categories/data-visualization/"
+              >Data Visualization</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A comprehensive library for creating static, animated, and interactive visualizations.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-14">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/matplotlib/matplotlib"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/matplotlib/matplotlib</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-15"
+        >
+          <td class="col-num">15</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/plotly/plotly.py" target="_blank" rel="noopener"
+              >plotly</a
+            >
+            <span class="mobile-cat"
+              >Data Visualization</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/data-visualization/#plotting">
+              Plotting
+            </a>
+            <a
+              class="tag"
+              href="/categories/data-visualization/"
+              >Data Visualization</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Interactive graphing library for Python.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-15">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/plotly/plotly.py"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/plotly/plotly.py</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-16"
+        >
+          <td class="col-num">16</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/mwaskom/seaborn" target="_blank" rel="noopener"
+              >seaborn</a
+            >
+            <span class="mobile-cat"
+              >Data Visualization</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/data-visualization/#plotting">
+              Plotting
+            </a>
+            <a
+              class="tag"
+              href="/categories/data-visualization/"
+              >Data Visualization</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Statistical data visualization using Matplotlib.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-16">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/mwaskom/seaborn"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/mwaskom/seaborn</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-17"
+        >
+          <td class="col-num">17</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/vega/altair" target="_blank" rel="noopener"
+              >altair</a
+            >
+            <span class="mobile-cat"
+              >Data Visualization</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/data-visualization/#plotting">
+              Plotting
+            </a>
+            <a
+              class="tag"
+              href="/categories/data-visualization/"
+              >Data Visualization</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Declarative statistical visualization library for Python.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-17">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/vega/altair"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/vega/altair</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-18"
+        >
+          <td class="col-num">18</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/bokeh/bokeh" target="_blank" rel="noopener"
+              >bokeh</a
+            >
+            <span class="mobile-cat"
+              >Data Visualization</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/data-visualization/#plotting">
+              Plotting
+            </a>
+            <a
+              class="tag"
+              href="/categories/data-visualization/"
+              >Data Visualization</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Interactive web plotting for Python.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-18">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/bokeh/bokeh"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/bokeh/bokeh</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-19"
+        >
+          <td class="col-num">19</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/xflr6/graphviz" target="_blank" rel="noopener"
+              >graphviz</a
+            >
+            <span class="mobile-cat"
+              >Data Visualization</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/data-visualization/#graphs-and-maps">
+              Graphs and Maps
+            </a>
+            <a
+              class="tag"
+              href="/categories/data-visualization/"
+              >Data Visualization</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Simple Python interface for creating and rendering Graphviz graphs.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-19">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/xflr6/graphviz"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/xflr6/graphviz</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-20"
+        >
+          <td class="col-num">20</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/SciTools/cartopy" target="_blank" rel="noopener"
+              >cartopy</a
+            >
+            <span class="mobile-cat"
+              >Data Visualization</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/data-visualization/#graphs-and-maps">
+              Graphs and Maps
+            </a>
+            <a
+              class="tag"
+              href="/categories/data-visualization/"
+              >Data Visualization</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A cartographic Python library with matplotlib support.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-20">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/SciTools/cartopy"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/SciTools/cartopy</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-21"
+        >
+          <td class="col-num">21</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/Graphify-Labs/graphify" target="_blank" rel="noopener"
+              >graphify</a
+            >
+            <span class="mobile-cat"
+              >Data Visualization</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/data-visualization/#graphs-and-maps">
+              Graphs and Maps
+            </a>
+            <a
+              class="tag"
+              href="/categories/data-visualization/"
+              >Data Visualization</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Turns code, SQL schemas, docs, papers, images, or videos into a queryable knowledge graph.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-21">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/Graphify-Labs/graphify"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/Graphify-Labs/graphify</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-22"
+        >
+          <td class="col-num">22</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/streamlit/streamlit" target="_blank" rel="noopener"
+              >streamlit</a
+            >
+            <span class="mobile-cat"
+              >Data Visualization</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/data-visualization/#dashboards-and-apps">
+              Dashboards and Apps
+            </a>
+            <a
+              class="tag"
+              href="/categories/data-visualization/"
+              >Data Visualization</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A framework which lets you build dashboards, generate reports, or create chat apps in minutes.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-22">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/streamlit/streamlit"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/streamlit/streamlit</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-23"
+        >
+          <td class="col-num">23</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/plotly/dash" target="_blank" rel="noopener"
+              >dash</a
+            >
+            <span class="mobile-cat"
+              >Data Visualization</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/data-visualization/#dashboards-and-apps">
+              Dashboards and Apps
+            </a>
+            <a
+              class="tag"
+              href="/categories/data-visualization/"
+              >Data Visualization</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A framework for building data apps and dashboards in pure Python, built on Plotly.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-23">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/plotly/dash"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/plotly/dash</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-24"
+        >
+          <td class="col-num">24</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/gradio-app/gradio" target="_blank" rel="noopener"
+              >gradio</a
+            >
+            <span class="mobile-cat"
+              >Data Visualization</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/data-visualization/#dashboards-and-apps">
+              Dashboards and Apps
+            </a>
+            <a
+              class="tag"
+              href="/categories/data-visualization/"
+              >Data Visualization</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Build and share machine learning apps, all in Python.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-24">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/gradio-app/gradio"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/gradio-app/gradio</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="geolocation">
+<a href="/categories/geolocation/">Geolocation</a>              <span class="group-count">4 projects</span>
+            </h2>
+            <div class="group-lead"><p>From Python, geopy calls a geolocation API to turn addresses into coordinates and back. GeoPandas analyzes map data, and GeoDjango stores it in a Django app.</p>
+</div>
+          </th>
+        </tr>
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-25"
+        >
+          <td class="col-num">25</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/geopandas/geopandas" target="_blank" rel="noopener"
+              >geopandas</a
+            >
+            <span class="mobile-cat"
+              >Data &amp; Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/geolocation/"
+              >Geolocation</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Python tools for geographic data (GeoSeries/GeoDataFrame) built on pandas.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-25">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/geopandas/geopandas"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/geopandas/geopandas</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-26"
+        >
+          <td class="col-num">26</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/geopy/geopy" target="_blank" rel="noopener"
+              >geopy</a
+            >
+            <span class="mobile-cat"
+              >Data &amp; Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/geolocation/"
+              >Geolocation</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Python Geocoding Toolbox.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-26">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/geopy/geopy"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/geopy/geopy</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-27"
+        >
+          <td class="col-num">27</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/jazzband/geojson" target="_blank" rel="noopener"
+              >geojson</a
+            >
+            <span class="mobile-cat"
+              >Data &amp; Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/geolocation/"
+              >Geolocation</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Python bindings and utilities for GeoJSON.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-27">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/jazzband/geojson"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/jazzband/geojson</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-28"
+        >
+          <td class="col-num">28</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/django/django" target="_blank" rel="noopener"
+              >geodjango</a
+            >
+            <span class="mobile-cat"
+              >Data &amp; Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Bundled</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/geolocation/"
+              >Geolocation</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">(part of Django) A world-class <a href="https://docs.djangoproject.com/en/stable/ref/contrib/gis/" target="_blank" rel="noopener">geographic web framework</a>.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-28">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/django/django"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/django/django</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="science">
+<a href="/categories/science/">Science</a>              <span class="group-count">18 projects</span>
+            </h2>
+            <div class="group-lead"><p>NumPy arrays are the base of Python scientific computing, and SciPy runs the algorithms on them. When a loop won't vectorize, compile it with Numba.</p>
+</div>
+          </th>
+        </tr>
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-29"
+        >
+          <td class="col-num">29</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/numpy/numpy" target="_blank" rel="noopener"
+              >numpy</a
+            >
+            <span class="mobile-cat"
+              >Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/science/#core">
+              Core
+            </a>
+            <a
+              class="tag"
+              href="/categories/science/"
+              >Science</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A fundamental package for scientific computing with Python.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-29">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/numpy/numpy"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/numpy/numpy</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-30"
+        >
+          <td class="col-num">30</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/scipy/scipy" target="_blank" rel="noopener"
+              >scipy</a
+            >
+            <span class="mobile-cat"
+              >Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/science/#core">
+              Core
+            </a>
+            <a
+              class="tag"
+              href="/categories/science/"
+              >Science</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Fundamental algorithms for scientific computing in Python.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-30">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/scipy/scipy"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/scipy/scipy</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-31"
+        >
+          <td class="col-num">31</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/numba/numba" target="_blank" rel="noopener"
+              >numba</a
+            >
+            <span class="mobile-cat"
+              >Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/science/#core">
+              Core
+            </a>
+            <a
+              class="tag"
+              href="/categories/science/"
+              >Science</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A NumPy-aware JIT compiler for Python, using LLVM.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-31">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/numba/numba"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/numba/numba</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-32"
+        >
+          <td class="col-num">32</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/sympy/sympy" target="_blank" rel="noopener"
+              >sympy</a
+            >
+            <span class="mobile-cat"
+              >Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/science/#symbolic-mathematics">
+              Symbolic Mathematics
+            </a>
+            <a
+              class="tag"
+              href="/categories/science/"
+              >Science</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A Python library for symbolic mathematics.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-32">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/sympy/sympy"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/sympy/sympy</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-33"
+        >
+          <td class="col-num">33</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/statsmodels/statsmodels" target="_blank" rel="noopener"
+              >statsmodels</a
+            >
+            <span class="mobile-cat"
+              >Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/science/#statistics">
+              Statistics
+            </a>
+            <a
+              class="tag"
+              href="/categories/science/"
+              >Science</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Statistical modeling and econometrics in Python.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-33">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/statsmodels/statsmodels"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/statsmodels/statsmodels</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-34"
+        >
+          <td class="col-num">34</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/pgmpy/pgmpy" target="_blank" rel="noopener"
+              >pgmpy</a
+            >
+            <span class="mobile-cat"
+              >Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/science/#statistics">
+              Statistics
+            </a>
+            <a
+              class="tag"
+              href="/categories/science/"
+              >Science</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A Python library for causal and probabilistic reasoning with graphical models.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-34">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/pgmpy/pgmpy"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/pgmpy/pgmpy</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-35"
+        >
+          <td class="col-num">35</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/rdkit/rdkit" target="_blank" rel="noopener"
+              >rdkit</a
+            >
+            <span class="mobile-cat"
+              >Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/science/#biology-and-chemistry">
+              Biology and Chemistry
+            </a>
+            <a
+              class="tag"
+              href="/categories/science/"
+              >Science</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Cheminformatics and machine learning software.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-35">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/rdkit/rdkit"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/rdkit/rdkit</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-36"
+        >
+          <td class="col-num">36</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/biopython/biopython" target="_blank" rel="noopener"
+              >biopython</a
+            >
+            <span class="mobile-cat"
+              >Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/science/#biology-and-chemistry">
+              Biology and Chemistry
+            </a>
+            <a
+              class="tag"
+              href="/categories/science/"
+              >Science</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Biopython is a set of freely available tools for biological computation.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-36">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/biopython/biopython"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/biopython/biopython</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-37"
+        >
+          <td class="col-num">37</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/hgrecco/pint" target="_blank" rel="noopener"
+              >pint</a
+            >
+            <span class="mobile-cat"
+              >Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/science/#physics-and-engineering">
+              Physics and Engineering
+            </a>
+            <a
+              class="tag"
+              href="/categories/science/"
+              >Science</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Operate and manipulate physical quantities with units and dimensional analysis.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-37">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/hgrecco/pint"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/hgrecco/pint</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-38"
+        >
+          <td class="col-num">38</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/astropy/astropy" target="_blank" rel="noopener"
+              >astropy</a
+            >
+            <span class="mobile-cat"
+              >Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/science/#physics-and-engineering">
+              Physics and Engineering
+            </a>
+            <a
+              class="tag"
+              href="/categories/science/"
+              >Science</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A community Python library for astronomy.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-38">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/astropy/astropy"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/astropy/astropy</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-39"
+        >
+          <td class="col-num">39</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/obspy/obspy" target="_blank" rel="noopener"
+              >obspy</a
+            >
+            <span class="mobile-cat"
+              >Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/science/#physics-and-engineering">
+              Physics and Engineering
+            </a>
+            <a
+              class="tag"
+              href="/categories/science/"
+              >Science</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A Python toolbox for seismology.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-39">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/obspy/obspy"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/obspy/obspy</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-40"
+        >
+          <td class="col-num">40</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/pymc-devs/pymc" target="_blank" rel="noopener"
+              >pymc</a
+            >
+            <span class="mobile-cat"
+              >Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/science/#simulation-and-modeling">
+              Simulation and Modeling
+            </a>
+            <a
+              class="tag"
+              href="/categories/science/"
+              >Science</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Probabilistic programming and Bayesian modeling in Python.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-40">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/pymc-devs/pymc"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/pymc-devs/pymc</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-41"
+        >
+          <td class="col-num">41</td>
+          <td class="col-name">
+            <a class="project-link" href="https://gitlab.com/team-simpy/simpy" target="_blank" rel="noopener"
+              >simpy</a
+            >
+            <span class="mobile-cat"
+              >Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+<span class="source-badge"
+              >GitLab</span
+            >          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/science/#simulation-and-modeling">
+              Simulation and Modeling
+            </a>
+            <a
+              class="tag"
+              href="/categories/science/"
+              >Science</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A process-based discrete-event simulation framework.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-41">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://gitlab.com/team-simpy/simpy"
+                  target="_blank"
+                  rel="noopener"
+                  >gitlab.com/team-simpy/simpy</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-42"
+        >
+          <td class="col-num">42</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/mesa/mesa" target="_blank" rel="noopener"
+              >mesa</a
+            >
+            <span class="mobile-cat"
+              >Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/science/#simulation-and-modeling">
+              Simulation and Modeling
+            </a>
+            <a
+              class="tag"
+              href="/categories/science/"
+              >Science</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">An agent-based modeling framework for building, analyzing, and visualizing complex system simulations.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-42">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/mesa/mesa"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/mesa/mesa</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-43"
+        >
+          <td class="col-num">43</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/networkx/networkx" target="_blank" rel="noopener"
+              >networkx</a
+            >
+            <span class="mobile-cat"
+              >Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/science/#graphs-and-networks">
+              Graphs and Networks
+            </a>
+            <a
+              class="tag"
+              href="/categories/science/"
+              >Science</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">High-productivity software for complex networks.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-43">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/networkx/networkx"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/networkx/networkx</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-44"
+        >
+          <td class="col-num">44</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/shapely/shapely" target="_blank" rel="noopener"
+              >shapely</a
+            >
+            <span class="mobile-cat"
+              >Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/science/#computational-geometry">
+              Computational Geometry
+            </a>
+            <a
+              class="tag"
+              href="/categories/science/"
+              >Science</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Manipulation and analysis of geometric objects in the Cartesian plane.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-44">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/shapely/shapely"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/shapely/shapely</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-45"
+        >
+          <td class="col-num">45</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/colour-science/colour" target="_blank" rel="noopener"
+              >colour-science</a
+            >
+            <span class="mobile-cat"
+              >Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/science/#other">
+              Other
+            </a>
+            <a
+              class="tag"
+              href="/categories/science/"
+              >Science</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Implementing a comprehensive number of colour theory transformations and algorithms.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-45">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/colour-science/colour"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/colour-science/colour</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-46"
+        >
+          <td class="col-num">46</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/ManimCommunity/manim" target="_blank" rel="noopener"
+              >manim</a
+            >
+            <span class="mobile-cat"
+              >Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag" href="/categories/science/#other">
+              Other
+            </a>
+            <a
+              class="tag"
+              href="/categories/science/"
+              >Science</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">An animation engine for explanatory math videos.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-46">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/ManimCommunity/manim"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/ManimCommunity/manim</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="quantum-computing">
+<a href="/categories/quantum-computing/">Quantum Computing</a>              <span class="group-count">4 projects</span>
+            </h2>
+            <div class="group-lead"><p>Start with Qiskit to build and run quantum circuits in Python, or PennyLane to train them with gradients. QuTiP simulates how a quantum system evolves instead.</p>
+</div>
+          </th>
+        </tr>
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-47"
+        >
+          <td class="col-num">47</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/Qiskit/qiskit" target="_blank" rel="noopener"
+              >qiskit</a
+            >
+            <span class="mobile-cat"
+              >Data &amp; Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/quantum-computing/"
+              >Quantum Computing</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">An IBM-backed quantum SDK for building, simulating, and running circuits on real quantum hardware.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-47">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/Qiskit/qiskit"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/Qiskit/qiskit</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-48"
+        >
+          <td class="col-num">48</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/qutip/qutip" target="_blank" rel="noopener"
+              >qutip</a
+            >
+            <span class="mobile-cat"
+              >Data &amp; Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/quantum-computing/"
+              >Quantum Computing</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Simulates the dynamics of closed and open quantum systems.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-48">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/qutip/qutip"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/qutip/qutip</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-49"
+        >
+          <td class="col-num">49</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/PennyLaneAI/pennylane" target="_blank" rel="noopener"
+              >pennylane</a
+            >
+            <span class="mobile-cat"
+              >Data &amp; Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/quantum-computing/"
+              >Quantum Computing</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A cross-platform library for quantum computing, quantum ML, and quantum chemistry.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-49">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/PennyLaneAI/pennylane"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/PennyLaneAI/pennylane</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-50"
+        >
+          <td class="col-num">50</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/quantumlib/Cirq" target="_blank" rel="noopener"
+              >cirq</a
+            >
+            <span class="mobile-cat"
+              >Data &amp; Science</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag"
+              href="/categories/quantum-computing/"
+              >Quantum Computing</a
+            >
+            <a
+              class="tag tag-group active"
+              href="/categories/data-science/"
+            >
+              Data &amp; Science
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A Google-developed framework focused on hardware-aware quantum circuit design for NISQ devices.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-50">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/quantumlib/Cirq"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/quantumlib/Cirq</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+
+      </tbody>
+    </table>
+  </div>
+
+  <div class="no-results" hidden data-nosnippet>
+    <p>No projects match your search.</p>
+    <p class="no-results-hint">
+      Try a broader term, or
+      <button class="no-results-clear">browse all projects</button>.
+    </p>
+  </div>
+</section>
+
+
+<section class="final-cta" data-nosnippet>
+  <div class="section-shell">
+    <p class="section-label">Contribute</p>
+    <h2>Know a project that belongs here?</h2>
+    <p>Tell us what it does and why it stands out.</p>
+    <div class="final-cta-actions">
+      <a
+        href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+        class="hero-action hero-action-primary"
+        target="_blank"
+        rel="noopener"
+        >Submit a project</a
+      >
+      <a
+        href="https://github.com/vinta/awesome-python"
+        class="hero-action hero-action-secondary"
+        target="_blank"
+        rel="noopener"
+        >Star the repository</a
+      >
+    </div>
+  </div>
+</section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-left">
+        <a href="/" class="footer-brand">Awesome Python</a>
+        <span class="footer-sep">/</span>
+        <a href="/sponsorship/">Sponsorship</a>
+      </div>
+      <div class="footer-links">
+        <span
+          >Made by
+          <a href="https://vinta.ws/" target="_blank" rel="noopener"
+            >Vinta</a
+          ></span
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://github.com/vinta" target="_blank" rel="noopener"
+          >GitHub</a
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://x.com/vinta" target="_blank" rel="noopener"
+          >X (Twitter)</a
+        >
+      </div>
+    </footer>
+
+    <script src="/static/main.js?v=6b343226c7aa"></script>
+  </body>
+</html>

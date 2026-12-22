@@ -1,0 +1,818 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Python ORM Libraries - Awesome Python</title>
+    <meta name="description" content="Pick SQLAlchemy as your Python ORM unless you&#39;re on Django, which ships its own. In a FastAPI app, SQLModel adds Pydantic models on top of SQLAlchemy." />
+    <link rel="canonical" href="https://awesome-python.com/categories/orm/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Python ORM Libraries - Awesome Python" />
+    <meta property="og:description" content="Pick SQLAlchemy as your Python ORM unless you&#39;re on Django, which ships its own. In a FastAPI app, SQLModel adds Pydantic models on top of SQLAlchemy." />
+    <meta property="og:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta property="og:url" content="https://awesome-python.com/categories/orm/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Python ORM Libraries - Awesome Python" />
+    <meta name="twitter:description" content="Pick SQLAlchemy as your Python ORM unless you&#39;re on Django, which ships its own. In a FastAPI app, SQLModel adds Pydantic models on top of SQLAlchemy." />
+    <meta name="twitter:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta name="theme-color" content="#1c1410" />
+    <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="/static/fonts/cormorant-garamond-600-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/static/fonts/manrope-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/static/style.css?v=5715775221a9" />
+    <script>
+      // Local previews must not report to the production property.
+      if (["localhost", "127.0.0.1"].includes(location.hostname)) {
+        window["ga-disable-G-0LMLYE0HER"] = true;
+      }
+    </script>
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-0LMLYE0HER"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-0LMLYE0HER");
+    </script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://awesome-python.com/#website", "@type": "WebSite", "inLanguage": "en", "name": "Awesome Python", "sameAs": "https://github.com/vinta/awesome-python", "url": "https://awesome-python.com/"}, {"@id": "https://awesome-python.com/categories/orm/", "@type": "CollectionPage", "description": "Pick SQLAlchemy as your Python ORM unless you\u0027re on Django, which ships its own. In a FastAPI app, SQLModel adds Pydantic models on top of SQLAlchemy.", "inLanguage": "en", "isPartOf": {"@id": "https://awesome-python.com/#website", "@type": "WebSite"}, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "name": "sqlalchemy", "position": 1, "url": "https://github.com/sqlalchemy/sqlalchemy"}, {"@type": "ListItem", "name": "django.db.models", "position": 2, "url": "https://github.com/django/django"}, {"@type": "ListItem", "name": "peewee", "position": 3, "url": "https://github.com/coleifer/peewee"}, {"@type": "ListItem", "name": "sqlmodel", "position": 4, "url": "https://github.com/fastapi/sqlmodel"}, {"@type": "ListItem", "name": "pynamodb", "position": 5, "url": "https://github.com/pynamodb/PynamoDB"}, {"@type": "ListItem", "name": "mongoengine", "position": 6, "url": "https://github.com/MongoEngine/mongoengine"}, {"@type": "ListItem", "name": "beanie", "position": 7, "url": "https://github.com/BeanieODM/beanie"}, {"@type": "ListItem", "name": "django-mongodb-backend", "position": 8, "url": "https://github.com/mongodb/django-mongodb-backend"}], "numberOfItems": 8}, "name": "Python ORM Libraries", "url": "https://awesome-python.com/categories/orm/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://awesome-python.com/", "name": "Awesome Python", "position": 1}, {"@type": "ListItem", "item": "https://awesome-python.com/categories/orm/", "name": "ORM", "position": 2}]}]}</script>
+  </head>
+  <body>
+    <a href="#content" class="skip-link">Skip to content</a>
+
+<header class="category-hero">
+  <div class="hero-noise" aria-hidden="true"></div>
+
+  <div class="category-hero-shell">
+    <nav class="hero-topbar category-topbar" aria-label="Site">
+      <a href="/" class="hero-brand-mini">Awesome Python</a>
+      <div class="hero-topbar-actions">
+        <a href="/#library-index" class="hero-topbar-link">All projects</a>
+        <a
+          href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+          class="hero-topbar-link"
+          target="_blank"
+          rel="noopener"
+          >Submit a project</a
+        >
+        <a href="/sponsorship/" class="hero-topbar-link hero-topbar-link-strong">Sponsorship</a>
+      </div>
+    </nav>
+
+    <div class="category-hero-copy">
+      <h1>ORM</h1>
+      <div class="category-intro"><p>Pick SQLAlchemy as your Python ORM unless you're on Django, which ships its own. In a FastAPI app, SQLModel adds Pydantic models on top of SQLAlchemy.</p>
+<p>How to choose:</p>
+<ul>
+<li>Any app outside Django: <a href="#entry-sqlalchemy">SQLAlchemy</a></li>
+<li>A Django project: <a href="#entry-djangodbmodels">Django ORM</a></li>
+<li>A FastAPI app, with one class for both the table and the API schema: <a href="#entry-sqlmodel">SQLModel</a></li>
+<li>A small app, with no required dependencies: <a href="#entry-peewee">Peewee</a></li>
+<li>Amazon DynamoDB: <a href="#entry-pynamodb">PynamoDB</a></li>
+<li>MongoDB from synchronous code: <a href="#entry-mongoengine">MongoEngine</a></li>
+<li>MongoDB from asyncio code, with Pydantic models: <a href="#entry-beanie">Beanie</a></li>
+<li>MongoDB in a Django project, through Django models: <a href="#entry-django-mongodb-backend">Django MongoDB Backend</a></li>
+</ul>
+</div>
+      <nav class="jump-links" aria-label="On this page">
+        <a class="jump-link" href="#relational-databases">Relational Databases</a>
+        <a class="jump-link" href="#nosql-databases">NoSQL Databases</a>
+        <a class="jump-link" href="#guide">ORM guide</a>
+      </nav>
+    </div>
+
+  </div>
+</header>
+    <main id="content">
+      <noscript
+        ><div class="noscript-msg" data-nosnippet>
+          Search, sorting, and row details need JavaScript. The full list is also on
+          <a href="https://github.com/vinta/awesome-python">GitHub</a>.
+        </div></noscript
+      >
+<section class="sponsor-band" aria-labelledby="sponsor-heading" data-nosnippet>
+  <div class="section-shell sponsor-shell">
+    <header class="sponsor-meta">
+      <p class="section-label" id="sponsor-heading">Sponsors</p>
+      <a class="sponsor-become" href="/sponsorship/"> Become a sponsor </a>
+    </header>
+    <ul class="sponsor-list">
+      <li class="sponsor">
+        <a
+          class="sponsor-link"
+          href="https://ipulseai.com?utm_source=awesome-python&amp;utm_medium=sponsorship&amp;utm_campaign=sponsor&amp;utm_content=website"
+          target="_blank"
+          rel="sponsored noopener"
+        >
+          <span class="sponsor-name">iPulse AI</span>
+        </a>
+        <p class="sponsor-desc">Open Agentic Investment Research Platform. Inspect deep multi-agent market forecasts and stock picks.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="results-section" id="library-index">
+  <div class="results-intro section-shell" data-nosnippet>
+    <p class="order-note">
+Listed in editorial order, grouped by use case.      <strong>Click a column header</strong> to re-sort the whole list.
+    </p>
+    <p class="results-note">
+Press <kbd>/</kbd> to search. Tags open their category. Click a row for
+      details.
+    </p>
+  </div>
+
+  <div class="controls section-shell" data-nosnippet>
+    <h2 class="sr-only">Search and filter</h2>
+    <div class="search-wrap">
+      <svg
+        class="search-icon"
+        aria-hidden="true"
+        width="16"
+        height="16"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <circle cx="11" cy="11" r="8" />
+        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+      </svg>
+      <input
+        type="search"
+        class="search"
+        placeholder="Search 8 projects in ORM…"
+        data-short-placeholder="Search 8 projects…"
+        aria-label="Search projects"
+      />
+    </div>
+  </div>
+
+  <h2 class="sr-only">Results</h2>
+  <div
+    class="table-wrap"
+    tabindex="0"
+    role="region"
+    aria-label="Projects table"
+  >
+    <table class="table" data-default-sort="editorial">
+      <thead>
+        <tr>
+          <th class="col-num"><span class="sr-only">Row number</span></th>
+          <th class="col-name" data-sort="name">
+            <button type="button" class="sort-btn">Project Name</button>
+          </th>
+          <th class="col-downloads" data-sort="downloads">
+            <button type="button" class="sort-btn" title="PyPI downloads, last 30 days">PyPI Downloads</button>
+          </th>
+          <th class="col-stars" data-sort="stars">
+            <button type="button" class="sort-btn">GitHub Stars</button>
+          </th>
+          <th class="col-commit" data-sort="commit-time">
+            <button type="button" class="sort-btn">Last Commit</button>
+          </th>
+          <th class="col-cat">Tags</th>
+          <th class="col-arrow">
+            <button class="back-to-top" aria-label="Back to top">
+              <span class="back-to-top-label">Top</span> &uarr;
+            </button>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="relational-databases">
+<a href="/categories/orm/relational-databases/">Relational Databases</a>              <span class="group-count">4 projects</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-sqlalchemy"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-1"
+        >
+          <td class="col-num">1</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/sqlalchemy/sqlalchemy" target="_blank" rel="noopener"
+              >sqlalchemy</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >ORM</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/orm/#relational-databases">
+              Relational Databases
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/orm/"
+              >ORM</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/database-storage/"
+            >
+              Database &amp; Storage
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">The Python SQL Toolkit and Object Relational Mapper.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-1">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-also-see">
+                Also see: <a
+                  href="https://github.com/dahlia/awesome-sqlalchemy"
+                  target="_blank"
+                  rel="noopener"
+                  >awesome-sqlalchemy</a
+                >              </div>
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/sqlalchemy/sqlalchemy"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/sqlalchemy/sqlalchemy</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-djangodbmodels"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-2"
+        >
+          <td class="col-num">2</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/django/django" target="_blank" rel="noopener"
+              >django.db.models</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >ORM</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Bundled</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/orm/#relational-databases">
+              Relational Databases
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/orm/"
+              >ORM</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/database-storage/"
+            >
+              Database &amp; Storage
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">(part of Django) The Django <a href="https://docs.djangoproject.com/en/stable/topics/db/models/" target="_blank" rel="noopener">ORM</a>.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-2">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/django/django"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/django/django</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-peewee"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-3"
+        >
+          <td class="col-num">3</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/coleifer/peewee" target="_blank" rel="noopener"
+              >peewee</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >ORM</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/orm/#relational-databases">
+              Relational Databases
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/orm/"
+              >ORM</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/database-storage/"
+            >
+              Database &amp; Storage
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A small, expressive ORM.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-3">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/coleifer/peewee"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/coleifer/peewee</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-sqlmodel"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-4"
+        >
+          <td class="col-num">4</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/fastapi/sqlmodel" target="_blank" rel="noopener"
+              >sqlmodel</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >ORM</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/orm/#relational-databases">
+              Relational Databases
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/orm/"
+              >ORM</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/database-storage/"
+            >
+              Database &amp; Storage
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">SQLModel is based on Python type annotations, and powered by Pydantic and SQLAlchemy.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-4">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/fastapi/sqlmodel"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/fastapi/sqlmodel</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="nosql-databases">
+<a href="/categories/orm/nosql-databases/">NoSQL Databases</a>              <span class="group-count">4 projects</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-pynamodb"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-5"
+        >
+          <td class="col-num">5</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/pynamodb/PynamoDB" target="_blank" rel="noopener"
+              >pynamodb</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >ORM</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/orm/#nosql-databases">
+              NoSQL Databases
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/orm/"
+              >ORM</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/database-storage/"
+            >
+              Database &amp; Storage
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A Pythonic interface for <a href="https://aws.amazon.com/dynamodb/" target="_blank" rel="noopener">Amazon DynamoDB</a>.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-5">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/pynamodb/PynamoDB"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/pynamodb/PynamoDB</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-mongoengine"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-6"
+        >
+          <td class="col-num">6</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/MongoEngine/mongoengine" target="_blank" rel="noopener"
+              >mongoengine</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >ORM</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/orm/#nosql-databases">
+              NoSQL Databases
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/orm/"
+              >ORM</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/database-storage/"
+            >
+              Database &amp; Storage
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A Python object-document mapper for working with MongoDB.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-6">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/MongoEngine/mongoengine"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/MongoEngine/mongoengine</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-beanie"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-7"
+        >
+          <td class="col-num">7</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/BeanieODM/beanie" target="_blank" rel="noopener"
+              >beanie</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >ORM</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/orm/#nosql-databases">
+              NoSQL Databases
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/orm/"
+              >ORM</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/database-storage/"
+            >
+              Database &amp; Storage
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">An asynchronous Python object-document mapper (ODM) for MongoDB.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-7">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/BeanieODM/beanie"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/BeanieODM/beanie</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-django-mongodb-backend"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-8"
+        >
+          <td class="col-num">8</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/mongodb/django-mongodb-backend" target="_blank" rel="noopener"
+              >django-mongodb-backend</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >ORM</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/orm/#nosql-databases">
+              NoSQL Databases
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/orm/"
+              >ORM</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/database-storage/"
+            >
+              Database &amp; Storage
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Official MongoDB database backend for Django.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-8">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/mongodb/django-mongodb-backend"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/mongodb/django-mongodb-backend</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+
+      </tbody>
+    </table>
+  </div>
+
+  <div class="no-results" hidden data-nosnippet>
+    <p>No projects match your search.</p>
+    <p class="no-results-hint">
+      Try a broader term, or
+      <button class="no-results-clear">browse all projects</button>.
+    </p>
+  </div>
+</section>
+
+<section class="guide-band" id="guide">
+  <div class="guide-section section-shell">
+    <h2>ORM guide</h2>
+    <div class="guide-body"><h3>SQLAlchemy</h3>
+<p>Pick SQLAlchemy for any Python app that isn't built on Django. It gives you <a href="https://www.sqlalchemy.org/" target="_blank" rel="noopener">the full power and flexibility of SQL</a>, and automates the repetitive work while <a href="https://www.sqlalchemy.org/philosophy.html" target="_blank" rel="noopener">you stay in control</a> of how queries are built. New users <a href="https://docs.sqlalchemy.org/en/latest/intro.html" target="_blank" rel="noopener">should start with the Unified Tutorial</a>. Your models subclass <a href="https://docs.sqlalchemy.org/en/latest/orm/quickstart.html" target="_blank" rel="noopener"><code>DeclarativeBase</code></a>, and each column takes its type from its <code>Mapped[...]</code> annotation. For async code, the ORM also runs through <a href="https://docs.sqlalchemy.org/en/latest/orm/extensions/asyncio.html" target="_blank" rel="noopener">the asyncio extension</a>. <a href="https://alembic.sqlalchemy.org/en/latest/" target="_blank" rel="noopener">Alembic</a>, built for SQLAlchemy, runs your migrations.</p>
+<h3>Django ORM</h3>
+<p>Use the Django ORM in a Django project, where it comes built in. Its models live in apps listed in <a href="https://docs.djangoproject.com/en/stable/topics/db/models/" target="_blank" rel="noopener"><code>INSTALLED_APPS</code></a>, so it needs a Django project around it. Each model class follows <a href="https://docs.djangoproject.com/en/stable/misc/design-philosophies/#include-all-relevant-domain-logic" target="_blank" rel="noopener">the Active Record pattern</a> and holds both the data and the logic about it. Run <a href="https://docs.djangoproject.com/en/stable/intro/overview/#install-it" target="_blank" rel="noopener"><code>makemigrations</code> and <code>migrate</code></a>, and Django writes migration files and creates tables from your models, with no extra tool. In async code, every query method that might block has <a href="https://docs.djangoproject.com/en/stable/topics/db/queries/#asynchronous-queries" target="_blank" rel="noopener">an async variant</a>, like <code>aget()</code>.</p>
+<h3>SQLModel</h3>
+<p>Pick SQLModel for a FastAPI app, so you <a href="https://sqlmodel.tiangolo.com/" target="_blank" rel="noopener">don't duplicate models in SQLAlchemy and Pydantic</a>. FastAPI's author built it as a thin layer on both, and every SQLModel model is also a SQLAlchemy model. Mark the class that maps to a table with <code>table=True</code>, keep the API input and output classes as plain data models, and <a href="https://sqlmodel.tiangolo.com/tutorial/fastapi/multiple-models/#only-inherit-from-data-models" target="_blank" rel="noopener">only inherit from data models</a>. SQLModel covers <a href="https://sqlmodel.tiangolo.com/features/#based-on-sqlalchemy" target="_blank" rel="noopener">the most common use cases</a>; when you need more, plug SQLAlchemy in directly.</p>
+<h3>Peewee</h3>
+<p>Pick Peewee for a small app where SQLAlchemy's concepts are more than you need. It's <a href="https://docs.peewee-orm.com/en/latest/" target="_blank" rel="noopener">a simple and small ORM</a> in a single module, with no required dependencies. An app starts with <a href="https://docs.peewee-orm.com/en/latest/peewee/quickstart.html" target="_blank" rel="noopener">a <code>Database</code> object and <code>Model</code> classes</a>, and a <code>BaseModel</code> carries the database setting for every model.</p>
+<h3>PynamoDB</h3>
+<p>PynamoDB is the pick for Amazon DynamoDB, and it <a href="https://pynamodb.readthedocs.io/en/latest/quickstart.html" target="_blank" rel="noopener">supports the entire DynamoDB API</a>. Define each table as a <code>Model</code> subclass, with the table name in its <code>Meta</code> class and <code>hash_key=True</code> on the key attribute.</p>
+<h3>MongoEngine</h3>
+<p>Pick MongoEngine for MongoDB from synchronous code, and Beanie for asyncio code. MongoEngine is <a href="https://docs.mongoengine.org/" target="_blank" rel="noopener">an object-document mapper based on PyMongo</a>. Connect with <code>connect()</code>, then define your documents as classes: MongoDB never sees that schema, since MongoEngine <a href="https://docs.mongoengine.org/tutorial.html" target="_blank" rel="noopener">enforces it at the application level</a>.</p>
+<h3>Beanie</h3>
+<p>Pick Beanie for MongoDB from asyncio code. It's <a href="https://beanie-odm.dev/" target="_blank" rel="noopener">an asynchronous object-document mapper</a> whose models are Pydantic classes, with data and schema migrations built in. Subclass <code>beanie.Document</code> instead of <code>pydantic.BaseModel</code>, then call <a href="https://beanie-odm.dev/getting-started/#initialization" target="_blank" rel="noopener"><code>init_beanie()</code></a> with your database and the list of models.</p>
+<h3>Django MongoDB Backend</h3>
+<p>Pick Django MongoDB Backend to run a Django project on MongoDB. It's MongoDB's <a href="https://www.mongodb.com/docs/languages/python/django-mongodb/current/" target="_blank" rel="noopener">official Django database backend</a>, so you keep writing Django models. Start a new project from <a href="https://django-mongodb-backend.readthedocs.io/en/latest/intro/configure/" target="_blank" rel="noopener">its project template</a>, which comes configured for MongoDB.</p>
+<h3>Loading related data</h3>
+<p>In SQLAlchemy and the Django ORM, load related rows up front instead of running one query per object. SQLAlchemy's docs call <a href="https://docs.sqlalchemy.org/en/latest/orm/queryguide/relationships.html#what-kind-of-loading-to-use" target="_blank" rel="noopener"><code>selectinload()</code></a> generally the best strategy for collections and <code>joinedload()</code> the most general one for many-to-one. Django's docs say to <a href="https://docs.djangoproject.com/en/stable/topics/db/optimization/#use-queryset-select-related-and-prefetch-related" target="_blank" rel="noopener">use <code>select_related()</code> and <code>prefetch_related()</code></a>. On MongoDB, embed data that belongs to a parent document instead of joining. MongoEngine's tutorial stores comments as an <a href="https://docs.mongoengine.org/tutorial.html#comments" target="_blank" rel="noopener"><code>EmbeddedDocument</code></a> inside a post, and Django MongoDB Backend's FAQ calls <a href="https://django-mongodb-backend.readthedocs.io/en/latest/faq/#querying-across-relational-fields-like-foreignkey-and-manytomanyfield-is-really-slow-is-there-a-way-to-improve-the-speed-of-these-joins" target="_blank" rel="noopener">embedded models</a> the best practice for relational data.</p>
+<h3>More SQLAlchemy resources</h3>
+<p>For more SQLAlchemy tools, see <a href="https://github.com/dahlia/awesome-sqlalchemy" target="_blank" rel="noopener">awesome-sqlalchemy</a>.</p>
+</div>
+  </div>
+</section>
+
+<section class="final-cta" data-nosnippet>
+  <div class="section-shell">
+    <p class="section-label">Contribute</p>
+    <h2>Know a project that belongs here?</h2>
+    <p>Tell us what it does and why it stands out.</p>
+    <div class="final-cta-actions">
+      <a
+        href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+        class="hero-action hero-action-primary"
+        target="_blank"
+        rel="noopener"
+        >Submit a project</a
+      >
+      <a
+        href="https://github.com/vinta/awesome-python"
+        class="hero-action hero-action-secondary"
+        target="_blank"
+        rel="noopener"
+        >Star the repository</a
+      >
+    </div>
+  </div>
+</section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-left">
+        <a href="/" class="footer-brand">Awesome Python</a>
+        <span class="footer-sep">/</span>
+        <a href="/sponsorship/">Sponsorship</a>
+      </div>
+      <div class="footer-links">
+        <span
+          >Made by
+          <a href="https://vinta.ws/" target="_blank" rel="noopener"
+            >Vinta</a
+          ></span
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://github.com/vinta" target="_blank" rel="noopener"
+          >GitHub</a
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://x.com/vinta" target="_blank" rel="noopener"
+          >X (Twitter)</a
+        >
+      </div>
+    </footer>
+
+    <script src="/static/main.js?v=6b343226c7aa"></script>
+  </body>
+</html>

@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Python Build Tools - Awesome Python</title>
+    <meta name="description" content="Run commands named in pyproject.toml with Poe the Poet, or tasks written in Python with Invoke. To rebuild only what changed, use doit, or SCons for C and C++." />
+    <link rel="canonical" href="https://awesome-python.com/categories/build-tools/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Python Build Tools - Awesome Python" />
+    <meta property="og:description" content="Run commands named in pyproject.toml with Poe the Poet, or tasks written in Python with Invoke. To rebuild only what changed, use doit, or SCons for C and C++." />
+    <meta property="og:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta property="og:url" content="https://awesome-python.com/categories/build-tools/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Python Build Tools - Awesome Python" />
+    <meta name="twitter:description" content="Run commands named in pyproject.toml with Poe the Poet, or tasks written in Python with Invoke. To rebuild only what changed, use doit, or SCons for C and C++." />
+    <meta name="twitter:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta name="theme-color" content="#1c1410" />
+    <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="/static/fonts/cormorant-garamond-600-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/static/fonts/manrope-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/static/style.css?v=5715775221a9" />
+    <script>
+      // Local previews must not report to the production property.
+      if (["localhost", "127.0.0.1"].includes(location.hostname)) {
+        window["ga-disable-G-0LMLYE0HER"] = true;
+      }
+    </script>
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-0LMLYE0HER"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-0LMLYE0HER");
+    </script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://awesome-python.com/#website", "@type": "WebSite", "inLanguage": "en", "name": "Awesome Python", "sameAs": "https://github.com/vinta/awesome-python", "url": "https://awesome-python.com/"}, {"@id": "https://awesome-python.com/categories/build-tools/", "@type": "CollectionPage", "description": "Run commands named in pyproject.toml with Poe the Poet, or tasks written in Python with Invoke. To rebuild only what changed, use doit, or SCons for C and C++.", "inLanguage": "en", "isPartOf": {"@id": "https://awesome-python.com/#website", "@type": "WebSite"}, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "name": "invoke", "position": 1, "url": "https://github.com/pyinvoke/invoke"}, {"@type": "ListItem", "name": "poethepoet", "position": 2, "url": "https://github.com/nat-n/poethepoet"}, {"@type": "ListItem", "name": "scons", "position": 3, "url": "https://github.com/SCons/scons"}, {"@type": "ListItem", "name": "doit", "position": 4, "url": "https://github.com/pydoit/doit"}], "numberOfItems": 4}, "name": "Python Build Tools", "url": "https://awesome-python.com/categories/build-tools/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://awesome-python.com/", "name": "Awesome Python", "position": 1}, {"@type": "ListItem", "item": "https://awesome-python.com/categories/build-tools/", "name": "Build Tools", "position": 2}]}]}</script>
+  </head>
+  <body>
+    <a href="#content" class="skip-link">Skip to content</a>
+
+<header class="category-hero">
+  <div class="hero-noise" aria-hidden="true"></div>
+
+  <div class="category-hero-shell">
+    <nav class="hero-topbar category-topbar" aria-label="Site">
+      <a href="/" class="hero-brand-mini">Awesome Python</a>
+      <div class="hero-topbar-actions">
+        <a href="/#library-index" class="hero-topbar-link">All projects</a>
+        <a
+          href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+          class="hero-topbar-link"
+          target="_blank"
+          rel="noopener"
+          >Submit a project</a
+        >
+        <a href="/sponsorship/" class="hero-topbar-link hero-topbar-link-strong">Sponsorship</a>
+      </div>
+    </nav>
+
+    <div class="category-hero-copy">
+      <h1>Build Tools</h1>
+      <div class="category-intro"><p>Run commands named in pyproject.toml with Poe the Poet, or tasks written in Python with Invoke. To rebuild only what changed, use doit, or SCons for C and C++.</p>
+<p>How to choose:</p>
+<ul>
+<li>Short names for a project's commands, kept in pyproject.toml: <a href="#entry-poethepoet">Poe the Poet</a></li>
+<li>Tasks written as Python functions that run shell commands: <a href="#entry-invoke">Invoke</a></li>
+<li>Tasks that skip work whose input files haven't changed: <a href="#entry-doit">doit</a></li>
+<li>Replacing Make in a C or C++ project: <a href="#entry-scons">SCons</a></li>
+</ul>
+</div>
+      <nav class="jump-links" aria-label="On this page">
+        <a class="jump-link" href="#guide">Build Tools guide</a>
+      </nav>
+    </div>
+
+  </div>
+</header>
+    <main id="content">
+      <noscript
+        ><div class="noscript-msg" data-nosnippet>
+          Search, sorting, and row details need JavaScript. The full list is also on
+          <a href="https://github.com/vinta/awesome-python">GitHub</a>.
+        </div></noscript
+      >
+<section class="sponsor-band" aria-labelledby="sponsor-heading" data-nosnippet>
+  <div class="section-shell sponsor-shell">
+    <header class="sponsor-meta">
+      <p class="section-label" id="sponsor-heading">Sponsors</p>
+      <a class="sponsor-become" href="/sponsorship/"> Become a sponsor </a>
+    </header>
+    <ul class="sponsor-list">
+      <li class="sponsor">
+        <a
+          class="sponsor-link"
+          href="https://ipulseai.com?utm_source=awesome-python&amp;utm_medium=sponsorship&amp;utm_campaign=sponsor&amp;utm_content=website"
+          target="_blank"
+          rel="sponsored noopener"
+        >
+          <span class="sponsor-name">iPulse AI</span>
+        </a>
+        <p class="sponsor-desc">Open Agentic Investment Research Platform. Inspect deep multi-agent market forecasts and stock picks.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="results-section" id="library-index">
+  <div class="results-intro section-shell" data-nosnippet>
+    <p class="order-note">
+Listed in editorial order.      <strong>Click a column header</strong> to re-sort the whole list.
+    </p>
+    <p class="results-note">
+Press <kbd>/</kbd> to search. Tags open their category. Click a row for
+      details.
+    </p>
+  </div>
+
+  <div class="controls section-shell" data-nosnippet>
+    <h2 class="sr-only">Search and filter</h2>
+    <div class="search-wrap">
+      <svg
+        class="search-icon"
+        aria-hidden="true"
+        width="16"
+        height="16"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <circle cx="11" cy="11" r="8" />
+        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+      </svg>
+      <input
+        type="search"
+        class="search"
+        placeholder="Search 4 projects in Build Tools…"
+        data-short-placeholder="Search 4 projects…"
+        aria-label="Search projects"
+      />
+    </div>
+  </div>
+
+  <h2 class="sr-only">Results</h2>
+  <div
+    class="table-wrap"
+    tabindex="0"
+    role="region"
+    aria-label="Projects table"
+  >
+    <table class="table" data-default-sort="editorial">
+      <thead>
+        <tr>
+          <th class="col-num"><span class="sr-only">Row number</span></th>
+          <th class="col-name" data-sort="name">
+            <button type="button" class="sort-btn">Project Name</button>
+          </th>
+          <th class="col-downloads" data-sort="downloads">
+            <button type="button" class="sort-btn" title="PyPI downloads, last 30 days">PyPI Downloads</button>
+          </th>
+          <th class="col-stars" data-sort="stars">
+            <button type="button" class="sort-btn">GitHub Stars</button>
+          </th>
+          <th class="col-commit" data-sort="commit-time">
+            <button type="button" class="sort-btn">Last Commit</button>
+          </th>
+          <th class="col-cat">Tags</th>
+          <th class="col-arrow">
+            <button class="back-to-top" aria-label="Back to top">
+              <span class="back-to-top-label">Top</span> &uarr;
+            </button>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+                <tr
+          class="row"
+id="entry-invoke"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-1"
+        >
+          <td class="col-num">1</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/pyinvoke/invoke" target="_blank" rel="noopener"
+              >invoke</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Build Tools</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag active repeats-heading"
+              href="/categories/build-tools/"
+              >Build Tools</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/developer-tools/"
+            >
+              Developer Tools
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A tool for managing shell-oriented subprocesses and organizing executable Python code into CLI-invokable tasks.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-1">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/pyinvoke/invoke"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/pyinvoke/invoke</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-poethepoet"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-2"
+        >
+          <td class="col-num">2</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/nat-n/poethepoet" target="_blank" rel="noopener"
+              >poethepoet</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Build Tools</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag active repeats-heading"
+              href="/categories/build-tools/"
+              >Build Tools</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/developer-tools/"
+            >
+              Developer Tools
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A task runner that defines tasks in pyproject.toml and works with poetry or uv.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-2">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/nat-n/poethepoet"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/nat-n/poethepoet</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-scons"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-3"
+        >
+          <td class="col-num">3</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/SCons/scons" target="_blank" rel="noopener"
+              >scons</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Build Tools</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag active repeats-heading"
+              href="/categories/build-tools/"
+              >Build Tools</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/developer-tools/"
+            >
+              Developer Tools
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A cross-platform substitute for Make, with build files written in Python.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-3">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/SCons/scons"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/SCons/scons</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-doit"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-4"
+        >
+          <td class="col-num">4</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/pydoit/doit" target="_blank" rel="noopener"
+              >doit</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Build Tools</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a
+              class="tag active repeats-heading"
+              href="/categories/build-tools/"
+              >Build Tools</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/developer-tools/"
+            >
+              Developer Tools
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A task runner and build tool.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-4">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/pydoit/doit"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/pydoit/doit</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+
+      </tbody>
+    </table>
+  </div>
+
+  <div class="no-results" hidden data-nosnippet>
+    <p>No projects match your search.</p>
+    <p class="no-results-hint">
+      Try a broader term, or
+      <button class="no-results-clear">browse all projects</button>.
+    </p>
+  </div>
+</section>
+
+<section class="guide-band" id="guide">
+  <div class="guide-section section-shell">
+    <h2>Build Tools guide</h2>
+    <div class="guide-body"><h3>Poe the Poet</h3>
+<p>Pick Poe the Poet over Invoke when you'd rather declare your tasks than code them. It keeps them in <code>pyproject.toml</code> and <a href="https://poethepoet.natn.io/" target="_blank" rel="noopener">runs them in your project's virtual environment</a>, so with Poetry or uv you skip <code>poetry run</code> and <code>uv run</code>. List your tasks under <code>[tool.poe.tasks]</code>, where a string is <a href="https://poethepoet.natn.io/tasks/index.html" target="_blank" rel="noopener">a command run without a shell</a>, an array runs other tasks in order, and a <code>script</code> task calls a Python function. Then run one by name, like <code>poe test</code>.</p>
+<h3>Invoke</h3>
+<p>Pick Invoke when you'd rather write tasks as Python functions that run shell commands. <a href="https://docs.pyinvoke.org/en/latest/getting-started.html" target="_blank" rel="noopener">Make a file called <code>tasks.py</code></a>, decorate each function with <code>@task</code>, and give it a context argument as its first parameter, <code>c</code> by convention. <code>c.run()</code> runs a shell command and returns a result with its output and exit code. The function's arguments become command-line flags, and <a href="https://www.pyinvoke.org/" target="_blank" rel="noopener">one call can run several tasks</a>, like <code>invoke clean build</code>.</p>
+<h3>doit</h3>
+<p>Pick doit when a rerun should skip tasks whose inputs haven't changed: it <a href="https://pydoit.org/" target="_blank" rel="noopener">tracks file dependencies</a>. Write tasks in <code>dodo.py</code> as functions named <code>task_*</code> that <a href="https://pydoit.org/tasks.html" target="_blank" rel="noopener">return dictionaries</a>: <code>actions</code> holds shell commands or Python functions, <code>file_dep</code> the input files, and <code>targets</code> the files a task creates. Run <code>doit</code>, and a second run with unchanged inputs does nothing.</p>
+<h3>SCons</h3>
+<p>Pick SCons to replace Make in a C or C++ project when you'd rather write the build in Python. Its <code>SConstruct</code> file is <a href="https://scons.org/doc/latest/HTML/scons-user/ch02s05.html" target="_blank" rel="noopener">the SCons equivalent of a Makefile</a>, and it's a Python script: <a href="https://scons.org/doc/latest/HTML/scons-user/ch02.html" target="_blank" rel="noopener"><code>Program('hello.c')</code></a> is a complete one. SCons <a href="https://scons.org/doc/latest/HTML/scons-user/ch06s02.html" target="_blank" rel="noopener">scans your source files for <code>#include</code> lines</a> and records each header it includes as a dependency, with no <code>make depend</code> step. It decides whether a file changed <a href="https://scons.org/doc/latest/HTML/scons-user/ch06.html" target="_blank" rel="noopener">by a hash of its contents</a>, not its modification time, so touching a file doesn't trigger a rebuild.</p>
+<h3>Packaging a Python project</h3>
+<p>To build or publish your own Python package, see <a href="/categories/package-management/" target="_blank" rel="noopener">Package Management</a>.</p>
+</div>
+  </div>
+</section>
+
+<section class="final-cta" data-nosnippet>
+  <div class="section-shell">
+    <p class="section-label">Contribute</p>
+    <h2>Know a project that belongs here?</h2>
+    <p>Tell us what it does and why it stands out.</p>
+    <div class="final-cta-actions">
+      <a
+        href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+        class="hero-action hero-action-primary"
+        target="_blank"
+        rel="noopener"
+        >Submit a project</a
+      >
+      <a
+        href="https://github.com/vinta/awesome-python"
+        class="hero-action hero-action-secondary"
+        target="_blank"
+        rel="noopener"
+        >Star the repository</a
+      >
+    </div>
+  </div>
+</section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-left">
+        <a href="/" class="footer-brand">Awesome Python</a>
+        <span class="footer-sep">/</span>
+        <a href="/sponsorship/">Sponsorship</a>
+      </div>
+      <div class="footer-links">
+        <span
+          >Made by
+          <a href="https://vinta.ws/" target="_blank" rel="noopener"
+            >Vinta</a
+          ></span
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://github.com/vinta" target="_blank" rel="noopener"
+          >GitHub</a
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://x.com/vinta" target="_blank" rel="noopener"
+          >X (Twitter)</a
+        >
+      </div>
+    </footer>
+
+    <script src="/static/main.js?v=6b343226c7aa"></script>
+  </body>
+</html>

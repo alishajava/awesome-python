@@ -1,0 +1,1491 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Python Code Analysis Libraries - Awesome Python</title>
+    <meta name="description" content="Start Python code analysis with Ruff: it lints and formats. Ruff doesn&#39;t check types, so add a type checker, and have pre-commit run both on every commit." />
+    <link rel="canonical" href="https://awesome-python.com/categories/code-analysis/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Python Code Analysis Libraries - Awesome Python" />
+    <meta property="og:description" content="Start Python code analysis with Ruff: it lints and formats. Ruff doesn&#39;t check types, so add a type checker, and have pre-commit run both on every commit." />
+    <meta property="og:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta property="og:url" content="https://awesome-python.com/categories/code-analysis/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Python Code Analysis Libraries - Awesome Python" />
+    <meta name="twitter:description" content="Start Python code analysis with Ruff: it lints and formats. Ruff doesn&#39;t check types, so add a type checker, and have pre-commit run both on every commit." />
+    <meta name="twitter:image" content="https://awesome-python.com/static/og-image.png" />
+    <meta name="theme-color" content="#1c1410" />
+    <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="/static/fonts/cormorant-garamond-600-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/static/fonts/manrope-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/static/style.css?v=5715775221a9" />
+    <script>
+      // Local previews must not report to the production property.
+      if (["localhost", "127.0.0.1"].includes(location.hostname)) {
+        window["ga-disable-G-0LMLYE0HER"] = true;
+      }
+    </script>
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-0LMLYE0HER"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-0LMLYE0HER");
+    </script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://awesome-python.com/#website", "@type": "WebSite", "inLanguage": "en", "name": "Awesome Python", "sameAs": "https://github.com/vinta/awesome-python", "url": "https://awesome-python.com/"}, {"@id": "https://awesome-python.com/categories/code-analysis/", "@type": "CollectionPage", "description": "Start Python code analysis with Ruff: it lints and formats. Ruff doesn\u0027t check types, so add a type checker, and have pre-commit run both on every commit.", "inLanguage": "en", "isPartOf": {"@id": "https://awesome-python.com/#website", "@type": "WebSite"}, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "name": "import-linter", "position": 1, "url": "https://github.com/import-linter/import-linter"}, {"@type": "ListItem", "name": "vulture", "position": 2, "url": "https://github.com/jendrikseipp/vulture"}, {"@type": "ListItem", "name": "complexipy", "position": 3, "url": "https://github.com/rohaquinlop/complexipy"}, {"@type": "ListItem", "name": "prospector", "position": 4, "url": "https://github.com/prospector-dev/prospector"}, {"@type": "ListItem", "name": "pre-commit", "position": 5, "url": "https://github.com/pre-commit/pre-commit"}, {"@type": "ListItem", "name": "ruff", "position": 6, "url": "https://github.com/astral-sh/ruff"}, {"@type": "ListItem", "name": "black", "position": 7, "url": "https://github.com/psf/black"}, {"@type": "ListItem", "name": "isort", "position": 8, "url": "https://github.com/PyCQA/isort"}, {"@type": "ListItem", "name": "pylint", "position": 9, "url": "https://github.com/pylint-dev/pylint"}, {"@type": "ListItem", "name": "flake8", "position": 10, "url": "https://github.com/PyCQA/flake8"}, {"@type": "ListItem", "name": "bandit", "position": 11, "url": "https://github.com/PyCQA/bandit"}, {"@type": "ListItem", "name": "rope", "position": 12, "url": "https://github.com/python-rope/rope"}, {"@type": "ListItem", "name": "ast-grep-cli", "position": 13, "url": "https://github.com/ast-grep/ast-grep"}, {"@type": "ListItem", "name": "mypy", "position": 14, "url": "https://github.com/python/mypy"}, {"@type": "ListItem", "name": "ty", "position": 15, "url": "https://github.com/astral-sh/ty"}, {"@type": "ListItem", "name": "pyright", "position": 16, "url": "https://github.com/microsoft/pyright"}, {"@type": "ListItem", "name": "basedpyright", "position": 17, "url": "https://github.com/DetachHead/basedpyright"}, {"@type": "ListItem", "name": "pyrefly", "position": 18, "url": "https://github.com/pyrefly-org/pyrefly"}], "numberOfItems": 18}, "name": "Python Code Analysis Libraries", "url": "https://awesome-python.com/categories/code-analysis/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://awesome-python.com/", "name": "Awesome Python", "position": 1}, {"@type": "ListItem", "item": "https://awesome-python.com/categories/code-analysis/", "name": "Code Analysis", "position": 2}]}]}</script>
+  </head>
+  <body>
+    <a href="#content" class="skip-link">Skip to content</a>
+
+<header class="category-hero">
+  <div class="hero-noise" aria-hidden="true"></div>
+
+  <div class="category-hero-shell">
+    <nav class="hero-topbar category-topbar" aria-label="Site">
+      <a href="/" class="hero-brand-mini">Awesome Python</a>
+      <div class="hero-topbar-actions">
+        <a href="/#library-index" class="hero-topbar-link">All projects</a>
+        <a
+          href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+          class="hero-topbar-link"
+          target="_blank"
+          rel="noopener"
+          >Submit a project</a
+        >
+        <a href="/sponsorship/" class="hero-topbar-link hero-topbar-link-strong">Sponsorship</a>
+      </div>
+    </nav>
+
+    <div class="category-hero-copy">
+      <h1>Code Analysis</h1>
+      <div class="category-intro"><p>Start Python code analysis with Ruff: it lints and formats. Ruff doesn't check types, so add a type checker, and have pre-commit run both on every commit.</p>
+<p>How to choose:</p>
+<ul>
+<li>Linting and formatting: <a href="#entry-ruff">Ruff</a></li>
+<li>Type checks that rely on mypy plugins: <a href="#entry-mypy">mypy</a></li>
+<li>A type checker from the makers of Ruff: <a href="#entry-ty">ty</a></li>
+<li>Type checking in your editor: <a href="#entry-pyright">Pyright</a> through Pylance in VS Code, <a href="#entry-basedpyright">basedpyright</a> elsewhere</li>
+<li>A new checker that reads your existing mypy config: <a href="#entry-pyrefly">Pyrefly</a></li>
+<li>Running your checks on every commit: <a href="#entry-pre-commit">pre-commit</a></li>
+<li>Rules for which modules may import which: <a href="#entry-import-linter">Import Linter</a></li>
+<li>Dead code or tangled functions: <a href="#entry-vulture">Vulture</a>, or <a href="#entry-complexipy">complexipy</a> for complexity</li>
+<li>Pylint, pycodestyle, and McCabe under one command: <a href="#entry-prospector">Prospector</a></li>
+<li>Inference-based checks on code that isn't fully typed: <a href="#entry-pylint">Pylint</a></li>
+<li>A lint plugin of your own: <a href="#entry-flake8">Flake8</a></li>
+<li>Security scans with a baseline of known issues: <a href="#entry-bandit">Bandit</a></li>
+<li>Refactoring: <a href="#entry-rope">Rope</a>, or ast-grep to rewrite code by pattern</li>
+</ul>
+</div>
+      <nav class="jump-links" aria-label="On this page">
+        <a class="jump-link" href="#general">General</a>
+        <a class="jump-link" href="#git-hooks">Git Hooks</a>
+        <a class="jump-link" href="#linters-and-formatters">Linters and Formatters</a>
+        <a class="jump-link" href="#refactoring">Refactoring</a>
+        <a class="jump-link" href="#type-checkers">Type Checkers</a>
+        <a class="jump-link" href="#guide">Code Analysis guide</a>
+      </nav>
+    </div>
+
+  </div>
+</header>
+    <main id="content">
+      <noscript
+        ><div class="noscript-msg" data-nosnippet>
+          Search, sorting, and row details need JavaScript. The full list is also on
+          <a href="https://github.com/vinta/awesome-python">GitHub</a>.
+        </div></noscript
+      >
+<section class="sponsor-band" aria-labelledby="sponsor-heading" data-nosnippet>
+  <div class="section-shell sponsor-shell">
+    <header class="sponsor-meta">
+      <p class="section-label" id="sponsor-heading">Sponsors</p>
+      <a class="sponsor-become" href="/sponsorship/"> Become a sponsor </a>
+    </header>
+    <ul class="sponsor-list">
+      <li class="sponsor">
+        <a
+          class="sponsor-link"
+          href="https://ipulseai.com?utm_source=awesome-python&amp;utm_medium=sponsorship&amp;utm_campaign=sponsor&amp;utm_content=website"
+          target="_blank"
+          rel="sponsored noopener"
+        >
+          <span class="sponsor-name">iPulse AI</span>
+        </a>
+        <p class="sponsor-desc">Open Agentic Investment Research Platform. Inspect deep multi-agent market forecasts and stock picks.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="results-section" id="library-index">
+  <div class="results-intro section-shell" data-nosnippet>
+    <p class="order-note">
+Listed in editorial order, grouped by use case.      <strong>Click a column header</strong> to re-sort the whole list.
+    </p>
+    <p class="results-note">
+Press <kbd>/</kbd> to search. Tags open their category. Click a row for
+      details.
+    </p>
+  </div>
+
+  <div class="controls section-shell" data-nosnippet>
+    <h2 class="sr-only">Search and filter</h2>
+    <div class="search-wrap">
+      <svg
+        class="search-icon"
+        aria-hidden="true"
+        width="16"
+        height="16"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <circle cx="11" cy="11" r="8" />
+        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+      </svg>
+      <input
+        type="search"
+        class="search"
+        placeholder="Search 18 projects in Code Analysis…"
+        data-short-placeholder="Search 18 projects…"
+        aria-label="Search projects"
+      />
+    </div>
+  </div>
+
+  <h2 class="sr-only">Results</h2>
+  <div
+    class="table-wrap"
+    tabindex="0"
+    role="region"
+    aria-label="Projects table"
+  >
+    <table class="table" data-default-sort="editorial">
+      <thead>
+        <tr>
+          <th class="col-num"><span class="sr-only">Row number</span></th>
+          <th class="col-name" data-sort="name">
+            <button type="button" class="sort-btn">Project Name</button>
+          </th>
+          <th class="col-downloads" data-sort="downloads">
+            <button type="button" class="sort-btn" title="PyPI downloads, last 30 days">PyPI Downloads</button>
+          </th>
+          <th class="col-stars" data-sort="stars">
+            <button type="button" class="sort-btn">GitHub Stars</button>
+          </th>
+          <th class="col-commit" data-sort="commit-time">
+            <button type="button" class="sort-btn">Last Commit</button>
+          </th>
+          <th class="col-cat">Tags</th>
+          <th class="col-arrow">
+            <button class="back-to-top" aria-label="Back to top">
+              <span class="back-to-top-label">Top</span> &uarr;
+            </button>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="general">
+<a href="/categories/code-analysis/general/">General</a>              <span class="group-count">4 projects</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-import-linter"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-1"
+        >
+          <td class="col-num">1</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/import-linter/import-linter" target="_blank" rel="noopener"
+              >import-linter</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Code Analysis</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/code-analysis/#general">
+              General
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/code-analysis/"
+              >Code Analysis</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/developer-tools/"
+            >
+              Developer Tools
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A linter that enforces architectural constraints on imports between Python modules.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-1">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/import-linter/import-linter"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/import-linter/import-linter</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-vulture"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-2"
+        >
+          <td class="col-num">2</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/jendrikseipp/vulture" target="_blank" rel="noopener"
+              >vulture</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Code Analysis</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/code-analysis/#general">
+              General
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/code-analysis/"
+              >Code Analysis</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/developer-tools/"
+            >
+              Developer Tools
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A tool for finding and analyzing dead Python code.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-2">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/jendrikseipp/vulture"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/jendrikseipp/vulture</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-complexipy"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-3"
+        >
+          <td class="col-num">3</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/rohaquinlop/complexipy" target="_blank" rel="noopener"
+              >complexipy</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Code Analysis</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/code-analysis/#general">
+              General
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/code-analysis/"
+              >Code Analysis</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/developer-tools/"
+            >
+              Developer Tools
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Cognitive complexity analysis for Python code, written in Rust.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-3">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/rohaquinlop/complexipy"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/rohaquinlop/complexipy</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-prospector"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-4"
+        >
+          <td class="col-num">4</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/prospector-dev/prospector" target="_blank" rel="noopener"
+              >prospector</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Code Analysis</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/code-analysis/#general">
+              General
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/code-analysis/"
+              >Code Analysis</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/developer-tools/"
+            >
+              Developer Tools
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A tool to analyze Python code.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-4">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/prospector-dev/prospector"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/prospector-dev/prospector</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="git-hooks">
+<a href="/categories/code-analysis/git-hooks/">Git Hooks</a>              <span class="group-count">1 project</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-pre-commit"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-5"
+        >
+          <td class="col-num">5</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/pre-commit/pre-commit" target="_blank" rel="noopener"
+              >pre-commit</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Code Analysis</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/code-analysis/#git-hooks">
+              Git Hooks
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/code-analysis/"
+              >Code Analysis</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/developer-tools/"
+            >
+              Developer Tools
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A framework for managing and maintaining multi-language pre-commit hooks.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-5">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/pre-commit/pre-commit"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/pre-commit/pre-commit</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="linters-and-formatters">
+<a href="/categories/code-analysis/linters-and-formatters/">Linters and Formatters</a>              <span class="group-count">6 projects</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-ruff"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-6"
+        >
+          <td class="col-num">6</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/astral-sh/ruff" target="_blank" rel="noopener"
+              >ruff</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Code Analysis</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/code-analysis/#linters-and-formatters">
+              Linters and Formatters
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/code-analysis/"
+              >Code Analysis</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/developer-tools/"
+            >
+              Developer Tools
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">An extremely fast Python linter and code formatter.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-6">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/astral-sh/ruff"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/astral-sh/ruff</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-black"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-7"
+        >
+          <td class="col-num">7</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/psf/black" target="_blank" rel="noopener"
+              >black</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Code Analysis</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/code-analysis/#linters-and-formatters">
+              Linters and Formatters
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/code-analysis/"
+              >Code Analysis</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/developer-tools/"
+            >
+              Developer Tools
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">The uncompromising Python code formatter.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-7">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/psf/black"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/psf/black</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-isort"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-8"
+        >
+          <td class="col-num">8</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/PyCQA/isort" target="_blank" rel="noopener"
+              >isort</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Code Analysis</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/code-analysis/#linters-and-formatters">
+              Linters and Formatters
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/code-analysis/"
+              >Code Analysis</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/developer-tools/"
+            >
+              Developer Tools
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A Python utility / library to sort imports.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-8">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/PyCQA/isort"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/PyCQA/isort</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-pylint"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-9"
+        >
+          <td class="col-num">9</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/pylint-dev/pylint" target="_blank" rel="noopener"
+              >pylint</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Code Analysis</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/code-analysis/#linters-and-formatters">
+              Linters and Formatters
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/code-analysis/"
+              >Code Analysis</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/developer-tools/"
+            >
+              Developer Tools
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A fully customizable source code analyzer.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-9">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/pylint-dev/pylint"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/pylint-dev/pylint</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-flake8"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-10"
+        >
+          <td class="col-num">10</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/PyCQA/flake8" target="_blank" rel="noopener"
+              >flake8</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Code Analysis</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/code-analysis/#linters-and-formatters">
+              Linters and Formatters
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/code-analysis/"
+              >Code Analysis</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/developer-tools/"
+            >
+              Developer Tools
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A wrapper around <code>pycodestyle</code>, <code>pyflakes</code> and McCabe.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-10">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-also-see">
+                Also see: <a
+                  href="https://github.com/DmytroLitvinov/awesome-flake8-extensions"
+                  target="_blank"
+                  rel="noopener"
+                  >awesome-flake8-extensions</a
+                >              </div>
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/PyCQA/flake8"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/PyCQA/flake8</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-bandit"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-11"
+        >
+          <td class="col-num">11</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/PyCQA/bandit" target="_blank" rel="noopener"
+              >bandit</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Code Analysis</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/code-analysis/#linters-and-formatters">
+              Linters and Formatters
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/code-analysis/"
+              >Code Analysis</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/developer-tools/"
+            >
+              Developer Tools
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A tool designed to find common security issues in Python code.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-11">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/PyCQA/bandit"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/PyCQA/bandit</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="refactoring">
+<a href="/categories/code-analysis/refactoring/">Refactoring</a>              <span class="group-count">2 projects</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-rope"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-12"
+        >
+          <td class="col-num">12</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/python-rope/rope" target="_blank" rel="noopener"
+              >rope</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Code Analysis</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/code-analysis/#refactoring">
+              Refactoring
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/code-analysis/"
+              >Code Analysis</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/developer-tools/"
+            >
+              Developer Tools
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Rope is a Python refactoring library.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-12">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/python-rope/rope"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/python-rope/rope</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-ast-grep-cli"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-13"
+        >
+          <td class="col-num">13</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/ast-grep/ast-grep" target="_blank" rel="noopener"
+              >ast-grep-cli</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Code Analysis</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/code-analysis/#refactoring">
+              Refactoring
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/code-analysis/"
+              >Code Analysis</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/developer-tools/"
+            >
+              Developer Tools
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A CLI tool for structural code search, linting, and rewriting based on syntax trees.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-13">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/ast-grep/ast-grep"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/ast-grep/ast-grep</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+        <tr class="group-row">
+          <th colspan="7" scope="rowgroup">
+            <h2 id="type-checkers">
+<a href="/categories/code-analysis/type-checkers/">Type Checkers</a>              <span class="group-count">5 projects</span>
+            </h2>
+          </th>
+        </tr>
+                <tr
+          class="row"
+id="entry-mypy"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-14"
+        >
+          <td class="col-num">14</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/python/mypy" target="_blank" rel="noopener"
+              >mypy</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Code Analysis</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/code-analysis/#type-checkers">
+              Type Checkers
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/code-analysis/"
+              >Code Analysis</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/developer-tools/"
+            >
+              Developer Tools
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A static type checker for Python.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-14">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/python/mypy"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/python/mypy</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-ty"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-15"
+        >
+          <td class="col-num">15</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/astral-sh/ty" target="_blank" rel="noopener"
+              >ty</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Code Analysis</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/code-analysis/#type-checkers">
+              Type Checkers
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/code-analysis/"
+              >Code Analysis</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/developer-tools/"
+            >
+              Developer Tools
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">An extremely fast Python type checker and language server.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-15">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/astral-sh/ty"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/astral-sh/ty</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-pyright"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-16"
+        >
+          <td class="col-num">16</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/microsoft/pyright" target="_blank" rel="noopener"
+              >pyright</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Code Analysis</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/code-analysis/#type-checkers">
+              Type Checkers
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/code-analysis/"
+              >Code Analysis</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/developer-tools/"
+            >
+              Developer Tools
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">Full-featured static type checker for Python from Microsoft, the engine behind Pylance.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-16">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/microsoft/pyright"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/microsoft/pyright</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-basedpyright"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-17"
+        >
+          <td class="col-num">17</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/DetachHead/basedpyright" target="_blank" rel="noopener"
+              >basedpyright</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Code Analysis</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/code-analysis/#type-checkers">
+              Type Checkers
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/code-analysis/"
+              >Code Analysis</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/developer-tools/"
+            >
+              Developer Tools
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A pyright fork with stricter defaults and Pylance features in its language server.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-17">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/DetachHead/basedpyright"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/DetachHead/basedpyright</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+                <tr
+          class="row"
+id="entry-pyrefly"          tabindex="0"
+          aria-expanded="false"
+          aria-controls="expand-18"
+        >
+          <td class="col-num">18</td>
+          <td class="col-name">
+            <a class="project-link" href="https://github.com/pyrefly-org/pyrefly" target="_blank" rel="noopener"
+              >pyrefly</a
+            >
+            <span class="mobile-cat repeats-heading"
+              >Code Analysis</span
+            >
+          </td>
+          <td class="col-downloads">
+<span class="source-badge">Not on PyPI</span>          </td>
+          <td class="col-stars">
+&mdash;          </td>
+          <td class="col-commit">
+&mdash;          </td>
+          <td class="col-cat">
+            <a class="tag repeats-heading" href="/categories/code-analysis/#type-checkers">
+              Type Checkers
+            </a>
+            <a
+              class="tag active repeats-heading"
+              href="/categories/code-analysis/"
+              >Code Analysis</a
+            >
+            <a
+              class="tag tag-group"
+              href="/categories/developer-tools/"
+            >
+              Developer Tools
+            </a>
+          </td>
+          <td class="col-arrow"><span class="arrow" aria-hidden="true">&rarr;</span></td>
+        </tr>
+        <tr class="desc-row">
+          <td class="col-num"></td>
+          <td colspan="6">
+            <div class="desc-text">A fast type checker and language server for Python.</div>
+          </td>
+        </tr>
+        <tr class="expand-row" id="expand-18">
+          <td></td>
+          <td colspan="5">
+            <div class="expand-content">
+              <div class="expand-meta">
+<a
+                  class="project-link"
+                  href="https://github.com/pyrefly-org/pyrefly"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/pyrefly-org/pyrefly</a
+                >
+               </div>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+
+
+      </tbody>
+    </table>
+  </div>
+
+  <div class="no-results" hidden data-nosnippet>
+    <p>No projects match your search.</p>
+    <p class="no-results-hint">
+      Try a broader term, or
+      <button class="no-results-clear">browse all projects</button>.
+    </p>
+  </div>
+</section>
+
+<section class="guide-band" id="guide">
+  <div class="guide-section section-shell">
+    <h2>Code Analysis guide</h2>
+    <div class="guide-body"><h3>Ruff</h3>
+<p>Pick Ruff as your linter and formatter: its docs say it <a href="https://docs.astral.sh/ruff/" target="_blank" rel="noopener">can replace Flake8 and dozens of its plugins, Black, and isort</a>. Start with <a href="https://docs.astral.sh/ruff/rules/" target="_blank" rel="noopener">the default rule set</a>: it catches common errors like unused imports with zero configuration. Run <code>ruff check</code> to lint and <code>ruff format</code> to format. The formatter is a drop-in replacement for Black, but it <a href="https://docs.astral.sh/ruff/formatter/" target="_blank" rel="noopener">isn't meant to be used interchangeably with Black</a>, so pick one per project. Ruff is <a href="https://docs.astral.sh/ruff/faq/#how-does-ruff-compare-to-ty-mypy-pyright-or-pyre" target="_blank" rel="noopener">a linter, not a type checker</a>, and its docs recommend running one alongside it.</p>
+<h3>mypy</h3>
+<p>Pick mypy when your code relies on a mypy plugin, since <a href="https://github.com/microsoft/pyright/blob/main/docs/mypy-comparison.md#plugins" target="_blank" rel="noopener">Pyright</a> and ty have no plugin system. Its <a href="https://mypy.readthedocs.io/en/latest/extending_mypy.html" target="_blank" rel="noopener">plugins</a> teach mypy about libraries that are hard to describe with standard type hints. By default, mypy <a href="https://mypy.readthedocs.io/en/latest/getting_started.html" target="_blank" rel="noopener">skips functions without annotations</a>, while Pyright and ty check their bodies too. On an existing codebase, its docs say to <a href="https://mypy.readthedocs.io/en/latest/existing_code.html#start-small" target="_blank" rel="noopener">start small</a>: get mypy passing on one part of the code before you add annotations.</p>
+<h3>ty</h3>
+<p>Pick ty when you already run Ruff and want a type checker from the same team, <a href="https://docs.astral.sh/ty/" target="_blank" rel="noopener">designed for adoption</a> on partially typed code. It <a href="https://docs.astral.sh/ty/reference/typing-faq/#why-doesnt-ty-warn-about-missing-type-annotations" target="_blank" rel="noopener">doesn't flag missing annotations</a> and infers types where it can. For that check, its docs point you to Ruff's opt-in <code>ANN</code> rules. Run <code>ty check</code>, and it checks every Python file in your project.</p>
+<h3>Pyright</h3>
+<p>Pick Pyright for type checking in VS Code, where its docs <a href="https://github.com/microsoft/pyright/blob/main/docs/installation.md" target="_blank" rel="noopener">recommend the Pylance extension</a>. Pylance runs Pyright's checker and adds features like semantic highlighting. Pyright is <a href="https://github.com/microsoft/pyright" target="_blank" rel="noopener">a standards-based type checker</a> built for large codebases. Start with <a href="https://github.com/microsoft/pyright/blob/main/docs/getting-started.md" target="_blank" rel="noopener">a minimal <code>pyrightconfig.json</code></a> that lists the code to check, run Pyright with its default settings, then add annotations as you go.</p>
+<h3>basedpyright</h3>
+<p>Pick basedpyright for Pyright's checks with <a href="https://docs.basedpyright.com/latest/benefits-over-pyright/better-defaults/" target="_blank" rel="noopener">every diagnostic rule on by default</a>, the less severe ones reported as warnings. It also brings <a href="https://docs.basedpyright.com/latest/benefits-over-pyright/pylance-features/" target="_blank" rel="noopener">Pylance's features to any editor</a> that supports the language server protocol. On an existing project, write <a href="https://docs.basedpyright.com/latest/benefits-over-pyright/baseline/" target="_blank" rel="noopener">a baseline</a> of the current errors and commit it, so only new or modified code reports errors.</p>
+<h3>Pyrefly</h3>
+<p>Try Pyrefly on a project that runs mypy or Pyright today. When it finds that configuration and no Pyrefly config of its own, <code>pyrefly check</code> <a href="https://pyrefly.org/en/docs/compare/#try-it-alongside-your-current-checker" target="_blank" rel="noopener">reads it for the run</a> without writing anything to disk. To switch, run <a href="https://pyrefly.org/en/docs/installation/" target="_blank" rel="noopener"><code>pyrefly init</code></a>, which attempts to migrate that configuration.</p>
+<h3>pre-commit</h3>
+<p>Use pre-commit to run your linters, formatters, and type checkers before every commit. It's <a href="https://pre-commit.com/#introduction" target="_blank" rel="noopener">a multi-language package manager for git hooks</a>, and Ruff, Black, isort, Flake8, and Bandit all document a hook for it. List your hooks in <code>.pre-commit-config.yaml</code>, run <code>pre-commit install</code>, and <a href="https://pre-commit.com/#quick-start" target="_blank" rel="noopener">run them against all files</a> whenever you add one.</p>
+<h3>Import Linter</h3>
+<p>Pick Import Linter to keep the parts of your architecture apart: it <a href="https://import-linter.readthedocs.io/en/latest/" target="_blank" rel="noopener">imposes constraints on the imports</a> between your modules. Write your contracts in a <code>.importlinter</code> file, and <code>lint-imports</code> fails whenever your code breaks one.</p>
+<h3>Vulture</h3>
+<p>Pick Vulture to find unused code in a large codebase, from functions and classes to unreachable code. Point it at your files or packages, like <a href="https://github.com/jendrikseipp/vulture#usage" target="_blank" rel="noopener"><code>vulture myscript.py mypackage/</code></a>. Run it on your test suite too, and it also finds untested code.</p>
+<h3>complexipy</h3>
+<p>Pick complexipy to flag functions whose control flow is hard to follow. It scores <a href="https://complexipy.com/" target="_blank" rel="noopener">cognitive complexity</a>, where each level of nesting adds to a function's score. Run <code>complexipy .</code> on your project and set the score above which a function fails.</p>
+<h3>Prospector</h3>
+<p>Pick Prospector to run several analysis tools as one: it <a href="https://prospector.landscape.io/en/stable/" target="_blank" rel="noopener">brings together</a> Pylint, pycodestyle, and McCabe complexity, with default profiles meant to be useful out of the box. Run <code>prospector</code> from your project root with no arguments, and it <a href="https://prospector.landscape.io/en/stable/usage.html" target="_blank" rel="noopener">figures out the rest</a> with sensible defaults.</p>
+<h3>Pylint</h3>
+<p>Run Pylint next to Ruff for the checks its inference finds. Pylint <a href="https://pylint.readthedocs.io/en/latest/" target="_blank" rel="noopener">infers the actual values</a> in your code instead of trusting your type hints, so it finds more in code that isn't fully typed. Ruff's docs agree that <a href="https://docs.astral.sh/ruff/faq/#how-does-ruffs-linter-compare-to-pylint" target="_blank" rel="noopener">Pylint does more type inference</a>, like checking the number of arguments in a call.</p>
+<h3>Flake8</h3>
+<p>Keep Flake8 only when you depend on a plugin of your own, since Ruff <a href="https://docs.astral.sh/ruff/faq/#how-does-ruffs-linter-compare-to-flake8" target="_blank" rel="noopener">doesn't support custom lint rules</a> and re-implements popular Flake8 plugins in Rust instead.</p>
+<h3>Bandit</h3>
+<p>Keep Bandit next to Ruff when security checks need a workflow of their own. Bandit <a href="https://bandit.readthedocs.io/en/latest/" target="_blank" rel="noopener">finds common security issues</a> in Python code, and <code>bandit -r</code> scans a whole directory. It can compare a run against <a href="https://bandit.readthedocs.io/en/latest/start.html#baseline" target="_blank" rel="noopener">a baseline report</a> to skip known non-issues, report only high-severity issues, or run a single profile of tests, like ShellInjection. Its tests are plugins, so you can <a href="https://bandit.readthedocs.io/en/latest/plugins/index.html" target="_blank" rel="noopener">write your own</a>.</p>
+<h3>Rope</h3>
+<p>Pick Rope for refactorings like renaming and moving code: <a href="https://rope.readthedocs.io/en/latest/overview.html" target="_blank" rel="noopener">many IDEs and editors use</a> it to refactor Python, so you usually run it through your editor. From Python code, <a href="https://rope.readthedocs.io/en/latest/library.html#making-a-project" target="_blank" rel="noopener">start by making a project</a> for your folder, since refactorings change only the files inside it.</p>
+<h3>ast-grep</h3>
+<p>Pick ast-grep to search and rewrite code by <a href="https://ast-grep.github.io/guide/introduction.html" target="_blank" rel="noopener">syntax-tree patterns instead of text</a>, in Python and many other languages. It also lints with rules you write yourself: <code>ast-grep new</code> scaffolds a project, and <a href="https://ast-grep.github.io/guide/scan-project.html" target="_blank" rel="noopener"><code>ast-grep scan</code></a> runs all its rules against your repo.</p>
+<h3>More code analysis tools</h3>
+<p>For more, see <a href="https://github.com/analysis-tools-dev/static-analysis" target="_blank" rel="noopener">awesome-static-analysis</a> for linters in every language, <a href="https://github.com/DmytroLitvinov/awesome-flake8-extensions" target="_blank" rel="noopener">awesome-flake8-extensions</a> for Flake8 plugins, and <a href="https://github.com/typeddjango/awesome-python-typing" target="_blank" rel="noopener">awesome-python-typing</a> for type stubs, plugins, and tools.</p>
+</div>
+  </div>
+</section>
+
+<section class="final-cta" data-nosnippet>
+  <div class="section-shell">
+    <p class="section-label">Contribute</p>
+    <h2>Know a project that belongs here?</h2>
+    <p>Tell us what it does and why it stands out.</p>
+    <div class="final-cta-actions">
+      <a
+        href="https://github.com/vinta/awesome-python/blob/master/CONTRIBUTING.md"
+        class="hero-action hero-action-primary"
+        target="_blank"
+        rel="noopener"
+        >Submit a project</a
+      >
+      <a
+        href="https://github.com/vinta/awesome-python"
+        class="hero-action hero-action-secondary"
+        target="_blank"
+        rel="noopener"
+        >Star the repository</a
+      >
+    </div>
+  </div>
+</section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-left">
+        <a href="/" class="footer-brand">Awesome Python</a>
+        <span class="footer-sep">/</span>
+        <a href="/sponsorship/">Sponsorship</a>
+      </div>
+      <div class="footer-links">
+        <span
+          >Made by
+          <a href="https://vinta.ws/" target="_blank" rel="noopener"
+            >Vinta</a
+          ></span
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://github.com/vinta" target="_blank" rel="noopener"
+          >GitHub</a
+        >
+        <span class="footer-sep">/</span>
+        <a href="https://x.com/vinta" target="_blank" rel="noopener"
+          >X (Twitter)</a
+        >
+      </div>
+    </footer>
+
+    <script src="/static/main.js?v=6b343226c7aa"></script>
+  </body>
+</html>
